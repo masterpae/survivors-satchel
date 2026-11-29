@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-28T13:02:19.321785845Z",
+  "generated": "2026-11-29T13:27:19.846380876Z",
   "discord_checked": "2026-11-04",
   "addons": [
     {
@@ -31,7 +31,7 @@
           "AetherHUD": "76669716061d7adbc522392b792d5c9c0b03da2abd9e25e0c7c0a907e650af9d"
         },
         "notes": "Boss warnings, run records with personal bests, and pointers to downed party members.\n\n## New\n\n- **Boss warnings:** the last 10 seconds before each boss show as a big countdown over your hero, with the boss's name (red, or gold for the final boss) and the raid-warning sound as it starts. A boss that turns enraged flashes ENRAGED for a moment.\n- **Run records:** when a run ends, a record opens with the result and 12 numbers: time, level, kills, damage per second, damage, gold, bosses, elites, guardians, caches, damage taken and magnets. Under each is your best for that zone and class, or a gold **NEW BEST** where you beat it. Time counts the fastest win, or in a run you lost, the longest you lasted. Your last 30 runs are listed on the right. `/aether runs` opens it any time.\n- **Downed allies (co-op):** when a party member goes down, a plate names them with how far they are (in reach, close, in sight, far) or how far along your revive is. A pulsing red gem on the minimap's ring and a small compass on their party frame point to where they lie (north-up, like the minimap).\n- `/aether` has two more switches: the boss-warning sound, and whether the run record opens by itself when a run ends. There's also a **Run records** button.\n\n## Notes\n\n- Bests are kept per zone and class (endless runs separately), shared by every hero on your account, and saved when you leave the world.\n- Every new part can be switched off in `/aether`, and moved with `/aether unlock`.\n\n## Install\n\n1. Download `AetherHUD.zip` below.\n2. Delete the old `AetherHUD` folder from `benilla-config/AddOns/`, then unzip the new one there, so you end up with `benilla-config/AddOns/AetherHUD/AetherHUD.toc`.\n   **Browser:** Options → AddOns → install the zip.\n\nYour settings and frame positions carry over.\n\nSHA-256 of `AetherHUD.zip`: `11f2955a1706b84bb427f148de792d27d305b78a52a9190b089cf00a3481265e`",
-        "downloads": 1435
+        "downloads": 1436
       },
       "earlier": [
         {
@@ -69,7 +69,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1482
+      "downloads": 1483
     },
     {
       "id": "blackwell-ui",
@@ -99,7 +99,7 @@
           "BlackwellUI": "f5e227e4370609ca8c662d2a1d2f7410606e56c09ec0172a477b17e915fec783"
         },
         "notes": "Two requests from the Discord, thanks for the feedback!\n\n## Raid markers from the unit frames\n\n- **Right click** the hero, target, pet or party frames to open the game's unit menu, including **Raid Target Icon**.\n- **Left click** targets the unit (target of target is clickable too).\n- Raid target icons now show on the hero, target and party frames.\n\n## Revive bar\n\n- New round bar for party revives: how far a friend is bringing you back, or how far you are bringing a friend back, in the game's own wording for your language.\n- It replaces the game's revive bar while it is on. Switch it off, set its width and colour under `/bw` → Cast Bar → Revive bar. Move it with `/bw unlock`.\n\n## Install\n\nDownload `BlackwellUI.zip` below and extract it to `AzerothSurvivors\\benilla-config\\AddOns\\` (replace the old `BlackwellUI` folder). Your settings are kept.",
-        "downloads": 871
+        "downloads": 877
       },
       "earlier": [
         {
@@ -355,7 +355,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 4026
+      "downloads": 4032
     },
     {
       "id": "keijin-ui",
@@ -385,7 +385,7 @@
           "KeijinUI": "03ba5bc202d35b17f7b5878e38af261bde408169ae1ad69feba4664522631f6f"
         },
         "notes": "# KeijinUI 5.0.5\n\n## English\n\n* Fixed-position and fallback combat text animations sleep when idle and reuse animation scratch records. Native hit processing reads shared settings once per frame with new hits. Statistics reuse sorting records and skip unchanged text; periodic redraws remain limited to once per 0.25 seconds.\n* Player and target frames skip unchanged text, colours and debuff icons while retaining fallback polling for native run data.\n* Shared update work: unchanged HUD text and colours are skipped, layout traversal and row records are reused, viewport reads are shared within each clamp pass, and panel renderers refresh once per settings change. The profiler separates HUD, statistics and the final layout check.\n* Cache and guardian markers reuse navigation records and skip unchanged positions, textures and text. Minimap movement smoothing is included in `/kui perf`.\n* Fixed a nameplate error on the Lua 5.0 client when plates appear, disappear or are reenabled.\n* Optional performance diagnostics: `/kui perf 10` samples calls and approximate memory growth per module for 10 seconds. `/kui perf log on` saves the last five runs with a snapshot after 30 seconds and minute averages for FPS, memory and combat density. Long runs are compacted while preserving their beginning; `/kui perf log show` displays a summary in three minute groups. Both tools are off by default.\n\n## Deutsch\n\n* Animationen fester und klassischer Schadenszahlen pausieren im Leerlauf und verwenden Hilfsdaten erneut. Die native Trefferverarbeitung liest gemeinsame Einstellungen einmal je Frame mit neuen Treffern. Statistiken verwenden Sortierdatensätze erneut und überspringen unveränderte Texte; regelmäßige Aktualisierungen bleiben auf einmal je 0,25 Sekunden begrenzt.\n* Spieler und Zielanzeigen überspringen unveränderte Texte, Farben und Debuffsymbole. Die regelmäßige Prüfung der nativen Rundendaten bleibt erhalten.\n…",
-        "downloads": 794
+        "downloads": 811
       },
       "earlier": [
         {
@@ -482,7 +482,7 @@
             "KeijinUI": "6120fcddb41be4ab9f1cb6ef5a06543c250935340ef0d147cfdb610ea5a1605c"
           },
           "notes": "# KeijinUI 4.7.1\n\n## English\n\n* **Class changes between runs:** player health colours, self-target colours, class resources, totems and character identity use the class reported for the current run. Once that run ends, the native class takes over until the next zone report. Message order handles reports received at the same time, without requiring a settings reset.\n* **Optional banner diagnostics:** `/kui messages test` enables a diagnostic mode after a UI reload. It is off by default, reports whether the game honours banner suppression, and preserves later changes made in the game options.\n* **Update instructions:** the installation guide now explains replacing the complete addon folder, checking the TOC path and identifying the game installation being started. Saved settings are stored separately.\n\n## Deutsch\n\n* **Klassenwechsel zwischen Runs:** Spielerfarbe, Farbe beim Selbstziel, Klassenressourcen, Totems und Charakteranzeige verwenden die vom aktuellen Run gemeldete Klasse. Nach Runende gilt bis zur nächsten Zonenmeldung wieder die native Klasse. Auch gleichzeitig empfangene Meldungen werden in ihrer tatsächlichen Reihenfolge berücksichtigt. Kein Einstellungsreset nötig.\n* **Optionale Bannerdiagnose:** `/kui messages test` aktiviert nach einem Neuladen der Oberfläche einen Testmodus. Er ist standardmäßig aus, meldet, ob das Spiel die Bannerunterdrückung berücksichtigt, und erhält spätere Änderungen in den Spieloptionen.\n* **Updateanleitung:** Die Installationsanleitung erklärt den vollständigen Austausch des Addonordners, die richtige Position der TOC und die Prüfung der gestarteten Spielinstallation. Gespeicherte Einstellungen liegen getrennt.\n\n**Install:** download `KeijinUI-4.7.1.zip` below (not \"Source code\") and unpack it into your AddOns folder so that `AddOns/KeijinUI/KeijinUI.toc` exists, then restart the game. Settings and positions stay.\n…",
-          "downloads": 828
+          "downloads": 829
         },
         {
           "tag": "v4.7.0",
@@ -696,7 +696,7 @@
           "folders": {
             "KeijinUI": "0615f10b7fa37dd100c007ec497ff7c9d36c18479ea9f9c965208d292527c773"
           },
-          "downloads": 362
+          "downloads": 363
         },
         {
           "tag": "v4.0.1",
@@ -1157,7 +1157,7 @@
         "KeijinAchievements"
       ],
       "notes": [],
-      "downloads": 10782
+      "downloads": 10801
     },
     {
       "id": "survivor-ui",
@@ -1189,7 +1189,7 @@
           "SurvivorUI": "e759c62200d36a70b3c2ba2f0c6f30509550c81abb5389e1e2eb2d9919d086cf"
         },
         "notes": "**A hotfix for the Jewelry Collection.**\n\n#### Hotfixes\n\n- **Jewelry Collection:** a class amulet with no spell in its name, such as Winter's Embrace or The Legionlord's Medallion, now sits with its own class's amulets and no longer shows among the common amulets or to other classes. The ones already found move on their own; one the collection cannot place comes back the next time you wear it.\n\nUnzip `SurvivorUI-v3.0.68.zip` into the game's AddOns folder, or let the launcher do it: `SurvivorUI-Installer.zip`, below (launcher 1.12.1; a launcher from 1.6.1 takes it by itself).",
-        "downloads": 3231
+        "downloads": 3361
       },
       "earlier": [
         {
@@ -1343,7 +1343,7 @@
             "SurvivorUI": "cb6b9392f700543c39b6cb42a07aed0b203c6ebcbfe129b8faa00c343f3723c2"
           },
           "notes": "**A spell at its fastest: its true cooldown in the build list, and an hourglass on its button. And a Biggest Crits box as short as you like.**\n\n**Biggest Crits**\n- **Its lines, one at a time:** like the damage meter's Height, from 1 to 10 lines, on its card in move mode and in its options tab. The box still grows a line for each spell that crits, up to that many, the biggest crits first; its title stays where it is as it shrinks or grows. While you place it, it stands at all its lines, the ones with no crit yet as empty slots, so you see how tall it can get. Its card's Reset gives back all ten.\n\n**Build list**\n- **0.25s at the floor:** the game never lets a cooldown go under 0.25 sec, but it sends each one to one decimal, so a spell at that floor showed 0.2s. It now shows 0.25s. Under a second the list writes two decimals with no zero at the end (0.25s, 0.8s), from 1 to 10 sec one (3.1s), from 10 none (12s): the game tells no more than one decimal, so the second is only ever the floor's. A spell's card (its Cooldown line, on hover) does the same.\n\n**Action bar**\n- **An hourglass at its fastest:** a small gold hourglass at the foot of a spell's button once its cooldown is at the game's floor: 0.25 sec, Hellfire's 0.5, Divine Shield's 4. More haste or cooldown cards do nothing for that spell then; hover the hourglass to see. It hangs from the button's bottom edge, mostly over the button, so nothing under the bar moves, and the counters stay over the top. On or off in Counters (At its fastest), with the counters; Frames & bar's preview shows it under the fourth button.\n…",
-          "downloads": 2107
+          "downloads": 2108
         },
         {
           "tag": "v3.0.58",
@@ -1360,7 +1360,7 @@
             "SurvivorUI": "de5fb20d6e36002656e892f21e6c35d7b8a23395f4367da47459feb4d08be431"
           },
           "notes": "**One experience bar, boss bars whose debuffs leave the name alone, a Stats panel and a run tracker with room to spare, and counters in your own size, color and format.**\n\n**Action bar**\n- **No second experience bar:** from v3.0.56, turning the XP bar off brought the game's own experience strip back under the action bar, with no way to put it away, and it showed over the Level Up! screen too. It now stays away: the XP bar is the one, and with it off there is none. With the addon's action bar off, the game's bar keeps its experience bar as before.\n\n**Boss bars**\n- **Debuffs off the name:** in co-op the debuffs piled up inside a boss's bar and covered its name. They now sit **under** each bar by default, or **over** it, **left** or **right** of it, or **inside** it as before (Boss bars tab, Debuffs). Outside the bar they have their own size (Advanced) and, under or over it, line up from the bar's left, middle or right (Advanced); **Right to left** runs them from the right end, the first (yours, with Yours first) rightmost. Left of the bar they run outward to the left, right of it outward to the right, inside it from the health leftward; a line by the Debuffs title says which way, as chosen. The column keeps room for them, so they never sit on the next bar.\n- **How many, and whose:** **Most per bar** sets how many debuffs a bar shows (6 at first). In a group, **Friends' debuffs** shows your party's too, and **Yours first** puts yours ahead when a bar has more than it shows. The game does not say whose a debuff is: one of your build's spells counts as yours (a spell you both have too), so one your talents or jewelry lay may count as a friend's.\n- **Each kind on its own:** **Bosses**, **Guardians** and **Elites** each on or off, each with its own health look (or **Off**, the name alone) and, under Advanced, its own size. **Size** still sets the whole column. Advanced also sets the most bars at once (8 at first).\n…",
-          "downloads": 578
+          "downloads": 579
         },
         {
           "tag": "v3.0.57",
@@ -1520,7 +1520,7 @@
             "SurvivorPlates": "7cad83aa2ab22cc0a6bbeae6f65e8a15df548af641c212694d265d0d01d733b3",
             "SurvivorUI": "95837bd44b4e89c4d4bc29db69798bf71b36d2f1025e6e1c1156b1c512ac35d2"
           },
-          "downloads": 4250
+          "downloads": 4252
         },
         {
           "tag": "v3.0.47",
@@ -1728,7 +1728,7 @@
             "SurvivorPlates": "81c62324375a3cafdbe4f02561860d3cbad3b269eb6a198785198f4420e54b8f",
             "SurvivorUI": "fd1ee334744c1e877d156562dc994de5ff3a0031305c380596db74e53562d5a4"
           },
-          "downloads": 1278
+          "downloads": 1279
         },
         {
           "tag": "v3.0.34",
@@ -2005,7 +2005,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 42316
+      "downloads": 42451
     },
     {
       "id": "survivor-ui-classic",
@@ -2035,7 +2035,7 @@
           "SurvivorUIClassic": "322dfc5629fa87c0daa3d60d78719ca168dfcd37d427812eb83a68ba5a9a25d8"
         },
         "notes": "**A hotfix for an error on heals while Survivor UI is the one in use.**\n\n#### Hotfixes\n\n- **Healing numbers:** with both addons installed and Survivor UI chosen, a heal no longer brings up a `CombatColumns.lua` error. SurvivorUI Classic now leaves the heals alone while it stands aside.\n\nSurvivorUI Classic is a branch of [Survivor UI](https://github.com/morderous/survivor-ui) in the game's own look. It works on its own: neither addon needs the other.\n\n## Install\n\n**With the launcher:** download `SurvivorUI-Installer.zip` below (launcher 1.12.1), unzip it and open `SurvivorInstaller.exe`. On a PC with no launcher before it, it installs SurvivorUI Classic and Survivor UI by itself once the game is there. If you already have a launcher, in the **Addons** tab pick **SurvivorUI Classic** and click **Install**. A new version then comes by itself once the game is closed, unless you untick **Auto update**.\n\n**By hand:** unzip `SurvivorUIClassic-0.2.24.zip` into `benilla-config\\AddOns\\`, so you have `AddOns\\SurvivorUIClassic`, then restart the game.",
-        "downloads": 599
+        "downloads": 609
       },
       "earlier": [
         {
@@ -2068,7 +2068,7 @@
             "SurvivorUIClassic": "0638ca10bb0d76b97b26e482c3aa4a37d2d98abc615396abe1a4f42777abc324"
           },
           "notes": "**The performance monitor comes to SurvivorUI Classic: /suic perf.**\n\n#### New\n\n- **/suic perf:** the performance monitor, as Survivor UI's, in a window of the game's own make: the frame rate, the slow frames and how much of each frame goes to addons, then the time, calls and memory garbage of every addon's scripts, by addon, by event and in the frames that ran slow. Report saves it all; `/suic perf off` stops it.\n\nSurvivorUI Classic is a branch of [Survivor UI](https://github.com/morderous/survivor-ui) in the game's own look. It works on its own: neither addon needs the other.\n\n## Install\n\n**With the launcher:** download `SurvivorUI-Installer.zip` below (launcher 1.12.1), unzip it and open `SurvivorInstaller.exe`. On a PC with no launcher before it, it installs SurvivorUI Classic and Survivor UI by itself once the game is there. If you already have a launcher, in the **Addons** tab pick **SurvivorUI Classic** and click **Install**. A new version then comes by itself once the game is closed, unless you untick **Auto update**.\n\n**By hand:** unzip `SurvivorUIClassic-0.2.22.zip` into `benilla-config\\AddOns\\`, so you have `AddOns\\SurvivorUIClassic`, then restart the game.",
-          "downloads": 557
+          "downloads": 559
         },
         {
           "tag": "v0.2.21",
@@ -2116,7 +2116,7 @@
             "SurvivorUIClassic": "0d2c2072ed83060322cb1d4af3b8419f54134b061b868756fe3920ba151691d5"
           },
           "notes": "**The Guide's Luck page made over as a ladder of bars, and a hoard comes only from a guardian.**\n\n#### New\n\n**Guide**\n- **Luck page, a ladder of bars:** \"Luck: better cards\" is now a ladder of bars, 100 cards for each step of Luck (+0% to +300%, at level 30 and up), with your own row in gold. Move it with the slider, or with My hero for the Luck you have now. Past a line, a column gives your chances of at least 1 Legendary in a level-up's 3 choices. The \"?\" by the title tells how Luck works, in words. The page is new, so its tab shows as unread again.\n\n#### Hotfixes\n\n- **Hoards:** the Guide and the Luck tooltip of the character page no longer say bosses give a hoard: only guardians do.\n\nSurvivorUI Classic is a branch of [Survivor UI](https://github.com/morderous/survivor-ui) in the game's own look. It works on its own: neither addon needs the other.\n\n## Install\n\n**With the launcher:** download `SurvivorUI-Installer.zip` below (launcher 1.12.1), unzip it and open `SurvivorInstaller.exe`. On a PC with no launcher before it, it installs SurvivorUI Classic and Survivor UI by itself once the game is there. If you already have a launcher, in the **Addons** tab pick **SurvivorUI Classic** and click **Install**. A new version then comes by itself once the game is closed, unless you untick **Auto update**.\n\n**By hand:** unzip `SurvivorUIClassic-0.2.19.zip` into `benilla-config\\AddOns\\`, so you have `AddOns\\SurvivorUIClassic`, then restart the game.",
-          "downloads": 311
+          "downloads": 313
         },
         {
           "tag": "v0.2.18",
@@ -2132,7 +2132,7 @@
             "SurvivorUIClassic": "d9b30a77ea295331a76d65a9cb6f3040bcd98a3564d7d731fde66ce8c50a5ef3"
           },
           "notes": "**Ready for the game's Hyper Mode.**\n\n#### New\n\n**Run tracker**\n- **Hyper Mode (the game's 0.143):** a Hyper run says \"Hyper\" in blue after its difficulty. The boss list and the run's length already come from the game, so they show Hyper's minutes as they are.\n\n**Guide**\n- **Marks page:** Hyper Mode pays the same marks as without it.\n\nSurvivorUI Classic is a branch of [Survivor UI](https://github.com/morderous/survivor-ui) in the game's own look. It works on its own: neither addon needs the other.\n\n## Install\n\n**With the launcher:** download `SurvivorUI-Installer.zip` below (launcher 1.12.1), unzip it and open `SurvivorInstaller.exe`. On a PC with no launcher before it, it installs SurvivorUI Classic and Survivor UI by itself once the game is there. If you already have a launcher, in the **Addons** tab pick **SurvivorUI Classic** and click **Install**. A new version then comes by itself once the game is closed, unless you untick **Auto update**.\n\n**By hand:** unzip `SurvivorUIClassic-0.2.18.zip` into `benilla-config\\AddOns\\`, so you have `AddOns\\SurvivorUIClassic`, then restart the game.",
-          "downloads": 144
+          "downloads": 146
         },
         {
           "tag": "v0.2.17",
@@ -2148,7 +2148,7 @@
             "SurvivorUIClassic": "c619bc31e39d5effe8767499d662bb1c5cbfb19da49dc087bc02986bbc77147a"
           },
           "notes": "**The Guide's Jewels page shows the average pick past the first.**\n\n#### New\n\n**Guide**\n- **Jewels page, picks in groups:** Rings and Trinkets show the first pick, then what one pick adds on average for picks 2 to 4, 5 to 8 and 9 to 14, then the most. A jewel the game stops offering says how many times it comes instead, and one with a soft cap says where it slows down. Hover a row for every pick, one by one.\n\nSurvivorUI Classic is a branch of [Survivor UI](https://github.com/morderous/survivor-ui) in the game's own look. It works on its own: neither addon needs the other.\n\n## Install\n\n**With the launcher:** download `SurvivorUI-Installer.zip` below (launcher 1.12.0), unzip it and open `SurvivorInstaller.exe`. On a PC with no launcher before it, it installs SurvivorUI Classic and Survivor UI by itself once the game is there. If you already have a launcher, in the **Addons** tab pick **SurvivorUI Classic** and click **Install**. A new version then comes by itself once the game is closed, unless you untick **Auto update**.\n\n**By hand:** unzip `SurvivorUIClassic-0.2.17.zip` into `benilla-config\\AddOns\\`, so you have `AddOns\\SurvivorUIClassic`, then restart the game.",
-          "downloads": 214
+          "downloads": 215
         },
         {
           "tag": "v0.2.16",
@@ -2180,7 +2180,7 @@
             "SurvivorUIClassic": "1539f04a4273a30912021df34b3a26bb52cc028b0bc06adaee17ce93afc77876"
           },
           "notes": "**The Guide's Jewels page now shows what each pick adds, and an amulet at its cap.**\n\n#### New\n\n**Guide**\n- **Jewels page, what each pick adds:** Rings and Trinkets now show, pick by pick, what that pick adds over the one before (+22.5%, +10.5%, +8.4%...), the most still the total at the last pick, in yellow. Hover a row for each pick with the game's own line. Amulets show Rank 1, Rank 5 and Rank 10, then the amulet's icon: hover it for the amulet at its cap, 3 times its first numbers. A short note under them says how an amulet grows: it never changes rarity, and taking the one you wear again ranks it up, a bit less each time, toward 3 times.\n\nSurvivorUI Classic is a branch of [Survivor UI](https://github.com/morderous/survivor-ui) in the game's own look. It works on its own: neither addon needs the other.\n\n## Install\n\n**With the launcher:** download `SurvivorUI-Installer.zip` below (launcher 1.12.0), unzip it and open `SurvivorInstaller.exe`. On a PC with no launcher before it, it installs SurvivorUI Classic and Survivor UI by itself once the game is there. If you already have a launcher, in the **Addons** tab pick **SurvivorUI Classic** and click **Install**. A new version then comes by itself once the game is closed, unless you untick **Auto update**.\n\n**By hand:** unzip `SurvivorUIClassic-0.2.15.zip` into `benilla-config\\AddOns\\`, so you have `AddOns\\SurvivorUIClassic`, then restart the game.",
-          "downloads": 31
+          "downloads": 34
         },
         {
           "tag": "v0.2.14",
@@ -2211,7 +2211,7 @@
           "folders": {
             "SurvivorUIClassic": "2111f6adeb3bf2d2f51d48c9459552ee9bfea6f8d84b2ae0b4e345962118e0b7"
           },
-          "downloads": 792
+          "downloads": 793
         },
         {
           "tag": "v0.2.12",
@@ -2226,7 +2226,7 @@
           "folders": {
             "SurvivorUIClassic": "19fdcb941134c98e7d9a594be2a0b46981fd730c9254528a7a55d3d6168aa36f"
           },
-          "downloads": 640
+          "downloads": 641
         },
         {
           "tag": "v0.2.11",
@@ -2241,7 +2241,7 @@
           "folders": {
             "SurvivorUIClassic": "7d5e0c780fe20f5369095f410c6fba5dde4246df2193124cf0b4165812a8b4ce"
           },
-          "downloads": 788
+          "downloads": 791
         },
         {
           "tag": "v0.2.10",
@@ -2256,7 +2256,7 @@
           "folders": {
             "SurvivorUIClassic": "06dfba074a70fd5311c8a956e4bccf83193f2d919478d77613c70ff6343a0ad5"
           },
-          "downloads": 888
+          "downloads": 892
         },
         {
           "tag": "v0.2.9",
@@ -2286,7 +2286,7 @@
           "folders": {
             "SurvivorUIClassic": "d630e3d3a826dc611837416ba7ba398b6b049d290b30f382015c7d78401fa28d"
           },
-          "downloads": 507
+          "downloads": 508
         },
         {
           "tag": "v0.2.7",
@@ -2316,7 +2316,7 @@
           "folders": {
             "SurvivorUIClassic": "8bca245387d6dbaa303a0588f5d0eeb1edede875196a9f4d907ed10d2c24bd64"
           },
-          "downloads": 1070
+          "downloads": 1071
         },
         {
           "tag": "v0.2.5",
@@ -2331,7 +2331,7 @@
           "folders": {
             "SurvivorUIClassic": "6cbd343ac30746c298f5e007584469ac109c5caa8f884e313d01391dfa0b01d1"
           },
-          "downloads": 347
+          "downloads": 349
         },
         {
           "tag": "v0.2.4",
@@ -2346,7 +2346,7 @@
           "folders": {
             "SurvivorUIClassic": "34050a34b83a37aa876b2e181f40b43fe9a56779e1eccf094910f0f716f3d15b"
           },
-          "downloads": 153
+          "downloads": 155
         },
         {
           "tag": "v0.2.3",
@@ -2361,7 +2361,7 @@
           "folders": {
             "SurvivorUIClassic": "0c935ea84ca8641c3f60325b8b15d18223c9c5382ce9a4962753320657805c2d"
           },
-          "downloads": 271
+          "downloads": 273
         },
         {
           "tag": "v0.2.2",
@@ -2376,7 +2376,7 @@
           "folders": {
             "SurvivorUIClassic": "ffa99d3a3a8ec97b1e681aca2266f9db18210e7bf6600ee2e93e0ac6612dbe0f"
           },
-          "downloads": 241
+          "downloads": 242
         },
         {
           "tag": "v0.2.1",
@@ -2411,7 +2411,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 9389
+      "downloads": 9427
     },
     {
       "id": "survivors-dragon-ui",
@@ -2441,7 +2441,7 @@
           "SurvivorsDragonUi": "f441fb9b85bca75d9555f60efc8f7f1a6ed9ab724f4385cb5beb3c1db14780fa"
         },
         "notes": "Addon package for **SurvivorsDragonUi 3.2.101**.\r\n\r\n## Install\r\n\r\n1. Download [SurvivorsDragonUi.zip](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/SurvivorsDragonUi.zip) from the latest release.\r\n2. In the game, open **Options → AddOns → Open AddOns Folder**.\r\n3. Extract the ZIP and put the `SurvivorsDragonUi` folder there.\r\n4. Enable the addon and enter a run. Type `/sdui` to set it up.\r\n\r\nFor a manual Windows install, open the folder containing `AzerothSurvivors.exe` and place the addon in `benilla-config/AddOns/`. The finished path should be:\r\n\r\n```text\r\nbenilla-config/AddOns/SurvivorsDragonUi/SurvivorsDragonUi.toc\r\n```\r\n\r\n**Optional Windows auto-update:** Download [avrt.dll](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/avrt.dll) and place it beside `AzerothSurvivors.exe`. It updates the addon before the game starts. If checking or downloading fails or takes more than 10 seconds, the game starts with your installed copy. Enable the addon in **Options → AddOns**.\r\n\r\nRemove `avrt.dll` to stop automatic updates. It cannot be used alongside another mod that needs the same filename. See [details and troubleshooting](updater/README.md).\r\n\r\n**Playing in a browser?** Open **Options → AddOns → install a .zip** and choose the downloaded ZIP.\r\n\r\n<details>\r\n<summary>Windows settings and older installations</summary>\r\n\r\nThe game keeps addons, addon data, options, key bindings, chat windows and camera settings in `benilla-config` beside `AzerothSurvivors.exe`. On the first launch after this folder change, it copies addons and settings from older folders, keeping newer changes and filling in missing settings. Characters are unaffected.\r\n\r\n</details>",
-        "downloads": 1511
+        "downloads": 1780
       },
       "earlier": [
         {
@@ -2458,7 +2458,7 @@
             "SurvivorsDragonUi": "0046df79a18d9cbe692cdcf91a8eef218d0da794ab8370d7cdfa6ebc27985ea7"
           },
           "notes": "Addon package for **SurvivorsDragonUi 3.2.100**.\r\n\r\n## Install\r\n\r\n1. Download [SurvivorsDragonUi.zip](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/SurvivorsDragonUi.zip) from the latest release.\r\n2. In the game, open **Options → AddOns → Open AddOns Folder**.\r\n3. Extract the ZIP and put the `SurvivorsDragonUi` folder there.\r\n4. Enable the addon and enter a run. Type `/sdui` to set it up.\r\n\r\nFor a manual Windows install, open the folder containing `AzerothSurvivors.exe` and place the addon in `benilla-config/AddOns/`. The finished path should be:\r\n\r\n```text\r\nbenilla-config/AddOns/SurvivorsDragonUi/SurvivorsDragonUi.toc\r\n```\r\n\r\n**Optional Windows auto-update:** Download [avrt.dll](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/avrt.dll) and place it beside `AzerothSurvivors.exe`. It updates the addon before the game starts. If checking or downloading fails or takes more than 10 seconds, the game starts with your installed copy. Enable the addon in **Options → AddOns**.\r\n\r\nRemove `avrt.dll` to stop automatic updates. It cannot be used alongside another mod that needs the same filename. See [details and troubleshooting](updater/README.md).\r\n\r\n**Playing in a browser?** Open **Options → AddOns → install a .zip** and choose the downloaded ZIP.\r\n\r\n<details>\r\n<summary>Windows settings and older installations</summary>\r\n\r\nThe game keeps addons, addon data, options, key bindings, chat windows and camera settings in `benilla-config` beside `AzerothSurvivors.exe`. On the first launch after this folder change, it copies addons and settings from older folders, keeping newer changes and filling in missing settings. Characters are unaffected.\r\n\r\n</details>",
-          "downloads": 822
+          "downloads": 823
         },
         {
           "tag": "build-d8f6d765703a124f13a3541840b90ae65830a31c",
@@ -2490,7 +2490,7 @@
             "SurvivorsDragonUi": "217e27096d7a86c9ca99b1473ce9e87382b7fbe9a20fe6338cbcd466fc28a629"
           },
           "notes": "Addon package for **SurvivorsDragonUi 3.2.98**.\r\n\r\n## Install\r\n\r\n1. Download [SurvivorsDragonUi.zip](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/SurvivorsDragonUi.zip) from the latest release.\r\n2. In the game, open **Options → AddOns → Open AddOns Folder**.\r\n3. Extract the ZIP and put the `SurvivorsDragonUi` folder there.\r\n4. Enable the addon and enter a run. Type `/sdui` to set it up.\r\n\r\nFor a manual Windows install, open the folder containing `AzerothSurvivors.exe` and place the addon in `benilla-config/AddOns/`. The finished path should be:\r\n\r\n```text\r\nbenilla-config/AddOns/SurvivorsDragonUi/SurvivorsDragonUi.toc\r\n```\r\n\r\n**Optional Windows auto-update:** Download [avrt.dll](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/avrt.dll) and place it beside `AzerothSurvivors.exe`. It updates the addon before the game starts. If checking or downloading fails or takes more than 10 seconds, the game starts with your installed copy. Enable the addon in **Options → AddOns**.\r\n\r\nRemove `avrt.dll` to stop automatic updates. It cannot be used alongside another mod that needs the same filename. See [details and troubleshooting](updater/README.md).\r\n\r\n**Playing in a browser?** Open **Options → AddOns → install a .zip** and choose the downloaded ZIP.\r\n\r\n<details>\r\n<summary>Windows settings and older installations</summary>\r\n\r\nThe game keeps addons, addon data, options, key bindings, chat windows and camera settings in `benilla-config` beside `AzerothSurvivors.exe`. On the first launch after this folder change, it copies addons and settings from older folders, keeping newer changes and filling in missing settings. Characters are unaffected.\r\n\r\n</details>",
-          "downloads": 2372
+          "downloads": 2376
         },
         {
           "tag": "build-cb544e7127f49220afa1951053c6e1a32740cb3a",
@@ -2522,7 +2522,7 @@
             "SurvivorsDragonUi": "b9ef07e10056aaaee65cf44cc2cc2516f42dfe4551a747cbc73833d1120b55e4"
           },
           "notes": "Addon package for **SurvivorsDragonUi 3.2.96**.\r\n\r\n## Install\r\n\r\n1. Download [SurvivorsDragonUi.zip](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/SurvivorsDragonUi.zip) from the latest release.\r\n2. In the game, open **Options → AddOns → Open AddOns Folder**.\r\n3. Extract the ZIP and put the `SurvivorsDragonUi` folder there.\r\n4. Enable the addon and enter a run. Type `/sdui` to set it up.\r\n\r\nFor a manual Windows install, open the folder containing `AzerothSurvivors.exe` and place the addon in `benilla-config/AddOns/`. The finished path should be:\r\n\r\n```text\r\nbenilla-config/AddOns/SurvivorsDragonUi/SurvivorsDragonUi.toc\r\n```\r\n\r\n**Optional Windows auto-update:** Download [avrt.dll](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/avrt.dll) and place it beside `AzerothSurvivors.exe`. It updates the addon before the game starts. If checking or downloading fails or takes more than 10 seconds, the game starts with your installed copy. Enable the addon in **Options → AddOns**.\r\n\r\nRemove `avrt.dll` to stop automatic updates. It cannot be used alongside another mod that needs the same filename. See [details and troubleshooting](updater/README.md).\r\n\r\n**Playing in a browser?** Open **Options → AddOns → install a .zip** and choose the downloaded ZIP.\r\n\r\n<details>\r\n<summary>Windows settings and older installations</summary>\r\n\r\nThe game keeps addons, addon data, options, key bindings, chat windows and camera settings in `benilla-config` beside `AzerothSurvivors.exe`. On the first launch after this folder change, it copies addons and settings from older folders, keeping newer changes and filling in missing settings. Characters are unaffected.\r\n\r\n</details>",
-          "downloads": 1493
+          "downloads": 1495
         },
         {
           "tag": "build-fbd1b90032bde0b07fbcaba268e0e84b82e85fe9",
@@ -2554,7 +2554,7 @@
             "SurvivorsDragonUi": "41220edfe9acb8872bcedc5bb4cefe72dd8c5c6de884649ee6843bfc2ebadf16"
           },
           "notes": "Addon package for **SurvivorsDragonUi 3.2.94**.\r\n\r\n## Install\r\n\r\n1. Download [SurvivorsDragonUi.zip](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/SurvivorsDragonUi.zip) from the latest release.\r\n2. In the game, open **Options → AddOns → Open AddOns Folder**.\r\n3. Extract the ZIP and put the `SurvivorsDragonUi` folder there.\r\n4. Enable the addon and enter a run. Type `/sdui` to set it up.\r\n\r\nFor a manual Windows install, open the folder containing `AzerothSurvivors.exe` and place the addon in `benilla-config/AddOns/`. The finished path should be:\r\n\r\n```text\r\nbenilla-config/AddOns/SurvivorsDragonUi/SurvivorsDragonUi.toc\r\n```\r\n\r\n**Optional Windows auto-update:** Download [avrt.dll](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/avrt.dll) and place it beside `AzerothSurvivors.exe`. It updates the addon before the game starts. If checking or downloading fails or takes more than 10 seconds, the game starts with your installed copy. Enable the addon in **Options → AddOns**.\r\n\r\nRemove `avrt.dll` to stop automatic updates. It cannot be used alongside another mod that needs the same filename. See [details and troubleshooting](updater/README.md).\r\n\r\n**Playing in a browser?** Open **Options → AddOns → install a .zip** and choose the downloaded ZIP.\r\n\r\n<details>\r\n<summary>Windows settings and older installations</summary>\r\n\r\nThe game keeps addons, addon data, options, key bindings, chat windows and camera settings in `benilla-config` beside `AzerothSurvivors.exe`. On the first launch after this folder change, it copies addons and settings from older folders, keeping newer changes and filling in missing settings. Characters are unaffected.\r\n\r\n</details>",
-          "downloads": 1067
+          "downloads": 1069
         },
         {
           "tag": "build-f9ac90e10eb0d9b77dbc23744f23403ce9bc420d",
@@ -2570,7 +2570,7 @@
             "SurvivorsDragonUi": "1a8ffca939478dd2270f1f5e6ec8938367e2cdd459afc1569a7fabc0db59df74"
           },
           "notes": "Addon package for **SurvivorsDragonUi 3.2.93**.\r\n\r\n## Install\r\n\r\n1. Download [SurvivorsDragonUi.zip](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/SurvivorsDragonUi.zip) from the latest release.\r\n2. In the game, open **Options → AddOns → Open AddOns Folder**.\r\n3. Extract the ZIP and put the `SurvivorsDragonUi` folder there.\r\n4. Enable the addon and enter a run. Type `/sdui` to set it up.\r\n\r\nFor a manual Windows install, open the folder containing `AzerothSurvivors.exe` and place the addon in `benilla-config/AddOns/`. The finished path should be:\r\n\r\n```text\r\nbenilla-config/AddOns/SurvivorsDragonUi/SurvivorsDragonUi.toc\r\n```\r\n\r\n**Optional Windows auto-update:** Download [avrt.dll](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/avrt.dll) and place it beside `AzerothSurvivors.exe`. It updates the addon before the game starts. If checking or downloading fails or takes more than 10 seconds, the game starts with your installed copy. Enable the addon in **Options → AddOns**.\r\n\r\nRemove `avrt.dll` to stop automatic updates. It cannot be used alongside another mod that needs the same filename. See [details and troubleshooting](updater/README.md).\r\n\r\n**Playing in a browser?** Open **Options → AddOns → install a .zip** and choose the downloaded ZIP.\r\n\r\n<details>\r\n<summary>Windows settings and older installations</summary>\r\n\r\nThe game keeps addons, addon data, options, key bindings, chat windows and camera settings in `benilla-config` beside `AzerothSurvivors.exe`. On the first launch after this folder change, it copies addons and settings from older folders, keeping newer changes and filling in missing settings. Characters are unaffected.\r\n\r\n</details>",
-          "downloads": 353
+          "downloads": 358
         },
         {
           "tag": "build-18ee77582e24bc515cd819cc93eda2f1099aac11",
@@ -2602,7 +2602,7 @@
             "SurvivorsDragonUi": "ef1d5c79d3ce5a61f6334924947051e93d12b956b51d186aa72c34cbbb80b3ed"
           },
           "notes": "Addon package for **SurvivorsDragonUi 3.2.91**.\r\n\r\n## Install\r\n\r\n1. Download [SurvivorsDragonUi.zip](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/SurvivorsDragonUi.zip) from the latest release.\r\n2. In the game, open **Options → AddOns → Open AddOns Folder**.\r\n3. Extract the ZIP and put the `SurvivorsDragonUi` folder there.\r\n4. Enable the addon and enter a run. Type `/sdui` to set it up.\r\n\r\nFor a manual Windows install, open the folder containing `AzerothSurvivors.exe` and place the addon in `benilla-config/AddOns/`. The finished path should be:\r\n\r\n```text\r\nbenilla-config/AddOns/SurvivorsDragonUi/SurvivorsDragonUi.toc\r\n```\r\n\r\n**Optional Windows auto-update:** Download [avrt.dll](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/avrt.dll) and place it beside `AzerothSurvivors.exe`. It updates the addon before the game starts. If checking or downloading fails or takes more than 10 seconds, the game starts with your installed copy. Enable the addon in **Options → AddOns**.\r\n\r\nRemove `avrt.dll` to stop automatic updates. It cannot be used alongside another mod that needs the same filename. See [details and troubleshooting](updater/README.md).\r\n\r\n**Playing in a browser?** Open **Options → AddOns → install a .zip** and choose the downloaded ZIP.\r\n\r\n<details>\r\n<summary>Windows settings and older installations</summary>\r\n\r\nThe game keeps addons, addon data, options, key bindings, chat windows and camera settings in `benilla-config` beside `AzerothSurvivors.exe`. On the first launch after this folder change, it copies addons and settings from older folders, keeping newer changes and filling in missing settings. Characters are unaffected.\r\n\r\n</details>",
-          "downloads": 4704
+          "downloads": 4707
         },
         {
           "tag": "build-bf16317c5c5ab2527ff13f3900bc13fcd96ebe5b",
@@ -2617,7 +2617,7 @@
           "folders": {
             "SurvivorsDragonUi": "6329115f58d3bc9d6da39bdb97401809e98b13fa61fbb238cb7f37a847062775"
           },
-          "downloads": 242
+          "downloads": 243
         },
         {
           "tag": "build-40c4157cc491ef11559409b9fe9a8af956bc35d0",
@@ -2632,7 +2632,7 @@
           "folders": {
             "SurvivorsDragonUi": "68ade8a9cdd0bb2e81b42d974141ec783b0ad9929734eb4a4e86feaa1becd363"
           },
-          "downloads": 769
+          "downloads": 771
         },
         {
           "tag": "build-94161ad53981307b09a13e668196a75167fe4466",
@@ -2647,7 +2647,7 @@
           "folders": {
             "SurvivorsDragonUi": "9b7a0c1272415b23c46b8eba746332f6499aadca05f1ae93dce1225e79be7fde"
           },
-          "downloads": 5304
+          "downloads": 5305
         },
         {
           "tag": "build-1ca877cb9eb27763d0a98ad71b8c7ace598d911a",
@@ -2662,7 +2662,7 @@
           "folders": {
             "SurvivorsDragonUi": "7924d73f43c674ebc16d446fc0e65e876f6a5654afdd2cfb17bad2390c0df961"
           },
-          "downloads": 9990
+          "downloads": 9991
         },
         {
           "tag": "build-e2a0e013c45aa67e90e4d6df54451bfb59f03185",
@@ -2677,7 +2677,7 @@
           "folders": {
             "SurvivorsDragonUi": "e10934e6d035de512085daf5ceda5950bc29934f04f31e56c709facaaaa5e29c"
           },
-          "downloads": 293
+          "downloads": 295
         },
         {
           "tag": "build-9c29b08d440a2a8ca992a26915da3c0d66bdf611",
@@ -2707,7 +2707,7 @@
           "folders": {
             "SurvivorsDragonUi": "be8893cffc75a7b31e895555ab4fc5a7203a472978a4fb64ebce779ad192bc46"
           },
-          "downloads": 3496
+          "downloads": 3497
         },
         {
           "tag": "build-0a30bcff402b2da1d9446c553fa2369059da4013",
@@ -2722,7 +2722,7 @@
           "folders": {
             "SurvivorsDragonUi": "91f20fb98bf33964dd234e9d939f5068784a03b49dfea4fe86b9eba6e8e8fafb"
           },
-          "downloads": 7242
+          "downloads": 7243
         },
         {
           "tag": "build-58c44b3a12cea157bbb957d43248d8ba59307ee1",
@@ -2737,7 +2737,7 @@
           "folders": {
             "SurvivorsDragonUi": "f5902f193b9df1c94e0c764c03df85f5374cc2d9ecb2fc2fbc4f6d66cbef9077"
           },
-          "downloads": 1217
+          "downloads": 1218
         },
         {
           "tag": "build-15d18edf1d2284889049fd746443b4c0d73018e0",
@@ -2767,7 +2767,7 @@
           "folders": {
             "SurvivorsDragonUi": "a6a1eb11ae3ff84920c6d07029530bf26bee68a7da3b6de46f2801bb0a8839b8"
           },
-          "downloads": 219
+          "downloads": 220
         },
         {
           "tag": "build-6ae9c5b117846a803c6eaee7c277357b4eb06ee5",
@@ -2782,7 +2782,7 @@
           "folders": {
             "SurvivorsDragonUi": "036849be215df78e983fdef5dcfb14256af03f114c81b31af254cc619440d0d3"
           },
-          "downloads": 946
+          "downloads": 949
         },
         {
           "tag": "build-e62edce3009c3871637f1c7a69948b6db208305a",
@@ -2812,7 +2812,7 @@
           "folders": {
             "SurvivorsDragonUi": "cb13e6ed3a0910dd8f7c984fc61a9167224e2363cc91a5d60eebf75b14f72173"
           },
-          "downloads": 788
+          "downloads": 790
         },
         {
           "tag": "build-f56c548f77d8a9d1b111db619e49936d8be6cd94",
@@ -2842,7 +2842,7 @@
           "folders": {
             "SurvivorsDragonUi": "6a09d1306efcc706ae33e13eacabf60c67b35b5815972591a43cc61bc27a23da"
           },
-          "downloads": 2764
+          "downloads": 2767
         },
         {
           "tag": "build-7103395d6c4d31321b964f904913b3f750e57476",
@@ -2872,7 +2872,7 @@
           "folders": {
             "SurvivorsDragonUi": "4b568108bd60d903abd766df6098eabd74797898fed6c9c4b89266e83818ad25"
           },
-          "downloads": 342
+          "downloads": 344
         },
         {
           "tag": "build-74579c5a40e6f32e509d5db1be7800d05e6eddf8",
@@ -2902,7 +2902,7 @@
           "folders": {
             "SurvivorsDragonUi": "2d2ec66444f363172efa7e5eef911d534b19f78824f5309884c728253cdd36fa"
           },
-          "downloads": 78
+          "downloads": 80
         },
         {
           "tag": "build-6301630d5a9c79e407c0816094a8c635a8f25e7d",
@@ -2932,7 +2932,7 @@
           "folders": {
             "SurvivorsDragonUi": "cb54e4fcfef1534c06d1026637a4194d52c32649f1ddada74916cd9e49a38df3"
           },
-          "downloads": 5655
+          "downloads": 5658
         },
         {
           "tag": "build-d2129131bcf5aec9b8a4ee01dc495ed643b53c0c",
@@ -2947,7 +2947,7 @@
           "folders": {
             "SurvivorsDragonUi": "f471b378315ca3c695c2d30b81da14dd73cb8e95dde42324b5248f4a68851743"
           },
-          "downloads": 3973
+          "downloads": 3976
         },
         {
           "tag": "build-ff20747587c6cd56b7e2dbcc564dd4cc1428332b",
@@ -2962,7 +2962,7 @@
           "folders": {
             "SurvivorsDragonUi": "28ac539ff23b2dd9311417cb56962be1ca76046d4e3b45e4d3ac4324929d41f8"
           },
-          "downloads": 853
+          "downloads": 855
         },
         {
           "tag": "build-0302cdcfaf2ed6c43edadba1dc7b60cb517a6784",
@@ -2992,7 +2992,7 @@
           "folders": {
             "SurvivorsDragonUi": "10f8ea00128280171090fad16514151344ea25a1942cad2efbe200ec74188e3d"
           },
-          "downloads": 188
+          "downloads": 189
         },
         {
           "tag": "build-6284ab9995305ec45046c881ccfe88f776184a1b",
@@ -3007,7 +3007,7 @@
           "folders": {
             "SurvivorsDragonUi": "3cfc9a240935163e346ccb6762239839cf38b5aace53fd1c1a8f541b3628a331"
           },
-          "downloads": 5964
+          "downloads": 5966
         },
         {
           "tag": "build-2ecd08ebd27e609372df0735e4d1a2a0e69e33f3",
@@ -3052,7 +3052,7 @@
           "folders": {
             "SurvivorsDragonUi": "81cba98fd5c72ecb4a72802761aad20d35f260a7c7fb1bbdc1fabb1a56e90a1c"
           },
-          "downloads": 2709
+          "downloads": 2710
         },
         {
           "tag": "build-101465877959a6aa5a4d29ef9d247cfb8aa52364",
@@ -3097,7 +3097,7 @@
           "folders": {
             "SurvivorsDragonUi": "f0a13d801051cba1a3ca9b8f27624d71f9ea835842679696918c9578428af136"
           },
-          "downloads": 1022
+          "downloads": 1024
         },
         {
           "tag": "build-669198b02576b44492fc638909951038eda32b42",
@@ -3127,7 +3127,7 @@
           "folders": {
             "SurvivorsDragonUi": "33d39250277e8179f01919be3f1ba45f8f5cc69cf82f1e3a7bff4d0a726046a1"
           },
-          "downloads": 845
+          "downloads": 846
         },
         {
           "tag": "build-14dce73724441499cf9f3fa843188f1edfc3e8e8",
@@ -3157,7 +3157,7 @@
           "folders": {
             "SurvivorsDragonUi": "5af201f60e1044cdc8ee0cafb853f180443114cd600f4300b1fe6890c6188f36"
           },
-          "downloads": 278
+          "downloads": 279
         },
         {
           "tag": "build-f989b37345873dd26241ad3b7ef9423ef8d51f76",
@@ -3172,7 +3172,7 @@
           "folders": {
             "SurvivorsDragonUi": "c341e2b8c89002cf40044541ee1f0210dc5ad57f7b4b30ed42ded19c2f187ea8"
           },
-          "downloads": 885
+          "downloads": 886
         },
         {
           "tag": "build-f053c944a0339e211fb6c8090e9ab7c843a90682",
@@ -3207,7 +3207,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 100415
+      "downloads": 100741
     },
     {
       "id": "bordo-ui",
@@ -3237,7 +3237,7 @@
           "BordoUI": "3495ce53962753a238d4298882bc65119b6e1b98b588e600a2c5380fd76c5e4c"
         },
         "notes": "**Full Changelog**: https://github.com/threenox/BordoUI/compare/v2.8.17...v2.8.18",
-        "downloads": 801
+        "downloads": 804
       },
       "earlier": [
         {
@@ -3302,7 +3302,7 @@
             "BordoUI": "ba68c024cd186dc621ef6b5610d19d8f0999da071824ad5ad1d1e0153300aeee"
           },
           "notes": "**Full Changelog**: https://github.com/threenox/BordoUI/compare/v2.8.13...v2.8.14",
-          "downloads": 25
+          "downloads": 26
         },
         {
           "tag": "v2.8.13",
@@ -3382,7 +3382,7 @@
             "BordoUI": "e7a7ad47b662223f867dcc199de45ee6b6d50aaadf2383dcce565d1c01829219"
           },
           "notes": "**Full Changelog**: https://github.com/threenox/BordoUI/compare/v2.8.8...v2.8.9",
-          "downloads": 14
+          "downloads": 15
         },
         {
           "tag": "v2.8.8",
@@ -3398,7 +3398,7 @@
             "BordoUI": "1ada42a027a63b2644fa0f4f8ea25e5a9217b4c6b22a138eaaf928009e350cf1"
           },
           "notes": "**Full Changelog**: https://github.com/threenox/BordoUI/compare/v2.8.7...v2.8.8",
-          "downloads": 16
+          "downloads": 17
         },
         {
           "tag": "v2.8.7",
@@ -3428,12 +3428,12 @@
           "folders": {
             "BordoUI": "2c993ff6122b8338399e58d1a6550e28d3975009eb197f52be787bb3799fc10d"
           },
-          "downloads": 405
+          "downloads": 408
         }
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1815
+      "downloads": 1824
     },
     {
       "id": "creed-ui",
@@ -3621,7 +3621,7 @@
           "AzerothFieldKit": "cd7564698dc8c4851cb6ec0f456b2798484fc2a3663e928bba2ac62f77a97827"
         },
         "notes": "# Azeroth FieldKit 0.6.0\n\n## Highlights\n- New Elwynn-themed HUD layouts, interactive cards, native data integrations, placement and scaling controls.\n- Improvements to chat styling, HUD profiles, minimap and launcher presentation.\n- Performance optimizations: avoid unnecessary HUD teardown when changing scale; reduce redundant chat/theme refreshes; scan Loadout on changes rather than every frame; additional diagnostic controls.\n- Existing SavedVariables remain in place; back up your settings before upgrading.\n\n## Not included\n- **Naxxramas is not released in 0.6.0.** Its unfinished theme is hidden from the player menu and blocked for ordinary selection. Development assets and internal regression fixtures remain in the source tree for a future update.\n\n## Validation scope\n- Maintainer reported no microfreezes during approximately five minutes of gameplay at x10 speed with the theme active, and accepted the other tested functionality.\n- This does not establish long-session performance or a full native-client regression certification.\n- Release must not be published until the CI verification suite and distribution manifest pass for the exact release commit.\n\n## Install\n1. Close Azeroth Survivors.\n2. Back up the current `AzerothFieldKit` addon folder and `FieldKitDB` SavedVariables.\n3. Replace only the `AzerothFieldKit` folder in your game's `AddOns` directory with the folder from the release ZIP.\n4. Restart the game and open `/fieldkit`.\n\nSource: https://github.com/Maidenquinn/azeroth-fieldkit",
-        "downloads": 142
+        "downloads": 148
       },
       "earlier": [
         {
@@ -3802,7 +3802,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 2310
+      "downloads": 2316
     },
     {
       "id": "azs-spell-meter",
@@ -3832,7 +3832,7 @@
           "AZSSpellMeter": "a0751a7c90ddbc9789e6c835f71e1cc3a6623a2a584b8d51a9c96c93ed10fd17"
         },
         "notes": "- Settings has a Refresh rate under Window, from 0.25 to 2 seconds in 0.25 s steps. It sets how often the meter windows redraw and starts at 1 second. The DPS graph keeps sampling at its own pace, so its line stays as fine. Clicks, tab changes, and settings still redraw at once.\n- A kill no longer redraws the whole meter. It shows on the next redraw, so a big pull with many deaths costs far less.\n- Combat text is read 20 times a second instead of every frame. A death reads it first, so the kill still goes to the spell that landed the last hit.\n- Hits, the boss fight check, window placement, and open tips do less work per frame. Long runs no longer keep every hit's id.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-        "downloads": 1855
+        "downloads": 1881
       },
       "earlier": [
         {
@@ -4253,7 +4253,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 26535
+      "downloads": 26561
     },
     {
       "id": "local-clock",
@@ -4318,7 +4318,7 @@
           "LuckyOdds": "6a66c097663554554e18d026f269a8b7f1b13cc3c28a88440e451a894192b021"
         },
         "notes": "Needs game 0.126.0 or newer.\n\n- The old panel design is back. Lots of you liked the table with a row per card type, so it's now an option next to the new one.\n- Open the cog and hit \"Design\" to flip between New and Old. It remembers your pick.\n- The old design has the same cog, language list, \"Show on selection\" and the new chest and guardian buttons as the new one.\n- Both designs share the same spot on your screen, drag one and the other follows.\n\nInstall: drop the `LuckyOdds` folder into your `AddOns` folder and `/reload`.",
-        "downloads": 5388
+        "downloads": 5408
       },
       "earlier": [
         {
@@ -4404,7 +4404,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 18144
+      "downloads": 18164
     },
     {
       "id": "move-ui",
@@ -4434,7 +4434,7 @@
           "MoveUI": "45958b3a6ecd23d208b99fd29cb0357bf59d0faf55a88a6432238dfc3ce74dbc"
         },
         "notes": "## What's Changed\n* Move UI 1.3.0: modular architecture refactor by @JamieeLee in https://github.com/JamieeLee/MoveUI/pull/2\n\n\n**Full Changelog**: https://github.com/JamieeLee/MoveUI/compare/v1.2.9...v1.3.0",
-        "downloads": 529
+        "downloads": 1090
       },
       "earlier": [
         {
@@ -4520,7 +4520,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 772
+      "downloads": 1333
     },
     {
       "id": "move-anything",
@@ -4550,7 +4550,7 @@
           "MoveAnything": "9ea17cffce77b5f44f9da9d3900914ba63de5f7b2a74ae993fb34980fb202636"
         },
         "notes": "Hot fix to text being truncated when scaling windows due to rounding errors.",
-        "downloads": 933
+        "downloads": 934
       },
       "earlier": [
         {
@@ -4587,7 +4587,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 962
+      "downloads": 963
     },
     {
       "id": "as-tiny-plates",
@@ -4617,7 +4617,7 @@
           "ASTinyPlates": "73962e602ec928f1e8cac3e317ffbdbb8fd4cdd9209ba6934cef5b8e54a6ac5f"
         },
         "notes": "Lets players color the health bars themselves, separately for regular (shrunken) plates and boss/guardian plates, with colorblind-friendly presets.\r\n\r\n## What's Changed\r\n* Add custom bar colors with colorblind presets by @Valorless in https://github.com/Valorless/ASTinyPlates/pull/6\r\n\r\n## \r\n- **Settings window** (`ASTinyPlatesSettings.lua`): each plate type gets a **Custom bar color** checkbox, a color-picker swatch (`ColorPickerFrame`, live preview, Cancel reverts), six colorblind-friendly presets (Okabe-Ito: blue, orange, sky blue, vermillion, yellow, pink, at full brightness to offset the bar texture dimming colors) and a **Reset** button.\r\n- **Off by default**: with the option off, bars keep the game's colors, so nothing changes for existing users.\r\n- **Saved variables**: `bossBarColor`/`bossBarColorOn` and `regularBarColor`/`regularBarColorOn` in `ASTinyPlatesDB`.\r\n- **Applies on every path** (`ASTinyPlates.lua`): the default UI (native bar, which our overlay copies) and SDUI (StatusBars inside its styled visual), for both boss/guardian and regular plates. Re-applied every update, so changes are live.\r\n- **Plate recycling**: each bar's original color is remembered and restored when the override is turned off or a recycled plate switches between boss and regular.\r\n- README documents the feature and the new settings.\r\n\r\n**Full Changelog**: https://github.com/Valorless/ASTinyPlates/compare/v1.4.5...v1.5.6",
-        "downloads": 748
+        "downloads": 757
       },
       "earlier": [
         {
@@ -4687,7 +4687,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1852
+      "downloads": 1861
     },
     {
       "id": "as-drops",
@@ -4717,7 +4717,7 @@
           "ASDrops": "893430930f48dfa673b07d2a04a9697ddf9d1ce4f71dce9af87db141a1a1a803"
         },
         "notes": "Adds an **Always on-top** checkbox to the settings window, so players can choose whether ASDrops sits over the level-up and jewelry cards. It is on by default, saved as `ASDropsDB.onTopOff`, and applies live without a /reload.\r\n\r\n## What's Changed\r\n* Add \"Always on-top\" setting by @Valorless in https://github.com/Valorless/ASDrops/pull/9\r\n\r\n##\r\n- `ASDropsKeepOnTop` now remembers every frame it is given, including GameTooltip. It only calls `AZS_SetOnTopOfScreens(frame, true)` while the option is on.\r\n- New `ASDropsApplyOnTop()` re-applies the setting to all registered frames. It also runs on `VARIABLES_LOADED` and `PLAYER_ENTERING_WORLD`, so the saved value is read after saved variables load. Frames created later follow the current setting.\r\n- On clients without `AZS_SetOnTopOfScreens` the checkbox is disabled, with an explanatory tooltip.\r\n- The settings window now has the section headers **General** (the new option), **Rows** and **Missing-items row**.\r\n- The option is labelled \"Always on-top\".\r\n- README: Features, Saved Variables and a developer note about `ASDropsKeepOnTop` / `ASDropsApplyOnTop`.\r\n\r\n**Full Changelog**: https://github.com/Valorless/ASDrops/compare/v1.6.8...v1.7.9",
-        "downloads": 535
+        "downloads": 542
       },
       "earlier": [
         {
@@ -4734,7 +4734,7 @@
             "ASDrops": "2f6afcb122704c32dcacad6815f94758ce36e04beafc20fd947cb0c1b0ca1d44"
           },
           "notes": "Adds the Scholomance tier 0.5 drop data for all nine classes.\r\n\r\n## What's Changed\r\n* Add Scholomance tier 0.5 drops for all classes by @Valorless in https://github.com/Valorless/ASDrops/pull/8\r\n\r\n## \r\n- `ASDropsZoneData.lua`\r\n  - New `scholomance` zone (between `brm` and `aq`) for warrior, paladin, hunter, rogue, priest, shaman, mage, warlock and druid.\r\n  - Each class has the two pieces per boss: Kirtonos the Herald (Head, Shoulder), Ras Frostwhisper (Chest, Waist), Doctor Theolen Krastinov (Legs, Feet), Lord Alexei Barov (Wrist, Hands), and the Darkmaster Gandling weapon(s) (Main Hand, plus Off Hand for rogue and shaman, Ranged for hunter).\r\n  - All items are Epic, matching the in-game panel.\r\n  - Zone key list in the header comment updated.\r\n- `ASDropsLootIcons.lua`\r\n  - Icons for all new set pieces and weapons, in alphabetical order.\r\n\r\n**Full Changelog**: https://github.com/Valorless/ASDrops/compare/v1.5.7...v1.6.8",
-          "downloads": 153
+          "downloads": 157
         },
         {
           "tag": "v1.5.7",
@@ -4750,7 +4750,7 @@
             "ASDrops": "742a8caaf0ef191cec744d8f0eb689ba80558034fb07f80aa60be54fbc612fed"
           },
           "notes": "## What's Changed\r\n* Keep frames on top of cards; add settings window, minimap button and collected-item options by @Valorless in https://github.com/Valorless/ASDrops/pull/7\r\n\r\n## Keep frames on top of level-up/jewelry cards\r\n- New global helper `ASDropsKeepOnTop(frame)` (in `ASDropsLootIcons.lua`, loaded first). It guards on `AZS_SetOnTopOfScreens`, uses `pcall`, and `GameTooltip` is kept on top once.\r\n- Applied to every frame ASDrops creates (loot bar, icons, borders, resize handles, missing row and its icons, event/update frames). Previously unnamed frames now have unique global names.\r\n- The backpack mirror is intentionally left alone, since the bag stays under the cards.\r\n\r\n## Settings window and minimap button\r\n- New `ASDropsSettings.lua` (added to the `.toc`). A draggable minimap button (angle saved in `ASDropsDB.minimapAngle`) and `/asdrops` or `/asdrops settings` open and close the window. `/asdrops debug` is unchanged.\r\n- Row toggles, default on: show the loot bar (`ASDropsDB.barHidden`) and show the missing-items row (`ASDropsZoneDB.hidden`, the same flag as `/asmissing hide`).\r\n- Missing-row options, default off, saved in `ASDropsZoneDB`:\r\n  - **Show collected items**: collected items are listed in the row.\r\n  - **Greyscale collected items**: desaturated plus a dark overlay.\r\n  - **Green checkmark on collected items**: drawn above the dimming.\r\n  - The greyscale and checkmark boxes are disabled until \"Show collected items\" is on.\r\n- Settings apply live and have gold-titled tooltips.\r\n\r\n## Missing row\r\n- Items are sorted by boss order. Collected items stay in that order. Lists without boss info keep the rarity/name order.\r\n- The \"Missing in … (N)\" label counts only missing items; `/asmissing list` prints only missing items.\r\n\r\n## Docs\r\n- README updated (Features, Commands, Saved Variables, How it works).\r\n\r\n\r\n**Full Changelog**: https://github.com/Valorless/ASDrops/compare/v1.4.6...v1.5.7",
-          "downloads": 541
+          "downloads": 542
         },
         {
           "tag": "v1.4.6",
@@ -4766,7 +4766,7 @@
             "ASDrops": "2a6f6b120576cb9e315cb2ea669824b66dc31d3a321179051e8947a575c08143"
           },
           "notes": "## What's Changed\n* Add README by @Valorless in https://github.com/Valorless/ASDrops/pull/6\n\n\n**Full Changelog**: https://github.com/Valorless/ASDrops/compare/v1.3.4...v1.4.6",
-          "downloads": 71
+          "downloads": 72
         },
         {
           "tag": "v1.3.4",
@@ -4814,12 +4814,12 @@
             "ASDrops": "87ce718689ac06229dbc093f3381623f595cfbd91b3a6d49ad35107b89de1e6f"
           },
           "notes": "## What's Changed\n* Add \"Missing in zone\" icon row and main bar preview by @Valorless in https://github.com/Valorless/ASDrops/pull/1\n* Add release workflow on PR merge; update TOC notes by @Valorless in https://github.com/Valorless/ASDrops/pull/2\n\n## New Contributors\n* @Valorless made their first contribution in https://github.com/Valorless/ASDrops/pull/1\n\n**Full Changelog**: https://github.com/Valorless/ASDrops/commits/v1.1.2",
-          "downloads": 7
+          "downloads": 9
         }
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1321
+      "downloads": 1336
     },
     {
       "id": "azs-max-hit",
@@ -4849,7 +4849,7 @@
           "AZSMaxHit": "4271e0e304d788dfc49bab17beda93d6c64777aabd3eeed81713d65b3d337768"
         },
         "notes": "Tested with game 0.140.0.\r\n\r\n- Numbers no longer reset when you switch away from the browser and come back during a run. The addon now goes by the game's id for the run, on games that have one.\r\n- The window now sorts by Total by default. If you already clicked a column header, your choice is kept.\r\n- Hunter: Kill Command has its own row with its own Hit, Crit and Burst, so its big hits no longer count as the pet's.\r\n- Shaman: the game now reports all of Windfury Weapon together, so its Total under each spell is shared out by how much it hit there. The two Totals are an estimate and still add up to the game's\r\nmeter.\r\n- Updated for game 0.140's new names in every language, including Kill Command and the Tier 0.5 sets' damage lines.",
-        "downloads": 460
+        "downloads": 464
       },
       "earlier": [
         {
@@ -5060,7 +5060,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1452
+      "downloads": 1456
     },
     {
       "id": "vulchans-combat-text",
@@ -5090,7 +5090,7 @@
           "VulchansCombatText": "2834c8c9482c890007a820d19b3454f4a6b1bcc0664adeb49faf9be36e777b79"
         },
         "notes": "**Full Changelog**: https://github.com/Vulchan/Vulchan-s-Combat-Text/compare/v0.3.4...v0.4.14",
-        "downloads": 1220
+        "downloads": 1227
       },
       "earlier": [
         {
@@ -5112,7 +5112,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1379
+      "downloads": 1386
     },
     {
       "id": "azeroth-cursor",
@@ -5142,7 +5142,7 @@
           "AzerothCursor": "0d55473f67df32b3f58a6c641ca6e65246a459e56cd8f362244c6ef0c94694d3"
         },
         "notes": "# Azeroth Cursor 1.2.0 — Optional Class Icons\n\nShow your class crest on the cursor — or keep the ring alone. Marker and icon are\nindependent. Thanks to **Joker / Kohrinthian** for the class masks in\n[PR #2](https://github.com/Maidenquinn/AzerothCursor/pull/2)!\n\n## Optional class icon\n\n- Toggle **Class icon** / **Icône de classe** (**off by default**).\n- Use the icon alone, the ring marker alone, or both together.\n- All nine classes, including Rogue / Voleur, as circular white masks that tint\n  with your marker color.\n- Dedicated **class icon size** slider (8–120).\n- With the icon on, class-color buttons also choose which crest to display.\n\n## Randomize and polish\n\n- **Random** / **Aléatoire** (and `/azcursor random`): marker stays on; randomizes\n  halo, class icon, sliders, color and icon token.\n- Live cursor overlay while options are open.\n- Preview keeps the same marker/icon proportions as the real cursor.\n- Texture reload when switching class so preview and live stay in sync.\n\n## Download and update\n\nDownload **AzerothCursor-1.2.0.zip** below. Close the game, replace the `AzerothCursor`\nfolder in your active `benilla-config/AddOns` directory, keep `AzerothCursorDB`, and restart.\nOpen the cyan minimap button or `/azcursor`.\n\nUse the attached player ZIP rather than GitHub's automatic source archive.\nYour saved settings and original-cursor default are preserved. No other addon is required.\n\n## Validation\n\nNative Lua 5.0.3 regression tests cover optional/independent class icons, all nine\nmasks, Random, preview proportions, FR/EN, class colors, scaled maps and persistence.\nRuntime syntax, TOC/version consistency and all twenty TGA assets pass as well.\n\nTests simulate FrameXML behavior; keep an eye on native rendering after `/reload`.\n\n[Full changelog](https://github.com/Maidenquinn/AzerothCursor/blob/v1.2.0/CHANGELOG.md) · [Report an issue](https://github.com/Maidenquinn/AzerothCursor/issues)",
-        "downloads": 392
+        "downloads": 393
       },
       "earlier": [
         {
@@ -5180,7 +5180,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 710
+      "downloads": 711
     },
     {
       "id": "big-cursor",
@@ -5210,12 +5210,12 @@
           "BigCursor": "dfecc5a7cfe54566009a9b290f98ab0370e905d99697ead5ec219cb9bb360fd4"
         },
         "notes": "Tired of losing track of your mouse cursor in the middle of the action? Big Cursor makes it easier to spot your cursor in-game with a larger, more visible pointer. A simple, lightweight quality-of-life addon designed to help you keep your cursor in sight when you need it most.",
-        "downloads": 486
+        "downloads": 488
       },
       "earlier": [],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 486
+      "downloads": 488
     },
     {
       "id": "cursor-reticle",
@@ -5245,7 +5245,7 @@
           "CursorReticle": "2d23a30d757d92ab729b0c0848c065d07530b450724961edd9daf0223cd2ef10"
         },
         "notes": "**Fixed**\n- The Cooldown sweep tab finds your spells again. A game update had stopped it from finding them.\n\n**New**\n- Save tab: save your cursor setups under a name, each with a small preview, then rename them or switch between them.\n- Share cursors: export a saved cursor as a code, or import someone else's.\n- Reset all: resets every tab at once (your saved cursors are kept).\n- Window size slider at the top of the options window.\n- The options window is now the same size on every tab.\n- The dot and crosshair can now be up to 50 px.\n\n**Project page:** https://github.com/Muffla/CursorReticle\n\nDownload **CursorReticle.zip** below and replace your old `CursorReticle` folder in `AddOns`.",
-        "downloads": 934
+        "downloads": 941
       },
       "earlier": [
         {
@@ -5283,7 +5283,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1046
+      "downloads": 1053
     },
     {
       "id": "as-builder",
@@ -5313,7 +5313,7 @@
           "ASBuilder": "2a76edc8c20f84e809518065da6060068ab1c291cda99f8268abe94c467b7907"
         },
         "notes": "Small fix.\n\n- The \"Find more build\" link at the bottom of the planner now points to asbuilds.app (it had the wrong address before).",
-        "downloads": 3481
+        "downloads": 3517
       },
       "earlier": [
         {
@@ -5659,7 +5659,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 32686
+      "downloads": 32722
     },
     {
       "id": "azerloot",
@@ -5689,7 +5689,7 @@
           "Azerloot": "a98e83443617629d7d974cd746786833a8c6cfdf6bd4951efdd5f315913f4b70"
         },
         "notes": "Builds can now plan which cards to banish, and the Chronicle shows your co-op party at the press of a button. Co-op runs are counted correctly again, the best run goes by level, and the wishlist window keeps its size wherever you put it. Most of this came from player feedback, thank you!\r\n\r\n⛔ Banish\r\n\r\n* Every build has three banish places under its jewelry, in a small triangle. Click the + to choose: two lists, Spells and Jewelry.\r\n* Any card can be banished, the build's own spells and the starting spell too: you keep the spell, but no more upgrades for it are offered, so the ones you want come more often (for example, a Magma Totem build banishing three of its other spells).\r\n* In a run, the wishlist window shows the banished cards in a row under the build's card. The game does not tell addons which cards it offers or which you banished, so click an icon once you have banished it: it turns grey with a green tick. The marks start fresh every run.\r\n* The Chronicle keeps each run's banish list with your marks (\"Banish 2/3\" on the build line, the cards on hovering it).\r\n* Build codes carry the banish list. Older codes and older versions of Azerloot still work, without it.\r\n\r\n🛠️ Builds\r\n\r\n* The spell places are numbered 1 to 6, for the order to take them in.\r\n* Battle traits in two columns, the page's rows evenly spaced, Strengths and weaknesses keep their five lines.\r\n* Paladins, Shamans and Druids have a Relic place instead of Ranged.\r\n\r\n📖 Chronicle\r\n\r\n* Best run: survived first, then the higher level, then the longer time. Damage no longer decides, and your best runs are measured anew once.\r\n* Co-op: going down no longer ends a run in the book. Before, a run was cut at your first fall and carried on as if in endless mode; such runs are repaired, and those that reached endless mode count as survived.\r\n* Co-op runs are marked in the list, e.g. \"Alterac Valley (Co-op)\".\n…",
-        "downloads": 1060
+        "downloads": 1074
       },
       "earlier": [
         {
@@ -5885,7 +5885,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 7586
+      "downloads": 7600
     },
     {
       "id": "azeroth-stats",
@@ -5915,7 +5915,7 @@
           "AzerothStats": "9a2a317a8da542a58fc461f1770b99f9cdde4d8179d82d88810d0a9dcfee37d8"
         },
         "notes": "# Azeroth Stats 2.0.4\n\nCommunity feedback, safer backups and UI polish (12 November 2026)\n\n- **Analyze Run:** Highlights display up to four recent build-journal events per page with navigation.\n- **Settings:** clearer descriptions for Effects, Summons, Combat Intelligence and record sounds, with reviewed French and English text.\n- **Minimap:** refinements for circular/square icons, centered native ring and glyph, theme switching, and removal of square-grain artifacts in round mode.\n- **Abandoned runs:** conservative read-only preview (`/azstats abandon preview 2`), temporary History-only hide (`/azstats abandon hide 2`) and show (`/azstats abandon show`). Favorites and cumulative totals stay untouched; no automatic run deletion.\n- **Backups:** skip unnecessary full-database cloning for identical automatic backups with validated, bounded comparison; improve handling of invalid live data and legacy backup roots. Existing manual/automatic backups remain compatible.\n- **Diagnostics:** `/azstats storage` reports retained runs and backup snapshot counts; synthetic size/timing benchmarks and a metadata-only file size tool are provided for troubleshooting.\n- **WoW Logs AS:** retained SavedVariables structure and separate manual AZST1 export preserved; no network upload, no new remote co-op talent/equipment inference.\n- **Compatibility:** no SavedVariables schema migration, loss-inducing compaction, or compression; storage bytes may remain large with multiple snapshots.",
-        "downloads": 310
+        "downloads": 319
       },
       "earlier": [
         {
@@ -5932,7 +5932,7 @@
             "AzerothStats": "177f7c5ef69f15cf5d0dc1a6d396c0b5997613358b418087cdaa3d96542f4173"
           },
           "notes": "# Azeroth Stats 2.0.2\n\nCombat stream safety and normalized run comparison (6 November 2026)\n\n- **Run comparison:** add per-second comparisons for recorded damage, damage taken, healing and kills, calculated only when each run has a positive recorded duration and the corresponding metric.\n- **Missing/partial data:** leave absent values unavailable instead of silently treating them as zero; retain partial-run context.\n- **Combat Intelligence:** cap malformed oversized native event pages to 256 events and flag truncated data; reject negative or invalid dropped-event counts.\n- **Regression tests:** cover oversized combat batches, invalid drop counters, normalized comparison deltas and zero-duration runs.\n- **Validation:** offline checks and Lot 1 regression passed on commit `af2506c` (Actions run 42279116019); owner confirmed seven native acceptance checks PASS.\n- **Limits:** combat event collection is opt-in, partial, and not a replacement for the game's official damage meter; no new game API for confirmed killing blows, healing events or damage direction is assumed.",
-          "downloads": 403
+          "downloads": 405
         },
         {
           "tag": "v2.0.0",
@@ -6028,7 +6028,7 @@
             "AzerothStats": "b58c07e56a7670c220e6bd729d6392a3c03bb0e03acddbf97080c00c5e2c46f3"
           },
           "notes": "# Azeroth Stats 1.7.0-beta.1 — Edit Your Stats\n\nManage your local history and reset exactly the entries you choose, directly from the addon.\n\n## Per-page editing\n- Use **Edit page** and the **...** menu on rows/cards, including featured survival, DPS and kills records.\n- Reset one record metric, one nemesis source, or one canonical spell/accessory/companion trend while retaining other entries.\n- Remove individual favorites or unprotected retained runs.\n- Hide/show other rows reversibly; restore hidden rows from the page. Combat/character/calculated rows use visibility preferences, preserving original totals and contribution percentages.\n\nTargeted record/Nemesis/Trends resets apply to the chosen entry across **all classes**, between runs. The confirmation states that scope. Historical combat values, build snapshots and available co-op comparison snapshots remain intact.\n\n## Manage local data\n- Open **Settings > Manage local data** or `/azstats data`.\n- Clean up one run, class/global retained history, or Nemesis/Records/Trends/Favorites independently.\n- Identify a selected run with its illustrated recap, class, difficulty, outcome and available metrics.\n- Review explicit deleted/kept summaries, then use an action-specific red confirmation button. Back/Cancel do not erase anything.\n- Full reset keeps settings and requires the exact typed **RESET** token plus an explicit between-run phase.\n- Old retained runs cannot repopulate reset entries through reloads or late observations. New runs collect normally.\n- Fourteen-language labels, bounded saved preferences/reset masks, and corrected Storage-button spacing.\n\nDeleting history keeps cumulative totals. Removing favorites unpins their source runs against future history cleanup. Data deletion has no runtime undo; use Hide/Show when you only want to tidy a page.\n\n## Download and update\nDownload **AzerothStats-1.7.0-beta.1.zip**. The separate source-review archive is for reviewers.\n…",
-          "downloads": 409
+          "downloads": 410
         },
         {
           "tag": "v1.6.2-beta.1",
@@ -6044,7 +6044,7 @@
             "AzerothStats": "4faa11ded4b314ca318b5e6c33f753ddfe998cea8e5a3beb22414b37f12b8512"
           },
           "notes": "# Azeroth Stats 1.6.2-beta.1 — HUD Editor Hotfix\n\nAddresses **My bar** disappearing behind the main window when changing a statistic or scope, and the gear seeming unable to reopen it.\n\n## Changes\n\n- Dropdowns now belong to the window that owns their control. Editor dropdowns no longer promote the main window above My bar.\n- Editor/menu frame levels are recalculated when opening/refreshing. Automatic main-window promotion is disabled only while editing and restored on close.\n- Clicking the gear or `/azstats hud` to refocus an already open editor preserves its unsaved draft.\n- Independent editor position/scale, Apply/Cancel and existing history/settings are preserved.\n\nThe maintainer confirmed the dev.1 fix in game. This beta is published for broader testing, including the original reporter; no claim is made that unrelated client/UI errors are resolved.\n\n## Download and update\n\nDownload **AzerothStats-1.6.2-beta.1.zip**. The separate source-review archive is for reviewers.\n\nClose the game completely, replace the addon files in your active AddOns directory, preserve your existing `AzerothStatsDB`, then restart. Verify `/azstats` displays **1.6.2-beta.1**. No settings/history reset is required.\n\n## Please retest\n\n1. Open the HUD gear or `/azstats hud`.\n2. Change several metrics and scopes, including a paginated menu.\n3. Click/move the main window, then use the gear again. My bar should remain accessible and keep uncommitted changes while already open.\n4. Check Cancel/Apply and ordinary class/history menus afterwards.\n\nIf it still disappears, share the version, exact sequence, screenshot/video and any Lua error. Please hide private information.\n\n[Full changelog](https://github.com/Maidenquinn/AzerothStats/blob/v1.6.2-beta.1/AzerothStats/CHANGELOG.md) · [Validation](https://github.com/Maidenquinn/AzerothStats/blob/v1.6.2-beta.1/docs/RELEASE-VALIDATION-1.6.2-beta.1.md) · [Report an issue](https://github.com/Maidenquinn/AzerothStats/issues)\n…",
-          "downloads": 113
+          "downloads": 115
         },
         {
           "tag": "v1.6.1-beta.1",
@@ -6060,7 +6060,7 @@
             "AzerothStats": "aecfd0998fa3a7fd1aa55c763889847a43e9edc55211006632d586e99ff12963"
           },
           "notes": "# Azeroth Stats 1.6.1-beta.1 — Co-op, Build Journal & UX\n\nA clearer way to find your runs, review group performance and follow your build's progression.\n\n## What's changed\n\n- **Co-op context:** observed multiplayer runs are marked in History, recent-run context, selectors and reports. The displayed player count belongs to the last shared snapshot, not every player ever present.\n- **Group reports:** available player damage/DPS, group totals, sample size, supported rankings/contributions and top-spell/source tooltips. `/azstats coop` opens the selected/current/latest run report. Independently captured or incomplete samples remain partial and do not produce invented team totals/ranks.\n- **Observed Build journal:** timestamped rank/equipment changes and global-stat checkpoints, before/after values and category filters. Logging avoids ordinary stat fluctuations. Initial states are baselines, and partial/limited observations remain explicit. `/azstats journal` opens it.\n- **Searchable History:** literal text search plus result, observed co-op and favorite filters alongside class/difficulty. Summary cards describe the filtered retained list. Reset clears filters; missing party evidence never labels a run solo.\n- **Clearer navigation:** Usage becomes Trends; companion-history links lead to run reports. Run menus share identity/context. Combat/Character drilldowns keep the selected run.\n- **More accurate labels:** official provenance is assigned per matching summary field; partial co-op headings stay neutral. Large DPS is compact on revised widgets with exact values on hover.\n- **Safer history retention:** reductions that would remove details ask for confirmation showing the current removal count. Cancel keeps history/settings; changed impact requires confirmation again. Protected favorites, live run and cumulative ledgers stay protected.\n- **Accessibility/localization:** improved body-text fitting, new labels in all fourteen languages and updated CJK glyph coverage.\n…",
-          "downloads": 96
+          "downloads": 97
         },
         {
           "tag": "v1.6.0-beta.2",
@@ -6076,7 +6076,7 @@
             "AzerothStats": "d251bf39f6a5e2115b44d1f0e22b41140f73d76a9e328a2c266e517e49c58afc"
           },
           "notes": "# Azeroth Stats 1.6.0-beta.2 — Chroniques, Heroic & Run Comparison\n\nA new interface, a configurable stats bar, and a better way to revisit your runs.\n\n**Verified addon distribution.** The maintainer reports game-team permission to post Azeroth Stats as a verified addon, received on 28 October 2026. This remains a beta; approval is not independent security certification.\n\nThis release updates the version and approval/distribution documentation. Runtime behavior is unchanged from 1.6.0-beta.1. The experimental build journal in draft PR #5 is excluded.\n\n## What's new\n\n- **Chroniques interface:** illustrated Overview, grouped navigation, consistent layouts across all eleven destinations, readable combat columns, heart Favorites and fourteen languages.\n- **Your stats bar:** choose up to eight metrics with independent global/class/current-run scopes, order, dimensions, opacity, text size, icons and labels. The independent editor previews changes; Apply saves and Cancel restores. No duplicate run timer by default.\n- **Run reports:** open a recorded run to inspect totals, damage sources, spells/equipment, available co-op snapshots and class records identified at the official summary. A dismissible 30-second notice offers the report without forcing the window open.\n- **Compare two runs:** select A and B, inspect signed/percentage differences, compare sources/ranks/equipment and swap the sides. Matching class/zone/known difficulty is suggested first; different context, identical runs and missing values are explicit. Each equipment column keeps its own historical tooltip.\n- **Game 0.121 compatibility:** retain observed Normal/Heroic I-V and filter History by difficulty. Older runs without the field remain unknown. Lifetime aggregates still combine difficulties and are labeled accordingly.\n…",
-          "downloads": 609
+          "downloads": 610
         },
         {
           "tag": "v1.6.0-beta.1",
@@ -6091,7 +6091,7 @@
           "folders": {
             "AzerothStats": "9e30cfc8592d15c8faf7ed3a505f610f727b6097d8b0d329f4f2b4a49a90bae0"
           },
-          "downloads": 16
+          "downloads": 18
         },
         {
           "tag": "v1.5.1-review.1",
@@ -6106,7 +6106,7 @@
           "folders": {
             "AzerothStats": "682845e395fd7b28cbf8214d04a2c1164e6f8e07b7160622d7fa9055e78a73fb"
           },
-          "downloads": 15
+          "downloads": 17
         },
         {
           "tag": "v1.5.0-beta.1",
@@ -6121,7 +6121,7 @@
           "folders": {
             "AzerothStats": "0d4650ae308df3f413975879975fc4da8500596ef26db90ba5bae242c1f5eb60"
           },
-          "downloads": 54
+          "downloads": 55
         },
         {
           "tag": "v1.4.0-beta.1",
@@ -6141,7 +6141,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 3946
+      "downloads": 3967
     },
     {
       "id": "azeroth-hub",
@@ -6204,7 +6204,7 @@
             "AzerothHub": "ab7522f676a2a11a8e98545d5981d0139342780a29a8236d914e36d61bcf45c4"
           },
           "notes": "## Azeroth Hub 0.7.3\n\nLanguage dropdown in the top bar next to **Appearance** (Automatic + all 14 game languages).\n\n### Install\n`AzerothHub-0.7.3.zip` → `AddOns` → `/reload`",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "tag": "v0.7.2",
@@ -6220,7 +6220,7 @@
             "AzerothHub": "f448418a64f4366f69161afa7dfe13052e469bd7cc0d045ed0d320a4d7f1fb58"
           },
           "notes": "## Azeroth Hub 0.7.2\n\n- Language in **Appearance** (plus Hub → Language)\n- **Back to Hub** closes the native options window\n- Collapsible left sections (With settings / catalog)\n- French accents; Hub first in the settings list\n\n### Install\n`AzerothHub-0.7.2.zip` → `AddOns` → `/reload`",
-          "downloads": 6
+          "downloads": 9
         },
         {
           "tag": "v0.7.1",
@@ -6289,7 +6289,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 245
+      "downloads": 249
     }
   ]
 }
