@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-12T19:43:21.226650612Z",
+  "generated": "2026-12-13T19:09:21.828911053Z",
   "discord_checked": "2026-11-04",
   "addons": [
     {
@@ -31,7 +31,7 @@
           "AetherHUD": "76669716061d7adbc522392b792d5c9c0b03da2abd9e25e0c7c0a907e650af9d"
         },
         "notes": "Boss warnings, run records with personal bests, and pointers to downed party members.\n\n## New\n\n- **Boss warnings:** the last 10 seconds before each boss show as a big countdown over your hero, with the boss's name (red, or gold for the final boss) and the raid-warning sound as it starts. A boss that turns enraged flashes ENRAGED for a moment.\n- **Run records:** when a run ends, a record opens with the result and 12 numbers: time, level, kills, damage per second, damage, gold, bosses, elites, guardians, caches, damage taken and magnets. Under each is your best for that zone and class, or a gold **NEW BEST** where you beat it. Time counts the fastest win, or in a run you lost, the longest you lasted. Your last 30 runs are listed on the right. `/aether runs` opens it any time.\n- **Downed allies (co-op):** when a party member goes down, a plate names them with how far they are (in reach, close, in sight, far) or how far along your revive is. A pulsing red gem on the minimap's ring and a small compass on their party frame point to where they lie (north-up, like the minimap).\n- `/aether` has two more switches: the boss-warning sound, and whether the run record opens by itself when a run ends. There's also a **Run records** button.\n\n## Notes\n\n- Bests are kept per zone and class (endless runs separately), shared by every hero on your account, and saved when you leave the world.\n- Every new part can be switched off in `/aether`, and moved with `/aether unlock`.\n\n## Install\n\n1. Download `AetherHUD.zip` below.\n2. Delete the old `AetherHUD` folder from `benilla-config/AddOns/`, then unzip the new one there, so you end up with `benilla-config/AddOns/AetherHUD/AetherHUD.toc`.\n   **Browser:** Options → AddOns → install the zip.\n\nYour settings and frame positions carry over.\n\nSHA-256 of `AetherHUD.zip`: `11f2955a1706b84bb427f148de792d27d305b78a52a9190b089cf00a3481265e`",
-        "downloads": 1483
+        "downloads": 1484
       },
       "earlier": [
         {
@@ -69,7 +69,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1532
+      "downloads": 1533
     },
     {
       "id": "blackwell-ui",
@@ -99,7 +99,7 @@
           "BlackwellUI": "f5e227e4370609ca8c662d2a1d2f7410606e56c09ec0172a477b17e915fec783"
         },
         "notes": "Two requests from the Discord, thanks for the feedback!\n\n## Raid markers from the unit frames\n\n- **Right click** the hero, target, pet or party frames to open the game's unit menu, including **Raid Target Icon**.\n- **Left click** targets the unit (target of target is clickable too).\n- Raid target icons now show on the hero, target and party frames.\n\n## Revive bar\n\n- New round bar for party revives: how far a friend is bringing you back, or how far you are bringing a friend back, in the game's own wording for your language.\n- It replaces the game's revive bar while it is on. Switch it off, set its width and colour under `/bw` → Cast Bar → Revive bar. Move it with `/bw unlock`.\n\n## Install\n\nDownload `BlackwellUI.zip` below and extract it to `AzerothSurvivors\\benilla-config\\AddOns\\` (replace the old `BlackwellUI` folder). Your settings are kept.",
-        "downloads": 967
+        "downloads": 971
       },
       "earlier": [
         {
@@ -355,7 +355,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 4127
+      "downloads": 4131
     },
     {
       "id": "keijin-ui",
@@ -385,7 +385,7 @@
           "KeijinUI": "03ba5bc202d35b17f7b5878e38af261bde408169ae1ad69feba4664522631f6f"
         },
         "notes": "# KeijinUI 5.0.5\n\n## English\n\n* Fixed-position and fallback combat text animations sleep when idle and reuse animation scratch records. Native hit processing reads shared settings once per frame with new hits. Statistics reuse sorting records and skip unchanged text; periodic redraws remain limited to once per 0.25 seconds.\n* Player and target frames skip unchanged text, colours and debuff icons while retaining fallback polling for native run data.\n* Shared update work: unchanged HUD text and colours are skipped, layout traversal and row records are reused, viewport reads are shared within each clamp pass, and panel renderers refresh once per settings change. The profiler separates HUD, statistics and the final layout check.\n* Cache and guardian markers reuse navigation records and skip unchanged positions, textures and text. Minimap movement smoothing is included in `/kui perf`.\n* Fixed a nameplate error on the Lua 5.0 client when plates appear, disappear or are reenabled.\n* Optional performance diagnostics: `/kui perf 10` samples calls and approximate memory growth per module for 10 seconds. `/kui perf log on` saves the last five runs with a snapshot after 30 seconds and minute averages for FPS, memory and combat density. Long runs are compacted while preserving their beginning; `/kui perf log show` displays a summary in three minute groups. Both tools are off by default.\n\n## Deutsch\n\n* Animationen fester und klassischer Schadenszahlen pausieren im Leerlauf und verwenden Hilfsdaten erneut. Die native Trefferverarbeitung liest gemeinsame Einstellungen einmal je Frame mit neuen Treffern. Statistiken verwenden Sortierdatensätze erneut und überspringen unveränderte Texte; regelmäßige Aktualisierungen bleiben auf einmal je 0,25 Sekunden begrenzt.\n* Spieler und Zielanzeigen überspringen unveränderte Texte, Farben und Debuffsymbole. Die regelmäßige Prüfung der nativen Rundendaten bleibt erhalten.\n…",
-        "downloads": 956
+        "downloads": 964
       },
       "earlier": [
         {
@@ -402,7 +402,7 @@
             "KeijinUI": "1cdc130c161280d945e080e3394bb2b85831cfceca74ed19b41981b5aa9df41f"
           },
           "notes": "# KeijinUI 5.0.4\n\n## English\n\n* Performance with many enemies: nameplates and floating combat text do far less work per frame, the build bar, advisor, pace tracker and cache markers only recalculate when something changed, and combat log parsing creates far less garbage.\n* Totems: the counter is no longer cut off at two digits and the remaining time sits a few pixels higher.\n\n## Deutsch\n\n* Leistung bei vielen Gegnern: Namensplaketten und Schadenszahlen erledigen pro Bild deutlich weniger Arbeit, Buildleiste, Buildtipps, Pace-Indikator und Cachemarkierungen rechnen nur noch bei Änderungen neu, und die Kampflogauswertung erzeugt deutlich weniger Datenmüll.\n* Totems: der Zähler wird bei zweistelligen Werten nicht mehr abgeschnitten und die Restzeit sitzt ein paar Pixel höher.\n\n**Install:** download `KeijinUI-5.0.4.zip` below (not \"Source code\") and unpack it into your AddOns folder so that `AddOns/KeijinUI/KeijinUI.toc` exists, then restart the game. Settings and positions stay.\n\n**Installation:** `KeijinUI-5.0.4.zip` unten herunterladen (nicht \"Source code\") und in den AddOns Ordner entpacken, sodass `AddOns/KeijinUI/KeijinUI.toc` existiert, dann das Spiel neu starten. Einstellungen und Positionen bleiben.\n\nFull history / Vollständiger Verlauf: [CHANGELOG.md](https://github.com/KeijinDE/KeijinUI_modern-as-ui/blob/v5.0.4/KeijinUI/CHANGELOG.md)",
-          "downloads": 240
+          "downloads": 241
         },
         {
           "tag": "v5.0.3",
@@ -418,7 +418,7 @@
             "KeijinUI": "7fe120e37c2a5179153b821f79a90720a924a2907d92de393eb04bf712a40231"
           },
           "notes": "# KeijinUI 5.0.3\n\n## English\n\n* Performance with many enemies: nameplates, combat log parsing, unit frames and the damage meter do less work per frame.\n\n## Deutsch\n\n* Leistung bei vielen Gegnern: Namensplaketten, Kampflogauswertung, Einheitenfenster und Schadensanzeige erledigen weniger Arbeit pro Bild.\n\n**Install:** download `KeijinUI-5.0.3.zip` below (not \"Source code\") and unpack it into your AddOns folder so that `AddOns/KeijinUI/KeijinUI.toc` exists, then restart the game. Settings and positions stay.\n\n**Installation:** `KeijinUI-5.0.3.zip` unten herunterladen (nicht \"Source code\") und in den AddOns Ordner entpacken, sodass `AddOns/KeijinUI/KeijinUI.toc` existiert, dann das Spiel neu starten. Einstellungen und Positionen bleiben.\n\nFull history / Vollständiger Verlauf: [CHANGELOG.md](https://github.com/KeijinDE/KeijinUI_modern-as-ui/blob/v5.0.3/KeijinUI/CHANGELOG.md)",
-          "downloads": 470
+          "downloads": 471
         },
         {
           "tag": "v5.0.2",
@@ -434,7 +434,7 @@
             "KeijinUI": "2463dab7e5ba39616f6f807180d200b50836669027a811773c7be7a0cd8b089a"
           },
           "notes": "# KeijinUI 5.0.2\n\n## English\n\n* Support for the new hunter ability Kill Command (game 0.141.0): name, icon and spell book link.\n\n## Deutsch\n\n* Unterstützung der neuen Jägerfähigkeit Tötungsbefehl (Spiel 0.141.0): Name, Symbol und Zauberbuchzuordnung.\n\n**Install:** download `KeijinUI-5.0.2.zip` below (not \"Source code\") and unpack it into your AddOns folder so that `AddOns/KeijinUI/KeijinUI.toc` exists, then restart the game. Settings and positions stay.\n\n**Installation:** `KeijinUI-5.0.2.zip` unten herunterladen (nicht \"Source code\") und in den AddOns Ordner entpacken, sodass `AddOns/KeijinUI/KeijinUI.toc` existiert, dann das Spiel neu starten. Einstellungen und Positionen bleiben.\n\nFull history / Vollständiger Verlauf: [CHANGELOG.md](https://github.com/KeijinDE/KeijinUI_modern-as-ui/blob/v5.0.2/KeijinUI/CHANGELOG.md)",
-          "downloads": 269
+          "downloads": 270
         },
         {
           "tag": "v5.0.1",
@@ -450,7 +450,7 @@
             "KeijinUI": "fafa279796093d31520f9f3ecf4661a9eb2dd8133aadd61babc0bca19765a119"
           },
           "notes": "# KeijinUI 5.0.1\n\n## English\n\n* Build bar: the target count now has its own row \"Targets\" below the spell icons, and the cooldown row is labelled \"CD\". Thanks to AvA for the idea.\n\n## Deutsch\n\n* Buildleiste: Die Zielanzahl hat jetzt eine eigene Zeile \"Ziele\" unter den Zaubersymbolen, und die Abklingzeitzeile ist mit \"CD\" beschriftet. Danke an AvA für die Idee.\n\n**Install:** download `KeijinUI-5.0.1.zip` below (not \"Source code\") and unpack it into your AddOns folder so that `AddOns/KeijinUI/KeijinUI.toc` exists, then restart the game. Settings and positions stay.\n\n**Installation:** `KeijinUI-5.0.1.zip` unten herunterladen (nicht \"Source code\") und in den AddOns Ordner entpacken, sodass `AddOns/KeijinUI/KeijinUI.toc` existiert, dann das Spiel neu starten. Einstellungen und Positionen bleiben.\n\nFull history / Vollständiger Verlauf: [CHANGELOG.md](https://github.com/KeijinDE/KeijinUI_modern-as-ui/blob/v5.0.1/KeijinUI/CHANGELOG.md)",
-          "downloads": 581
+          "downloads": 582
         },
         {
           "tag": "v5.0.0",
@@ -466,7 +466,7 @@
             "KeijinUI": "0955b4d96d5b737ee2ada1117e7973afa340976e54299149c10d304db14a128a"
           },
           "notes": "# KeijinUI 5.0.0\n\n## English\n\n* **World markers:** A symbol with the distance in yards now floats above chests, guardian lairs and guardians in the game world. Chests, lairs and guardians can be switched on separately on the new settings page \"World markers\" (Run & Map), and you can set a maximum distance.\n* **Downed party members:** Fallen party members get a marker with name and distance in the world, and show as \"Downed\" in the party window. This can be switched off on the same page.\n* **Target count on the build bar:** A small number at the bottom left of a spell icon shows how many enemies the spell hits, read from its tooltip. This also works for abilities without a spellbook slot, such as Rockbiter Weapon. Option \"Show target count\".\n* **Diagnostic command:** `/kui probe` writes client data into the saved variables so bug reports can include it.\n* **Jewelry collection:** The window can be moved and its position is saved. It sits correctly above or below the settings window and no longer redraws constantly, which fixes the FPS loss while it is open.\n* **Loot display:** \"Only new loot\" now filters the display only. Switching it takes effect immediately on the loot of the current run, also in message mode. \"(already collected)\" is recognised more reliably.\n* **Names with special characters:** Names such as those with ß are now recognised regardless of the system language.\n\n## Deutsch\n\n* **Weltmarker:** Über Truhen, Wächterhorten und Wächtern schwebt jetzt ein Symbol mit der Entfernung in Yards. Truhen, Horte und Wächter lassen sich auf der neuen Einstellungsseite \"Weltmarker\" (Run & Karte) einzeln schalten, außerdem gibt es eine größte Entfernung.\n* **Gefallene Mitspieler:** Gefallene Mitspieler bekommen in der Welt einen Marker mit Name und Entfernung und erscheinen im Partyfenster als \"Am Boden\". Das lässt sich auf derselben Seite abschalten.\n…",
-          "downloads": 48
+          "downloads": 49
         },
         {
           "tag": "v4.7.1",
@@ -482,7 +482,7 @@
             "KeijinUI": "6120fcddb41be4ab9f1cb6ef5a06543c250935340ef0d147cfdb610ea5a1605c"
           },
           "notes": "# KeijinUI 4.7.1\n\n## English\n\n* **Class changes between runs:** player health colours, self-target colours, class resources, totems and character identity use the class reported for the current run. Once that run ends, the native class takes over until the next zone report. Message order handles reports received at the same time, without requiring a settings reset.\n* **Optional banner diagnostics:** `/kui messages test` enables a diagnostic mode after a UI reload. It is off by default, reports whether the game honours banner suppression, and preserves later changes made in the game options.\n* **Update instructions:** the installation guide now explains replacing the complete addon folder, checking the TOC path and identifying the game installation being started. Saved settings are stored separately.\n\n## Deutsch\n\n* **Klassenwechsel zwischen Runs:** Spielerfarbe, Farbe beim Selbstziel, Klassenressourcen, Totems und Charakteranzeige verwenden die vom aktuellen Run gemeldete Klasse. Nach Runende gilt bis zur nächsten Zonenmeldung wieder die native Klasse. Auch gleichzeitig empfangene Meldungen werden in ihrer tatsächlichen Reihenfolge berücksichtigt. Kein Einstellungsreset nötig.\n* **Optionale Bannerdiagnose:** `/kui messages test` aktiviert nach einem Neuladen der Oberfläche einen Testmodus. Er ist standardmäßig aus, meldet, ob das Spiel die Bannerunterdrückung berücksichtigt, und erhält spätere Änderungen in den Spieloptionen.\n* **Updateanleitung:** Die Installationsanleitung erklärt den vollständigen Austausch des Addonordners, die richtige Position der TOC und die Prüfung der gestarteten Spielinstallation. Gespeicherte Einstellungen liegen getrennt.\n\n**Install:** download `KeijinUI-4.7.1.zip` below (not \"Source code\") and unpack it into your AddOns folder so that `AddOns/KeijinUI/KeijinUI.toc` exists, then restart the game. Settings and positions stay.\n…",
-          "downloads": 833
+          "downloads": 834
         },
         {
           "tag": "v4.7.0",
@@ -498,7 +498,7 @@
             "KeijinUI": "bcff4cc65528ee03ae042cb782be098e0c224844717cf329cfc11aa1a6600585"
           },
           "notes": "# KeijinUI 4.7.0\n\n## English\n\n* **Damage numbers fixed in the world:** With a game version that has the combat text feed (0.138 and later), the numbers of your hits, including those of companions, summons and totems, now come directly from the game. With position \"At the enemy\" each number sits over the enemy and moves along when you turn or move. After the enemy dies, the number stays at the spot where it died. It is hidden while that spot is outside the view, and its size adjusts to the distance. This works without nameplates. Absorbed, Reflected and Deflected are now shown too. \"Bundle area hits\" combines identical hits across all enemies. Without the feed (older game versions) everything works as before. In combat this needs noticeably less processing.\n\n* **Damage numbers, list as position:** The list is now the third entry of the \"Position\" setting (At the enemy, Fixed spot, List). The separate \"Show as list\" switch is gone. An old list switch is taken over automatically on load. The list settings only apply with position List. Profiles save all three positions.\n\n* **Windows above level-up and jewelry choices:** In layout mode, click a window and enable \"Above level up and jewelry choices\" under Appearance. The window stays above the choice cards and can be clicked there, and its tooltips are visible there too. Off by default and saved in profiles.\n\n* **Clocks:** The minimap clock shows the client's local time, the time zone setting is gone. The game's local time clock below the minimap can be hidden in Settings, Minimap, \"Show game clock (local time)\", if the game version supports it.\n\n* **Ability icons:** If the spell book returns only the game's question mark as an icon (for example for Rockbiter Weapon), KeijinUI now shows the correct symbol instead, including for timers and damage numbers.\n\n* **Shaman names:** Earthen Bulwark is now called Stormguard and Unleashed Weapons is now called Elemental Sunder, with the new talent texts in all languages.\n…",
-          "downloads": 617
+          "downloads": 618
         },
         {
           "tag": "v4.6.2",
@@ -514,7 +514,7 @@
             "KeijinUI": "ee7723618411fc865dc05d717f6e634338e39b9ebc283b0d181179b760eb56ee"
           },
           "notes": "# KeijinUI 4.6.2\n\n## English\n\n* **Totem display:** a new window in the style of the companion display shows the reworked shaman totems with their icon, count and maximum, plus the remaining time. The time pauses with the run. In layout mode the window can be moved and scaled, and it can be switched off in the settings.\n\n* **Appearance in layout mode:** background opacity and section titles can now be set directly in the layout window, in sync with the settings page. The layout window is also much more compact.\n\n* **Shaman rework:** Rockbiter and Stormstrike, as well as the new enhancement talents, now have names in all languages and matching icons in build and damage displays. Flametongue Weapon, Windfury Weapon and the other shaman talents are also shown in the damage meter in the selected language instead of in German.\n\n* **Character window:** values are no longer cut off, all labels in a column use the same font size, and labels no longer briefly jump to German when new values arrive from the game. Unchanged values no longer trigger an unnecessary recalculation.\n\n* **Settings dropdowns:** the lists (for example the language selection) show their entries again; they were hidden behind the list background.\n\n* **Game update compatibility:** data adjusted to the current game update. The native minimap clock still has no addon control. The game's banner messages cannot currently be hidden, because the game ignores the setting intended for this. A movable replacement will follow once this is fixed.\n\n## Deutsch\n\n* **Totemanzeige:** Ein neues Fenster im Stil der Begleiteranzeige zeigt die überarbeiteten Schamanentotems mit Symbol, Anzahl und Obergrenze sowie der Restzeit. Die Restzeit pausiert mit dem Run. Im Layoutmodus lässt sich das Fenster verschieben und skalieren, in den Einstellungen kann es abgeschaltet werden.\n…",
-          "downloads": 719
+          "downloads": 720
         },
         {
           "tag": "v4.6.1",
@@ -530,7 +530,7 @@
             "KeijinUI": "b12fc813b5a67bed921a90b1fa3ea4a251ede95eef299f2949dfb37389c786f5"
           },
           "notes": "# KeijinUI 4.6.1\n\n## English\n\n* **Damage reduction label:** the run value formerly labelled Armor is now called Damage reduction in the character window and character stats, matching what it does. The character window rows are slightly wider; where the full name does not fit, a short form is shown there (\"DMG reduction\" in English, \"Réd. dégâts\" in French). In the settings, search still finds the value under \"Armor\" and \"Rüstung\".\n\n* **Language switch:** after a language switch, which reloads the interface, the character window shows the run values in the new language straight away instead of the normal values until the next value change. A zone change or new run reliably resets the remembered values.\n\n* **Character window text:** long lines such as Melee attack and Ranged attack are no longer cut off with ellipsis dots; the font is scaled down to fit instead.\n\n* **Run overview:** custom width, row count or font no longer adds the two-line spacing to the single-line boss list. Bosses and guardians use the same compact spacing, including scaled panels.\n\n* **Game clock compatibility:** the new native minimap clock has no documented addon control. KeijinUI keeps its header clock; hiding or moving the new clock is not currently supported.\n\n## Deutsch\n\n* **Bezeichnung Schadensreduktion:** Der Run-Wert, der bisher „Rüstung“ hieß, heißt im Charakterfenster und bei den Charakterwerten jetzt „Schadensreduktion“, passend zu seiner Wirkung. Die Zeilen im Charakterfenster sind etwas breiter; wo der volle Begriff nicht passt, steht dort eine Kurzform (Französisch „Réd. dégâts“, Englisch „DMG reduction“). In den Einstellungen findet die Suche den Wert weiterhin auch unter „Armor“ und „Rüstung“.\n\n* **Sprachwechsel:** Nach einem Sprachwechsel, der die Oberfläche neu lädt, zeigt das Charakterfenster die Run-Werte sofort wieder in der neuen Sprache statt bis zur nächsten Werteänderung die normalen Werte. Ein Zonenwechsel oder neuer Run nimmt die gemerkten Werte zuverlässig zurück.\n…",
-          "downloads": 474
+          "downloads": 475
         },
         {
           "tag": "v4.6.0",
@@ -546,7 +546,7 @@
             "KeijinUI": "155f18c3a043ce66b51006127da0ff665d2365f9dfe6f4c0bfdcaf4058ee2924"
           },
           "notes": "# KeijinUI 4.6.0\n\n## English\n\n* **Performance:** much less work per frame while nothing changes (run overview, bars, layout). Unchanged sizes, positions, colours and visibility are no longer written again every 0.1 seconds, and the layout is no longer recalculated by position queries in between. Fixes the FPS drop and stutter since 4.5.0.\n* **Panel headers:** the headers of the run, damage, critical hits and run overview panels no longer reach into the first row, also with thin headers and custom panel sizes (bug since 4.5.0). Thin headers keep 4 units of space to the content, and the damage tabs match the thin strip.\n* **Settings during a run:** the selected main tab, subpage and scroll position are remembered until a new run or entering the world. Navigation stays in session memory only.\n* **Settings and layout mode:** opening layout mode temporarily hides settings and restores the same location when leaving with Done, Escape or the toggle key, only if settings were open before.\n* **Global layout controls:** Grid and snapping, the Shift hint and Overall UI scale (64 to 150 percent) now live in the Layout mode active window. The scale still applies on release. Removed the Size & Position settings page and its search entries.\n* **Windows appear when their module is switched on:** windows whose module is switched on in the running game (FPS, party, summons, buffs, statistics, run overview, combat text list) now show at once at their saved or standard position; before, some stayed invisible or had no layout grip. A reset or resolution change made while a module was off also applies when it is switched on again.\n…",
-          "downloads": 580
+          "downloads": 581
         },
         {
           "tag": "v4.5.0",
@@ -561,7 +561,7 @@
           "folders": {
             "KeijinUI": "4335840d330d0eae67be3ac2ecbe0f35ccb3395fd9feb174d0eba8787c0888d1"
           },
-          "downloads": 914
+          "downloads": 915
         },
         {
           "tag": "v4.4.0",
@@ -576,7 +576,7 @@
           "folders": {
             "KeijinUI": "4f65fa3b8be5b08f68856e47bf13f8e22020322e78113bc4d4fffcf9701ab410"
           },
-          "downloads": 518
+          "downloads": 519
         },
         {
           "tag": "v4.3.2",
@@ -591,7 +591,7 @@
           "folders": {
             "KeijinUI": "cef4fd44421fd9839df90b5b5552908776e7e2215180f9ad7746915e809850be"
           },
-          "downloads": 232
+          "downloads": 233
         },
         {
           "tag": "v4.3.1",
@@ -606,7 +606,7 @@
           "folders": {
             "KeijinUI": "96fbd5a06655971740697fa7fff7c0207ecb5b9070034d64b1283ad0698741bf"
           },
-          "downloads": 56
+          "downloads": 57
         },
         {
           "tag": "v4.3.0",
@@ -621,7 +621,7 @@
           "folders": {
             "KeijinUI": "afe43c5e66cc93e0c3227db127cd66aa79ddcadc05ba3253955afa274f1ef0fd"
           },
-          "downloads": 22
+          "downloads": 23
         },
         {
           "tag": "v4.2.2",
@@ -636,7 +636,7 @@
           "folders": {
             "KeijinUI": "fdfe75eee561bc011e8944f240b613822c6e100e7505f14cfc7d37e33609f546"
           },
-          "downloads": 456
+          "downloads": 458
         },
         {
           "tag": "v4.2.1",
@@ -651,7 +651,7 @@
           "folders": {
             "KeijinUI": "55685b2561b87beae7c731ab9206448ffd90c931e1530bad98f349b4697cea73"
           },
-          "downloads": 207
+          "downloads": 210
         },
         {
           "tag": "v4.2.0",
@@ -666,7 +666,7 @@
           "folders": {
             "KeijinUI": "f294845bd438888afc4054cd7ff13be47602e711916edfc8228886db082fea00"
           },
-          "downloads": 58
+          "downloads": 59
         },
         {
           "tag": "v4.1.0-beta.1",
@@ -681,7 +681,7 @@
           "folders": {
             "KeijinUI": "07dc5020b06fe3006d425bd72159b9237c8e7c1464bc95c5289b07858eefb2fb"
           },
-          "downloads": 79
+          "downloads": 80
         },
         {
           "tag": "v4.0.2",
@@ -696,7 +696,7 @@
           "folders": {
             "KeijinUI": "0615f10b7fa37dd100c007ec497ff7c9d36c18479ea9f9c965208d292527c773"
           },
-          "downloads": 368
+          "downloads": 369
         },
         {
           "tag": "v4.0.1",
@@ -711,7 +711,7 @@
           "folders": {
             "KeijinUI": "1d0f2c435b28a8adda2b6edee2ede05745c3cd151938e6c2bc75d857021bec6c"
           },
-          "downloads": 81
+          "downloads": 82
         },
         {
           "tag": "v4.0.0",
@@ -726,7 +726,7 @@
           "folders": {
             "KeijinUI": "ca5d0c86974fcf1fffcfa97632b8c93a4a4667f41cd3ade96fe4cff6a8f9d7c6"
           },
-          "downloads": 24
+          "downloads": 25
         },
         {
           "tag": "v3.7.1",
@@ -741,7 +741,7 @@
           "folders": {
             "KeijinUI": "52b09b15e6aeca36b530e2ba9a448f5feae568b36f324fb70af9377c658d1f98"
           },
-          "downloads": 246
+          "downloads": 247
         },
         {
           "tag": "v3.7.0-beta.1",
@@ -756,7 +756,7 @@
           "folders": {
             "KeijinUI": "50dd3b025ed2575e90feb45e80857b113508165830bf1f78460d296ef8b8223f"
           },
-          "downloads": 46
+          "downloads": 47
         },
         {
           "tag": "v3.6.1",
@@ -771,7 +771,7 @@
           "folders": {
             "KeijinUI": "bb73b1da8dfa7dc668c5aec9b8e20565d75ac7b3dab45e395dd50e339ab2e9ba"
           },
-          "downloads": 84
+          "downloads": 85
         },
         {
           "tag": "v3.6.0",
@@ -786,7 +786,7 @@
           "folders": {
             "KeijinUI": "236d38508fd4a00335c1a9e401c59d847b26f00b3b14a52a71db20ef80c9d386"
           },
-          "downloads": 184
+          "downloads": 185
         },
         {
           "tag": "v3.5.6",
@@ -801,7 +801,7 @@
           "folders": {
             "KeijinUI": "9dd0e6c300debed635d14629910850bf399d88965acbf843cc1668be7c9bdce9"
           },
-          "downloads": 103
+          "downloads": 104
         },
         {
           "tag": "v3.5.5",
@@ -816,7 +816,7 @@
           "folders": {
             "KeijinUI": "bc6b88376a4e5539afb38038df773a3d6d55caa2f1fcc2779185bca943a5dc0e"
           },
-          "downloads": 21
+          "downloads": 22
         },
         {
           "tag": "v3.5.4",
@@ -831,7 +831,7 @@
           "folders": {
             "KeijinUI": "69e7affbb7e0920c0a3643c0e19fab35e0581cdb0699e6453e4492a7c035d06d"
           },
-          "downloads": 26
+          "downloads": 27
         },
         {
           "tag": "v3.5.3",
@@ -846,7 +846,7 @@
           "folders": {
             "KeijinUI": "bf1622644f8ce0bf00725774d50405a8c3df7cfca7d0f907a5a85732f0c010fa"
           },
-          "downloads": 35
+          "downloads": 36
         },
         {
           "tag": "v3.5.2",
@@ -861,7 +861,7 @@
           "folders": {
             "KeijinUI": "6c06e578075e4e51c5e5ee5f98aa5bec71f0d83a42287301983053083b9b75ee"
           },
-          "downloads": 54
+          "downloads": 55
         },
         {
           "tag": "v3.5.1",
@@ -876,7 +876,7 @@
           "folders": {
             "KeijinUI": "b1cfd0660ccc9e0d04ea4c99cb6ce5db3490bab689eecb6320818fe3ac65b584"
           },
-          "downloads": 45
+          "downloads": 46
         },
         {
           "tag": "v3.5.0",
@@ -891,7 +891,7 @@
           "folders": {
             "KeijinUI": "b9eca91c5a55011f7fec7ac3bcccb4890a064937d52ac3fc150a43abda80cfb1"
           },
-          "downloads": 121
+          "downloads": 122
         },
         {
           "tag": "v3.4.2",
@@ -906,7 +906,7 @@
           "folders": {
             "KeijinUI": "84c9cda80a641327be74ce531f9b8d870abbf23bcb95fddae144b686e853ee98"
           },
-          "downloads": 139
+          "downloads": 140
         },
         {
           "tag": "v3.4.1",
@@ -921,7 +921,7 @@
           "folders": {
             "KeijinUI": "c6091a068900454ac7f17f080c455303e1f80dab70eb2aadd053ce8698b4f870"
           },
-          "downloads": 106
+          "downloads": 107
         },
         {
           "tag": "v3.4.0",
@@ -936,7 +936,7 @@
           "folders": {
             "KeijinUI": "12a69e8861e2a3f0afc7d591dd4571df85719f4aa2d3990b6feed751a4c4d482"
           },
-          "downloads": 20
+          "downloads": 21
         },
         {
           "tag": "v3.3.0",
@@ -951,7 +951,7 @@
           "folders": {
             "KeijinUI": "97de9f91df2d7f35b3950bfe49aedba0e9a62d600c5f3bbafdb8833295bd6229"
           },
-          "downloads": 123
+          "downloads": 124
         },
         {
           "tag": "v3.2.0",
@@ -966,7 +966,7 @@
           "folders": {
             "KeijinUI": "7f67f5929d8425d403a62e42aabfceeabd2fc72848e16db33696f87f5f13d16e"
           },
-          "downloads": 41
+          "downloads": 42
         },
         {
           "tag": "v3.1.1",
@@ -981,7 +981,7 @@
           "folders": {
             "KeijinUI": "8a1d7a0e75b04f5fdbe01919f867c1f705ee9ad2b9f2b95461ac0256f0848062"
           },
-          "downloads": 136
+          "downloads": 137
         },
         {
           "tag": "v3.1.0",
@@ -996,7 +996,7 @@
           "folders": {
             "KeijinUI": "53a2712edbda1bf89080b8af645fdcc63716833f908bb7ffce064a4e721f71f0"
           },
-          "downloads": 36
+          "downloads": 37
         },
         {
           "tag": "v3.0.0",
@@ -1011,7 +1011,7 @@
           "folders": {
             "KeijinUI": "53c7a19e46936760bebe999b3b2667550be6bd2a86c007aba8f5a9ee7772921d"
           },
-          "downloads": 196
+          "downloads": 197
         },
         {
           "tag": "v2.2.0",
@@ -1026,7 +1026,7 @@
           "folders": {
             "KeijinUI": "d85bfe1e6bbeddd634731ecf232a277eb52321d6a46d92b2c45a90ac053b9df0"
           },
-          "downloads": 117
+          "downloads": 118
         },
         {
           "tag": "v2.1.0",
@@ -1041,7 +1041,7 @@
           "folders": {
             "KeijinUI": "4b34e1f06ae9e8b333d8c0e9f8bc54e64613df8aaf4348703eeeec84bbfa52b1"
           },
-          "downloads": 32
+          "downloads": 34
         },
         {
           "tag": "v2.0.1",
@@ -1056,7 +1056,7 @@
           "folders": {
             "KeijinUI": "bd7270d6d6d9f714924ac5a024af4a00da2c2432c7e841de569b3fcc361ece99"
           },
-          "downloads": 163
+          "downloads": 164
         },
         {
           "tag": "v2.0.0",
@@ -1071,7 +1071,7 @@
           "folders": {
             "KeijinUI": "40671c280736a1a63fa0cbcfdc30e212bed1efe03bf6c315fb8772326fccde97"
           },
-          "downloads": 23
+          "downloads": 24
         },
         {
           "tag": "v1.1.1",
@@ -1086,7 +1086,7 @@
           "folders": {
             "KeijinUI": "23a14e07ef294e647b98665bdf7a2f9f8a4196806f086b3353f96c876608d107"
           },
-          "downloads": 123
+          "downloads": 124
         },
         {
           "tag": "v1.0.3",
@@ -1101,7 +1101,7 @@
           "folders": {
             "KeijinUI": "f81bed62dbfaf61be169d09e2c10120702163ce8aac2464c4f7281ee9b6c7563"
           },
-          "downloads": 66
+          "downloads": 68
         },
         {
           "tag": "v1.0.2",
@@ -1116,7 +1116,7 @@
           "folders": {
             "KeijinUI": "e463fce116e2082cb237a89e4293cf893fb4b35be015c705a26f5f70422d34cb"
           },
-          "downloads": 30
+          "downloads": 33
         },
         {
           "tag": "v1.0.1",
@@ -1131,7 +1131,7 @@
           "folders": {
             "KeijinUI": "3ac288a5d9638aec7a562418af6d2c3b77e74af42fdf283f275d7155a3d8b6d3"
           },
-          "downloads": 25
+          "downloads": 26
         },
         {
           "tag": "v1.0.0",
@@ -1146,7 +1146,7 @@
           "folders": {
             "KeijinUI": "bf560815e4d68a7dc1cef24365408df9a537e4bfcca19349ab12a836d7fee02f"
           },
-          "downloads": 23
+          "downloads": 24
         }
       ],
       "doesnt_mix_with": [
@@ -1157,7 +1157,7 @@
         "KeijinAchievements"
       ],
       "notes": [],
-      "downloads": 11166
+      "downloads": 11231
     },
     {
       "id": "survivor-ui",
@@ -1189,7 +1189,7 @@
           "SurvivorUI": "e759c62200d36a70b3c2ba2f0c6f30509550c81abb5389e1e2eb2d9919d086cf"
         },
         "notes": "**A hotfix for the Jewelry Collection.**\n\n#### Hotfixes\n\n- **Jewelry Collection:** a class amulet with no spell in its name, such as Winter's Embrace or The Legionlord's Medallion, now sits with its own class's amulets and no longer shows among the common amulets or to other classes. The ones already found move on their own; one the collection cannot place comes back the next time you wear it.\n\nUnzip `SurvivorUI-v3.0.68.zip` into the game's AddOns folder, or let the launcher do it: `SurvivorUI-Installer.zip`, below (launcher 1.12.1; a launcher from 1.6.1 takes it by itself).",
-        "downloads": 4575
+        "downloads": 4622
       },
       "earlier": [
         {
@@ -2005,7 +2005,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 43838
+      "downloads": 43885
     },
     {
       "id": "survivor-ui-classic",
@@ -2035,7 +2035,7 @@
           "SurvivorUIClassic": "322dfc5629fa87c0daa3d60d78719ca168dfcd37d427812eb83a68ba5a9a25d8"
         },
         "notes": "**A hotfix for an error on heals while Survivor UI is the one in use.**\n\n#### Hotfixes\n\n- **Healing numbers:** with both addons installed and Survivor UI chosen, a heal no longer brings up a `CombatColumns.lua` error. SurvivorUI Classic now leaves the heals alone while it stands aside.\n\nSurvivorUI Classic is a branch of [Survivor UI](https://github.com/morderous/survivor-ui) in the game's own look. It works on its own: neither addon needs the other.\n\n## Install\n\n**With the launcher:** download `SurvivorUI-Installer.zip` below (launcher 1.12.1), unzip it and open `SurvivorInstaller.exe`. On a PC with no launcher before it, it installs SurvivorUI Classic and Survivor UI by itself once the game is there. If you already have a launcher, in the **Addons** tab pick **SurvivorUI Classic** and click **Install**. A new version then comes by itself once the game is closed, unless you untick **Auto update**.\n\n**By hand:** unzip `SurvivorUIClassic-0.2.24.zip` into `benilla-config\\AddOns\\`, so you have `AddOns\\SurvivorUIClassic`, then restart the game.",
-        "downloads": 791
+        "downloads": 799
       },
       "earlier": [
         {
@@ -2411,7 +2411,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 9671
+      "downloads": 9679
     },
     {
       "id": "survivors-dragon-ui",
@@ -2441,7 +2441,7 @@
           "SurvivorsDragonUi": "72aa22a59bffb824feff4c92e90e2c876115d8592b1e5630e54e6fd2502b311e"
         },
         "notes": "Addon package for **SurvivorsDragonUi 3.2.102**.\r\n\r\n## Install\r\n\r\n1. Download [SurvivorsDragonUi.zip](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/SurvivorsDragonUi.zip) from the latest release.\r\n2. In the game, open **Options → AddOns → Open AddOns Folder**.\r\n3. Extract the ZIP and put the `SurvivorsDragonUi` folder there.\r\n4. Enable the addon and enter a run. Type `/sdui` to set it up.\r\n\r\nFor a manual Windows install, open the folder containing `AzerothSurvivors.exe` and place the addon in `benilla-config/AddOns/`. The finished path should be:\r\n\r\n```text\r\nbenilla-config/AddOns/SurvivorsDragonUi/SurvivorsDragonUi.toc\r\n```\r\n\r\n**Optional Windows auto-update:** Download [avrt.dll](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/avrt.dll) and place it beside `AzerothSurvivors.exe`. It updates the addon before the game starts. If checking or downloading fails or takes more than 10 seconds, the game starts with your installed copy. Enable the addon in **Options → AddOns**.\r\n\r\nRemove `avrt.dll` to stop automatic updates. It cannot be used alongside another mod that needs the same filename. See [details and troubleshooting](updater/README.md).\r\n\r\n**Playing in a browser?** Open **Options → AddOns → install a .zip** and choose the downloaded ZIP.\r\n\r\n<details>\r\n<summary>Windows settings and older installations</summary>\r\n\r\nThe game keeps addons, addon data, options, key bindings, chat windows and camera settings in `benilla-config` beside `AzerothSurvivors.exe`. On the first launch after this folder change, it copies addons and settings from older folders, keeping newer changes and filling in missing settings. Characters are unaffected.\r\n\r\n</details>",
-        "downloads": 2129
+        "downloads": 2272
       },
       "earlier": [
         {
@@ -3207,7 +3207,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 103768
+      "downloads": 103911
     },
     {
       "id": "bordo-ui",
@@ -3237,7 +3237,7 @@
           "BordoUI": "3495ce53962753a238d4298882bc65119b6e1b98b588e600a2c5380fd76c5e4c"
         },
         "notes": "**Full Changelog**: https://github.com/threenox/BordoUI/compare/v2.8.17...v2.8.18",
-        "downloads": 867
+        "downloads": 873
       },
       "earlier": [
         {
@@ -3334,7 +3334,7 @@
             "BordoUI": "13244fdc3a41f2d5b61d4901b141be38cdd70fc364c8377e9b6c95f96d8704a9"
           },
           "notes": "**Full Changelog**: https://github.com/threenox/BordoUI/compare/v2.8.11...v2.8.12",
-          "downloads": 16
+          "downloads": 17
         },
         {
           "tag": "v2.8.11",
@@ -3433,7 +3433,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1913
+      "downloads": 1920
     },
     {
       "id": "creed-ui",
@@ -3832,7 +3832,7 @@
           "AZSSpellMeter": "a0751a7c90ddbc9789e6c835f71e1cc3a6623a2a584b8d51a9c96c93ed10fd17"
         },
         "notes": "- Settings has a Refresh rate under Window, from 0.25 to 2 seconds in 0.25 s steps. It sets how often the meter windows redraw and starts at 1 second. The DPS graph keeps sampling at its own pace, so its line stays as fine. Clicks, tab changes, and settings still redraw at once.\n- A kill no longer redraws the whole meter. It shows on the next redraw, so a big pull with many deaths costs far less.\n- Combat text is read 20 times a second instead of every frame. A death reads it first, so the kill still goes to the spell that landed the last hit.\n- Hits, the boss fight check, window placement, and open tips do less work per frame. Long runs no longer keep every hit's id.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-        "downloads": 2276
+        "downloads": 2299
       },
       "earlier": [
         {
@@ -3865,7 +3865,7 @@
             "AZSSpellMeter": "22b1c2c1e12f3189cc316a56cee41c84c65a8201436dd06755f0cae47ff52f35"
           },
           "notes": "- Lightning Overload's kills are shared by Lightning Bolt and Chain Lightning, the same way its damage is.\n- Righteous Hammer is grouped under Hammer of Wrath.\n- Hover a spell to see its biggest crit, including a talent opened under that spell.\n- Opening a spell's talents keeps those rows and leaves their layout in place, so the list does less work on each refresh.\n- The columns sit closer together. The Damage column is labeled Dmg.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-          "downloads": 1969
+          "downloads": 1971
         },
         {
           "tag": "v1.39.1",
@@ -4253,7 +4253,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 27058
+      "downloads": 27083
     },
     {
       "id": "local-clock",
@@ -4318,7 +4318,7 @@
           "LuckyOdds": "6a66c097663554554e18d026f269a8b7f1b13cc3c28a88440e451a894192b021"
         },
         "notes": "Needs game 0.126.0 or newer.\n\n- The old panel design is back. Lots of you liked the table with a row per card type, so it's now an option next to the new one.\n- Open the cog and hit \"Design\" to flip between New and Old. It remembers your pick.\n- The old design has the same cog, language list, \"Show on selection\" and the new chest and guardian buttons as the new one.\n- Both designs share the same spot on your screen, drag one and the other follows.\n\nInstall: drop the `LuckyOdds` folder into your `AddOns` folder and `/reload`.",
-        "downloads": 5748
+        "downloads": 5766
       },
       "earlier": [
         {
@@ -4335,7 +4335,7 @@
             "LuckyOdds": "fde6c47577480e926afd5e39d4ab15933e6e1d476e87b9967334382a3c2b0c30"
           },
           "notes": "Needs game 0.126.0 or newer.\n\n- New panel layout. Luck is big at the top, Spells/Rings/Trinkets and Amulets sit side by side with Rare, Epic and Legendary in the middle.\n- A new button flips the panel between portrait and landscape. The landscape one is a wide, short strip.\n- New settings button (the cog) opens a small window with the language and \"Show on selection\" (same as `/lucky top`).\n- The panel now speaks the same languages as ASBuilder: English, Chinese, Spanish, French, Portuguese, Russian, German, Japanese, Turkish and Korean.\n- New icons for the chest and guardian lair buttons and for the layout button.\n\nInstall: drop the `LuckyOdds` folder into your `AddOns` folder. The new icons need a full game restart, `/reload` is not enough.",
-          "downloads": 5986
+          "downloads": 5987
         },
         {
           "tag": "v0.7.0",
@@ -4351,7 +4351,7 @@
             "LuckyOdds": "b022ab1b4bff0c0ed61a97b96fa53692c25e8b5aaf14e3c45cf8c3b879217eb4"
           },
           "notes": "Needs game 0.126.0 or newer.\n\n- The odds panel now stays above the level-up and new-item cards, so you can see your odds while you pick.\n- `/lucky top` turns that off if you'd rather keep the panel under the cards.\n- The panel icons are drawn in frames of their own so they stay bright over the cards.\n\nInstall: drop the `LuckyOdds` folder into your `AddOns` folder.",
-          "downloads": 2889
+          "downloads": 2891
         },
         {
           "tag": "v0.6.0",
@@ -4404,7 +4404,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 18527
+      "downloads": 18548
     },
     {
       "id": "move-ui",
@@ -4617,7 +4617,7 @@
           "ASTinyPlates": "73962e602ec928f1e8cac3e317ffbdbb8fd4cdd9209ba6934cef5b8e54a6ac5f"
         },
         "notes": "Lets players color the health bars themselves, separately for regular (shrunken) plates and boss/guardian plates, with colorblind-friendly presets.\r\n\r\n## What's Changed\r\n* Add custom bar colors with colorblind presets by @Valorless in https://github.com/Valorless/ASTinyPlates/pull/6\r\n\r\n## \r\n- **Settings window** (`ASTinyPlatesSettings.lua`): each plate type gets a **Custom bar color** checkbox, a color-picker swatch (`ColorPickerFrame`, live preview, Cancel reverts), six colorblind-friendly presets (Okabe-Ito: blue, orange, sky blue, vermillion, yellow, pink, at full brightness to offset the bar texture dimming colors) and a **Reset** button.\r\n- **Off by default**: with the option off, bars keep the game's colors, so nothing changes for existing users.\r\n- **Saved variables**: `bossBarColor`/`bossBarColorOn` and `regularBarColor`/`regularBarColorOn` in `ASTinyPlatesDB`.\r\n- **Applies on every path** (`ASTinyPlates.lua`): the default UI (native bar, which our overlay copies) and SDUI (StatusBars inside its styled visual), for both boss/guardian and regular plates. Re-applied every update, so changes are live.\r\n- **Plate recycling**: each bar's original color is remembered and restored when the override is turned off or a recycled plate switches between boss and regular.\r\n- README documents the feature and the new settings.\r\n\r\n**Full Changelog**: https://github.com/Valorless/ASTinyPlates/compare/v1.4.5...v1.5.6",
-        "downloads": 842
+        "downloads": 845
       },
       "earlier": [
         {
@@ -4687,7 +4687,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1947
+      "downloads": 1950
     },
     {
       "id": "as-drops",
@@ -4717,7 +4717,7 @@
           "ASDrops": "893430930f48dfa673b07d2a04a9697ddf9d1ce4f71dce9af87db141a1a1a803"
         },
         "notes": "Adds an **Always on-top** checkbox to the settings window, so players can choose whether ASDrops sits over the level-up and jewelry cards. It is on by default, saved as `ASDropsDB.onTopOff`, and applies live without a /reload.\r\n\r\n## What's Changed\r\n* Add \"Always on-top\" setting by @Valorless in https://github.com/Valorless/ASDrops/pull/9\r\n\r\n##\r\n- `ASDropsKeepOnTop` now remembers every frame it is given, including GameTooltip. It only calls `AZS_SetOnTopOfScreens(frame, true)` while the option is on.\r\n- New `ASDropsApplyOnTop()` re-applies the setting to all registered frames. It also runs on `VARIABLES_LOADED` and `PLAYER_ENTERING_WORLD`, so the saved value is read after saved variables load. Frames created later follow the current setting.\r\n- On clients without `AZS_SetOnTopOfScreens` the checkbox is disabled, with an explanatory tooltip.\r\n- The settings window now has the section headers **General** (the new option), **Rows** and **Missing-items row**.\r\n- The option is labelled \"Always on-top\".\r\n- README: Features, Saved Variables and a developer note about `ASDropsKeepOnTop` / `ASDropsApplyOnTop`.\r\n\r\n**Full Changelog**: https://github.com/Valorless/ASDrops/compare/v1.6.8...v1.7.9",
-        "downloads": 589
+        "downloads": 594
       },
       "earlier": [
         {
@@ -4766,7 +4766,7 @@
             "ASDrops": "2a6f6b120576cb9e315cb2ea669824b66dc31d3a321179051e8947a575c08143"
           },
           "notes": "## What's Changed\n* Add README by @Valorless in https://github.com/Valorless/ASDrops/pull/6\n\n\n**Full Changelog**: https://github.com/Valorless/ASDrops/compare/v1.3.4...v1.4.6",
-          "downloads": 76
+          "downloads": 77
         },
         {
           "tag": "v1.3.4",
@@ -4819,7 +4819,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1404
+      "downloads": 1410
     },
     {
       "id": "azs-max-hit",
@@ -4849,7 +4849,7 @@
           "AZSMaxHit": "4271e0e304d788dfc49bab17beda93d6c64777aabd3eeed81713d65b3d337768"
         },
         "notes": "Tested with game 0.140.0.\r\n\r\n- Numbers no longer reset when you switch away from the browser and come back during a run. The addon now goes by the game's id for the run, on games that have one.\r\n- The window now sorts by Total by default. If you already clicked a column header, your choice is kept.\r\n- Hunter: Kill Command has its own row with its own Hit, Crit and Burst, so its big hits no longer count as the pet's.\r\n- Shaman: the game now reports all of Windfury Weapon together, so its Total under each spell is shared out by how much it hit there. The two Totals are an estimate and still add up to the game's\r\nmeter.\r\n- Updated for game 0.140's new names in every language, including Kill Command and the Tier 0.5 sets' damage lines.",
-        "downloads": 510
+        "downloads": 514
       },
       "earlier": [
         {
@@ -5060,7 +5060,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1532
+      "downloads": 1536
     },
     {
       "id": "vulchans-combat-text",
@@ -5090,7 +5090,7 @@
           "VulchansCombatText": "2834c8c9482c890007a820d19b3454f4a6b1bcc0664adeb49faf9be36e777b79"
         },
         "notes": "**Full Changelog**: https://github.com/Vulchan/Vulchan-s-Combat-Text/compare/v0.3.4...v0.4.14",
-        "downloads": 1290
+        "downloads": 1291
       },
       "earlier": [
         {
@@ -5112,7 +5112,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1452
+      "downloads": 1453
     },
     {
       "id": "azeroth-cursor",
@@ -5142,7 +5142,7 @@
           "AzerothCursor": "0d55473f67df32b3f58a6c641ca6e65246a459e56cd8f362244c6ef0c94694d3"
         },
         "notes": "# Azeroth Cursor 1.2.0 — Optional Class Icons\n\nShow your class crest on the cursor — or keep the ring alone. Marker and icon are\nindependent. Thanks to **Joker / Kohrinthian** for the class masks in\n[PR #2](https://github.com/Maidenquinn/AzerothCursor/pull/2)!\n\n## Optional class icon\n\n- Toggle **Class icon** / **Icône de classe** (**off by default**).\n- Use the icon alone, the ring marker alone, or both together.\n- All nine classes, including Rogue / Voleur, as circular white masks that tint\n  with your marker color.\n- Dedicated **class icon size** slider (8–120).\n- With the icon on, class-color buttons also choose which crest to display.\n\n## Randomize and polish\n\n- **Random** / **Aléatoire** (and `/azcursor random`): marker stays on; randomizes\n  halo, class icon, sliders, color and icon token.\n- Live cursor overlay while options are open.\n- Preview keeps the same marker/icon proportions as the real cursor.\n- Texture reload when switching class so preview and live stay in sync.\n\n## Download and update\n\nDownload **AzerothCursor-1.2.0.zip** below. Close the game, replace the `AzerothCursor`\nfolder in your active `benilla-config/AddOns` directory, keep `AzerothCursorDB`, and restart.\nOpen the cyan minimap button or `/azcursor`.\n\nUse the attached player ZIP rather than GitHub's automatic source archive.\nYour saved settings and original-cursor default are preserved. No other addon is required.\n\n## Validation\n\nNative Lua 5.0.3 regression tests cover optional/independent class icons, all nine\nmasks, Random, preview proportions, FR/EN, class colors, scaled maps and persistence.\nRuntime syntax, TOC/version consistency and all twenty TGA assets pass as well.\n\nTests simulate FrameXML behavior; keep an eye on native rendering after `/reload`.\n\n[Full changelog](https://github.com/Maidenquinn/AzerothCursor/blob/v1.2.0/CHANGELOG.md) · [Report an issue](https://github.com/Maidenquinn/AzerothCursor/issues)",
-        "downloads": 411
+        "downloads": 414
       },
       "earlier": [
         {
@@ -5180,7 +5180,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 740
+      "downloads": 743
     },
     {
       "id": "big-cursor",
@@ -5313,7 +5313,7 @@
           "ASBuilder": "2a76edc8c20f84e809518065da6060068ab1c291cda99f8268abe94c467b7907"
         },
         "notes": "Small fix.\n\n- The \"Find more build\" link at the bottom of the planner now points to asbuilds.app (it had the wrong address before).",
-        "downloads": 4008
+        "downloads": 4027
       },
       "earlier": [
         {
@@ -5330,7 +5330,7 @@
             "ASBuilder": "47076745dc7e5e6b1cdc5c4872cc2145a7758a0a339bc9ac2543cedb90092996"
           },
           "notes": "Updated for game 0.140.0.\n\n- Hunter: Kill Command replaces Explosive Trap, with its new legendary amulet, Heart of the Packlord. Your saved builds switch Explosive Trap to Kill Command on their own, and so do imported codes.\n- Amulet tooltips match the game again: Heart of the Packlord, Ice Barrier and Power Word: Shield (The Eternal Talisman) now raise the absorb cap, Eye of the Tempest adds +35% Stormstrike damage to bosses, elites and Guardians, and Amulet of the Inferno no longer lists its Consecration damage.\n- Spell, amulet and effect names are updated in every language.",
-          "downloads": 3160
+          "downloads": 3162
         },
         {
           "tag": "v1.12.0",
@@ -5346,7 +5346,7 @@
             "ASBuilder": "04bcad578db0f748853a979fbb9686dc539b083805594a4305d8e7b189a9f08b"
           },
           "notes": "Matched with the website, and the example builds are gone.\n\n- A build now has one note instead of one per stage, same as on the website. It can be up to 2000 characters. If you import an older build with several notes, the first filled one is kept.\n- \"Fill empty slots before upgrading\" is always on now, so the checkbox is gone.\n- A banished spell now counts toward the 6 spells, same as on the website. You can still banish up to 3.\n- The Spells tab tooltip in the planner now says \"Please list spells for upgrade priority\".\n- New installs start with no example builds, they were out of date. Your own builds stay as they are.",
-          "downloads": 3803
+          "downloads": 3804
         },
         {
           "tag": "v1.11.0",
@@ -5362,7 +5362,7 @@
             "ASBuilder": "ca6d7629fc09af6acf3de0b5e8f4c3df9d2eaf7d593fc696e7acdb8c6bbe22c4"
           },
           "notes": "Updated for the Shaman changes in game 0.137.0, plus a few things you asked for.\n\n- You can now move builds up and down in the planner's build list. Select a build and use the two arrow buttons above the list. The order stays on your computer.\n- New legendary amulet Heart of the Earthbreaker for Rockbiter Weapon. Eye of the Tempest (Stormstrike), Cinderheart Pendant (Fire Nova) and the Rockbiter effect text are updated to the new values.\n- Stormbound Echoes now also gives you Stormstrike: a build with that talent gets it added on import, like Rockbiter Weapon with Rockbiter Initiation.\n- Legendary amulet effects and amulet stats in the tooltips are now translated too (zh, es, fr, pt, ru, de, ja, tr, ko).",
-          "downloads": 5055
+          "downloads": 5056
         },
         {
           "tag": "v1.10.0",
@@ -5378,7 +5378,7 @@
             "ASBuilder": "3333fb7fdfd28c57a37ca34365a84177569217654da48375c19fb3be5536ba48"
           },
           "notes": "Updated for the Shaman rework (game 0.134.0).\n\n- New Shaman data: 12 spells, the new legendary amulets (Eye of the Tempest, Cinderheart, Winter's Embrace, Earthshatter, Emberwake) and Medallion of the Bladestorm for Rockbiter Weapon. Healing Wave and Lightning Shield have no amulet anymore.\n- Rockbiter Weapon is in the spell list. If a build's talents include Rockbiter Initiation, it gets added to the build on import.\n- Amulet picks from old builds that no longer exist in the game are skipped on import instead of showing up as \"?\".\n- Updated legendary amulet effect texts to match the in-game details panel.",
-          "downloads": 2705
+          "downloads": 2706
         },
         {
           "tag": "v1.9.3",
@@ -5394,7 +5394,7 @@
             "ASBuilder": "96e4b3902f90e4d273f74d5a0ce0147c85aee1c69e1dd6f84cf82fc78ff65ffd"
           },
           "notes": "Amulets no longer disappear from the tracker once you wear one. The main amulet and the alternatives stay at the bottom of the jewelry list and in the selection box, so you can still see what else you planned.",
-          "downloads": 1156
+          "downloads": 1157
         },
         {
           "tag": "v1.9.2",
@@ -5410,7 +5410,7 @@
             "ASBuilder": "6b6da799127490163c288c1ded224ad8d47a8ff2584293fdc6534dddce07abac"
           },
           "notes": "Banish list spells you haven't banished yet now say \"take then banish\" in the tracker instead of \"missing\", so it doesn't look like something is wrong. The text shrinks to fit.",
-          "downloads": 3618
+          "downloads": 3620
         },
         {
           "tag": "v1.9.1",
@@ -5426,7 +5426,7 @@
             "ASBuilder": "1ff67939465a0c580ac24c543a1dff14b40f7fc43a9e6b5a2a5fa460502f2eb5"
           },
           "notes": "General fixes.",
-          "downloads": 366
+          "downloads": 367
         },
         {
           "tag": "v1.9.0",
@@ -5442,7 +5442,7 @@
             "ASBuilder": "c766a54d8371e9fa0b05e26bdbd14f45a6153ceb79170930eb9cc535f533a096"
           },
           "notes": "Needs game 0.126.0 or newer for the card-screen changes.\n\n- The selection helper now shows above the level-up, lair and cache cards: your build's spells, its jewelry and a new priority bar with the spells in order (spells to banish last, with a red cross).\n- Every box can be dragged anywhere and resized from its bottom-right arrow, and each has its own on/off switch in the planner's top bar. /asb reset puts them back.\n- Rounded borders to match the cards, icons at their normal brightness, no more glow.\n- The tracker, the planner and tooltips also stay above the cards.\n- The tracker's Spell:/Jewelry: lines are now a Priority strip: your spells in order, hover for the tooltip.\n- With no build chosen, the tracker lists the spells you took.\n- Removed the \"Card light\" brightness option, the cards stay readable without it.",
-          "downloads": 4169
+          "downloads": 4170
         },
         {
           "tag": "v1.8.2",
@@ -5458,7 +5458,7 @@
             "ASBuilder": "cd13ee06d878b6031629f7ac42ebafd27f42fb38e0d66426d7c13a8ba3267573"
           },
           "notes": "- The \"Build jewelry\" box on the card screen is now split into Rings, Trinkets and Amulets, each with its own title and a glowing line between them.\n- The names under the icons on the card screen are smaller and bolder, sit a bit lower, and long names wrap instead of being cut off with \"...\".\n- Added \"Find more build: asbuilder.app\" to the top bar of the planner.",
-          "downloads": 2809
+          "downloads": 2810
         },
         {
           "tag": "v1.8.1",
@@ -5474,7 +5474,7 @@
             "ASBuilder": "0651f994b45868c2000b58b3816c3e3362711532faabdc4e800fab0aa214a6da"
           },
           "notes": "- Hovering a spell now shows what it does, the same texts as on the website, plus what its legendary amulet adds.\n- Tooltips open next to the mouse now, instead of the bottom right corner.\n- A spell you take in an earlier stage can now be banished in a later one, as long as you have a banish slot free. The red warning is gone.",
-          "downloads": 1147
+          "downloads": 1148
         },
         {
           "tag": "v1.8.0",
@@ -5489,7 +5489,7 @@
           "folders": {
             "ASBuilder": "26e470cc8535a4af69dcfa0f2b2c6ef502ee2d936c7152f21f28e5480f50e194"
           },
-          "downloads": 324
+          "downloads": 325
         },
         {
           "tag": "v1.7.0",
@@ -5504,7 +5504,7 @@
           "folders": {
             "ASBuilder": "d6e9346e42de2fee0e5c06edb8eaf4c7da14321f30c9f699ae72eeddc0648d4a"
           },
-          "downloads": 162
+          "downloads": 163
         },
         {
           "tag": "v1.6.4",
@@ -5519,7 +5519,7 @@
           "folders": {
             "ASBuilder": "93028c7e0b9dd9e86b71b4ad50708e04b60bdd4b6fcaed93a1066501b745e023"
           },
-          "downloads": 168
+          "downloads": 169
         },
         {
           "tag": "v1.6.3",
@@ -5534,7 +5534,7 @@
           "folders": {
             "ASBuilder": "1deed114c863461da0f601326c6e260182ce0f865ece34dd1b68e538bc0eccb4"
           },
-          "downloads": 80
+          "downloads": 81
         },
         {
           "tag": "v1.6.2",
@@ -5549,7 +5549,7 @@
           "folders": {
             "ASBuilder": "4661c63dbd066948e45c7e55bcdd655fed5b9df67dfbe106e230925f873f3c06"
           },
-          "downloads": 117
+          "downloads": 118
         },
         {
           "tag": "v1.6.1",
@@ -5564,7 +5564,7 @@
           "folders": {
             "ASBuilder": "2d7522e9745096ddad7b38440621780fad595dc4735bbaa90a1e98f46eb6fb97"
           },
-          "downloads": 61
+          "downloads": 62
         },
         {
           "tag": "v1.6.0",
@@ -5579,7 +5579,7 @@
           "folders": {
             "ASBuilder": "9f16e157be3fc5c4f779d008ecde70141d6ac353bd3a4332b1dc07365955b18b"
           },
-          "downloads": 71
+          "downloads": 72
         },
         {
           "tag": "v1.5.0",
@@ -5594,7 +5594,7 @@
           "folders": {
             "ASBuilder": "4e55ae4347e653c93f7644735f353773295afc2ebf39a7293316aea1b0aff08b"
           },
-          "downloads": 38
+          "downloads": 39
         },
         {
           "tag": "v1.4.0",
@@ -5609,7 +5609,7 @@
           "folders": {
             "ASBuilder": "f1c8bea6984b728be2492fb4a4b2adc08adb2e0737bdd60aea4950d9e17d773c"
           },
-          "downloads": 44
+          "downloads": 45
         },
         {
           "tag": "v1.3.0",
@@ -5624,7 +5624,7 @@
           "folders": {
             "ASBuilder": "c9d51ca3570b945eb0668e08dce5ef48cb2531e11c689ef26029997cdbc49536"
           },
-          "downloads": 94
+          "downloads": 95
         },
         {
           "tag": "v1.2.0",
@@ -5639,7 +5639,7 @@
           "folders": {
             "ASBuilder": "5fb835f83aa9cbca0e1d1144f82ac8cc6cb089667b5d7dd425cbfd5abdbd9993"
           },
-          "downloads": 58
+          "downloads": 59
         },
         {
           "tag": "v1.1.0",
@@ -5654,12 +5654,12 @@
           "folders": {
             "ASBuilder": "d009563122343c3acfcfb0ad6d7759ecbd4a185b563708eeb6612066c9a1bf2c"
           },
-          "downloads": 38
+          "downloads": 39
         }
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 33251
+      "downloads": 33294
     },
     {
       "id": "azerloot",
@@ -5689,7 +5689,7 @@
           "Azerloot": "a98e83443617629d7d974cd746786833a8c6cfdf6bd4951efdd5f315913f4b70"
         },
         "notes": "Builds can now plan which cards to banish, and the Chronicle shows your co-op party at the press of a button. Co-op runs are counted correctly again, the best run goes by level, and the wishlist window keeps its size wherever you put it. Most of this came from player feedback, thank you!\r\n\r\n⛔ Banish\r\n\r\n* Every build has three banish places under its jewelry, in a small triangle. Click the + to choose: two lists, Spells and Jewelry.\r\n* Any card can be banished, the build's own spells and the starting spell too: you keep the spell, but no more upgrades for it are offered, so the ones you want come more often (for example, a Magma Totem build banishing three of its other spells).\r\n* In a run, the wishlist window shows the banished cards in a row under the build's card. The game does not tell addons which cards it offers or which you banished, so click an icon once you have banished it: it turns grey with a green tick. The marks start fresh every run.\r\n* The Chronicle keeps each run's banish list with your marks (\"Banish 2/3\" on the build line, the cards on hovering it).\r\n* Build codes carry the banish list. Older codes and older versions of Azerloot still work, without it.\r\n\r\n🛠️ Builds\r\n\r\n* The spell places are numbered 1 to 6, for the order to take them in.\r\n* Battle traits in two columns, the page's rows evenly spaced, Strengths and weaknesses keep their five lines.\r\n* Paladins, Shamans and Druids have a Relic place instead of Ranged.\r\n\r\n📖 Chronicle\r\n\r\n* Best run: survived first, then the higher level, then the longer time. Damage no longer decides, and your best runs are measured anew once.\r\n* Co-op: going down no longer ends a run in the book. Before, a run was cut at your first fall and carried on as if in endless mode; such runs are repaired, and those that reached endless mode count as survived.\r\n* Co-op runs are marked in the list, e.g. \"Alterac Valley (Co-op)\".\n…",
-        "downloads": 1271
+        "downloads": 1280
       },
       "earlier": [
         {
@@ -5885,7 +5885,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 7826
+      "downloads": 7835
     },
     {
       "id": "azeroth-stats",
@@ -5915,7 +5915,7 @@
           "AzerothStats": "9a2a317a8da542a58fc461f1770b99f9cdde4d8179d82d88810d0a9dcfee37d8"
         },
         "notes": "# Azeroth Stats 2.0.4\n\nCommunity feedback, safer backups and UI polish (12 November 2026)\n\n- **Analyze Run:** Highlights display up to four recent build-journal events per page with navigation.\n- **Settings:** clearer descriptions for Effects, Summons, Combat Intelligence and record sounds, with reviewed French and English text.\n- **Minimap:** refinements for circular/square icons, centered native ring and glyph, theme switching, and removal of square-grain artifacts in round mode.\n- **Abandoned runs:** conservative read-only preview (`/azstats abandon preview 2`), temporary History-only hide (`/azstats abandon hide 2`) and show (`/azstats abandon show`). Favorites and cumulative totals stay untouched; no automatic run deletion.\n- **Backups:** skip unnecessary full-database cloning for identical automatic backups with validated, bounded comparison; improve handling of invalid live data and legacy backup roots. Existing manual/automatic backups remain compatible.\n- **Diagnostics:** `/azstats storage` reports retained runs and backup snapshot counts; synthetic size/timing benchmarks and a metadata-only file size tool are provided for troubleshooting.\n- **WoW Logs AS:** retained SavedVariables structure and separate manual AZST1 export preserved; no network upload, no new remote co-op talent/equipment inference.\n- **Compatibility:** no SavedVariables schema migration, loss-inducing compaction, or compression; storage bytes may remain large with multiple snapshots.",
-        "downloads": 472
+        "downloads": 475
       },
       "earlier": [
         {
@@ -6012,7 +6012,7 @@
             "AzerothStats": "3d1c32d7f60c0e3aaeb575576f1509030f572dd407ef8e599d9121ccac8ca8ab"
           },
           "notes": "## Current-run HUD availability hotfix\n\n- Current-run bosses, elites, guardians and magnets now say **At run end** while waiting for their official final count, with an explanatory tooltip.\n- The just-finished tracked run keeps its official HUD values until detached; clicking opens its activity view.\n- Translated into all 14 supported languages.\n- No changes to accounting, save schema or existing history. V2 and unreleased themes are not included.\n\n**Availability clarification:** this does not add an exact live boss-kill counter. Boss damage meters and disappearing units are not treated as proof of a kill.\n\n## Install\nClose the game. Extract **AzerothStats-1.7.1-beta.1.zip** into your active client's AddOns folder so it contains `AddOns/AzerothStats/AzerothStats.toc`. Keep AzerothStatsDB and fully restart. Use the player ZIP below, not GitHub's Source code ZIP.\n\nOpen `/azstats hud` to customize the bar. No stats reset is needed.\n\n## Validation\n5,094 Lua 5.1 offline assertions, native Lua 5.0.3 behavior suite, 15 Python tests and green GitHub CI. The player ZIP is manifest-verified. This particular HUD change still needs in-game feedback.\n\nSource change: https://github.com/Maidenquinn/AzerothStats/pull/12",
-          "downloads": 287
+          "downloads": 288
         },
         {
           "tag": "v1.7.0-beta.1",
@@ -6141,7 +6141,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 4150
+      "downloads": 4154
     },
     {
       "id": "azeroth-hub",
