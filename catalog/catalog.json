@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-24T11:31:57.945360651Z",
+  "generated": "2026-12-25T11:34:50.936160699Z",
   "discord_checked": "2026-11-04",
   "addons": [
     {
@@ -31,7 +31,7 @@
           "AetherHUD": "76669716061d7adbc522392b792d5c9c0b03da2abd9e25e0c7c0a907e650af9d"
         },
         "notes": "Boss warnings, run records with personal bests, and pointers to downed party members.\n\n## New\n\n- **Boss warnings:** the last 10 seconds before each boss show as a big countdown over your hero, with the boss's name (red, or gold for the final boss) and the raid-warning sound as it starts. A boss that turns enraged flashes ENRAGED for a moment.\n- **Run records:** when a run ends, a record opens with the result and 12 numbers: time, level, kills, damage per second, damage, gold, bosses, elites, guardians, caches, damage taken and magnets. Under each is your best for that zone and class, or a gold **NEW BEST** where you beat it. Time counts the fastest win, or in a run you lost, the longest you lasted. Your last 30 runs are listed on the right. `/aether runs` opens it any time.\n- **Downed allies (co-op):** when a party member goes down, a plate names them with how far they are (in reach, close, in sight, far) or how far along your revive is. A pulsing red gem on the minimap's ring and a small compass on their party frame point to where they lie (north-up, like the minimap).\n- `/aether` has two more switches: the boss-warning sound, and whether the run record opens by itself when a run ends. There's also a **Run records** button.\n\n## Notes\n\n- Bests are kept per zone and class (endless runs separately), shared by every hero on your account, and saved when you leave the world.\n- Every new part can be switched off in `/aether`, and moved with `/aether unlock`.\n\n## Install\n\n1. Download `AetherHUD.zip` below.\n2. Delete the old `AetherHUD` folder from `benilla-config/AddOns/`, then unzip the new one there, so you end up with `benilla-config/AddOns/AetherHUD/AetherHUD.toc`.\n   **Browser:** Options → AddOns → install the zip.\n\nYour settings and frame positions carry over.\n\nSHA-256 of `AetherHUD.zip`: `11f2955a1706b84bb427f148de792d27d305b78a52a9190b089cf00a3481265e`",
-        "downloads": 1515
+        "downloads": 1519
       },
       "earlier": [
         {
@@ -69,7 +69,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1568
+      "downloads": 1572
     },
     {
       "id": "blackwell-ui",
@@ -86,276 +86,25 @@
         "pattern": "BlackwellUI.zip"
       },
       "latest": {
-        "tag": "v2.8.1-azs",
-        "version": "2.8.1-azs",
-        "published": "2026-11-02T16:18:42Z",
+        "tag": "v2.8.2-azs",
+        "version": "2.8.2-azs",
+        "published": "2026-12-24T13:32:17Z",
         "prerelease": false,
         "file": "BlackwellUI.zip",
-        "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.8.1-azs/BlackwellUI.zip",
-        "sha256": "4803a9c266db9c78b0fdb05ddce5158ffd6d7bd83282d4e0b7d308781d18ad9a",
-        "size": 971361,
+        "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.8.2-azs/BlackwellUI.zip",
+        "sha256": "067dd51160f77c09f3689ca47af6938cb61947aaaed542e2d2f5df05154dccc6",
+        "size": 768976,
         "interface": 11200,
         "folders": {
-          "BlackwellUI": "f5e227e4370609ca8c662d2a1d2f7410606e56c09ec0172a477b17e915fec783"
+          "BlackwellUI": "addcd8736ddcea0669b02dd4ac9af72424c06a21b990bca89127293ff91bce15"
         },
-        "notes": "Two requests from the Discord, thanks for the feedback!\n\n## Raid markers from the unit frames\n\n- **Right click** the hero, target, pet or party frames to open the game's unit menu, including **Raid Target Icon**.\n- **Left click** targets the unit (target of target is clickable too).\n- Raid target icons now show on the hero, target and party frames.\n\n## Revive bar\n\n- New round bar for party revives: how far a friend is bringing you back, or how far you are bringing a friend back, in the game's own wording for your language.\n- It replaces the game's revive bar while it is on. Switch it off, set its width and colour under `/bw` → Cast Bar → Revive bar. Move it with `/bw unlock`.\n\n## Install\n\nDownload `BlackwellUI.zip` below and extract it to `AzerothSurvivors\\benilla-config\\AddOns\\` (replace the old `BlackwellUI` folder). Your settings are kept.",
-        "downloads": 1019
+        "notes": "A big rebuild under the hood, plus fixes for combat text, timers and stats.\n\n## Rebuilt\n\n- Radar pins, nameplates, the build row, the chat filter and the icon lookup are newly written.\n- Radar pins, bar textures and gradients are redrawn. Unused images are gone, so the download is smaller.\n\n## Fixed\n\n- Multipliers below 1 show as `-10%` instead of `+-10%`.\n- Radar pins keep working when a minimap zoom setting is missing.\n- If a module fails to build, the game's own HUD part stays visible.\n- Russian and Ukrainian text keeps a font that can display it.\n- Item quality in the equipment panel has a fallback.\n- German critical hits are recognised in combat text, and rare timers freeze while the game is paused. These two have automated tests only; please report anything odd.\n\n## Install\n\nDownload `BlackwellUI.zip` below and extract it to `AzerothSurvivors\\benilla-config\\AddOns\\` (replace the old `BlackwellUI` folder). Your settings are kept.",
+        "downloads": 12
       },
-      "earlier": [
-        {
-          "tag": "v2.8.0-azs",
-          "version": "2.8.0-azs",
-          "published": "2026-11-01T14:47:11Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.8.0-azs/BlackwellUI.zip",
-          "sha256": "1faf2313cce9bdfa7707af114d565427c41146cf083c913c82f4ef7e62951c30",
-          "size": 964713,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "7c2a991d46fdfb7f60421bd8c1b2720bda90071c8691d456b4c8227579b0f6c2"
-          },
-          "notes": "![BlackwellUI 2.8](https://raw.githubusercontent.com/Blackwellcode/BlackwellUI/main/media/screenshots/hero-round.jpg)\n\n## The new round look\n\nEvery frame is redrawn: panels, bars, buttons, tooltips, the character window and the control center now have rounded corners and a calmer, modern layout. Prefer the old look? `/bw` → Appearance → Interface style → **Sharp (classic)**. Both styles share every setting.\n\n## Highlights\n\n- **Unit frames:** one full health bar per frame, in the classic proportions, with name, level or status and health text inside.\n- **Enemy colours:** bosses red, rare guardians yellow, elites blue, normal enemies violet, the final boss crimson, the same on target frame, elites & bosses list and nameplates. All adjustable.\n- **200+ settings:** every module has its own page with size, opacity and visibility (always, in combat, out of combat, faded until mouse-over) and its own options.\n- **14 languages**, detected from the game automatically.\n- **Thicker XP line** above the data bar (2 to 12 px).\n- **Welcome line** in your language at login (can be switched off).\n- **`/bw selftest`** and **`/bw layoutcheck`** for bug reports.\n\n## Fixes\n\n- The global UI scale applies to all frames again.\n- Bars reach the full width at 100 %.\n- Hover highlights only show under the mouse.\n- Preview mode fills the damage meter.\n- The unused ammo slot no longer shows in the character window.\n\n## Install\n\nDownload `BlackwellUI.zip` below and extract it to `AzerothSurvivors\\benilla-config\\AddOns\\` (replace the old `BlackwellUI` folder). Your settings are kept.",
-          "downloads": 475
-        },
-        {
-          "tag": "v2.7.2-azs",
-          "version": "2.7.2-azs",
-          "published": "2026-11-01T02:18:04Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.7.2-azs/BlackwellUI.zip",
-          "sha256": "045253b2cefad9890c9b72dfc8aac343413c4770d6328f6499a57a77e54be7a7",
-          "size": 738738,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "7bd9bddfcb6c292c1b6416538b03665246938d359632f4c4e88003423b688227"
-          },
-          "notes": "## BlackwellUI v2.7.2-azs\n\nOwnership and licensing are now fully documented, and BlackwellUI only ships what it is allowed to ship.\n\n### Changed\n- **License:** BlackwellUI is free to download and play with, Copyright (c) 2026 Pierre (Blackwellcode), all rights reserved. Re-uploading, bundling or publishing modified versions needs permission. See [LICENSE](https://github.com/Blackwellcode/BlackwellUI/blob/main/LICENSE).\n- **New default font: Barlow Semi Condensed** (SIL Open Font License). The previous fonts could not be redistributed. Your font setting moves over automatically.\n- **Own spell icon data:** spell icons now come from BlackwellUI's own table, generated directly from the game client's data. It is also about 75% smaller.\n- Bundled fonts and game data are listed in [THIRD-PARTY-NOTICES.md](https://github.com/Blackwellcode/BlackwellUI/blob/main/THIRD-PARTY-NOTICES.md).\n\nNo other behaviour changes. Tested in-game on the Windows client.\n\n### Install / update\nDownload **BlackwellUI.zip** below and replace the `AzerothSurvivors\\benilla-config\\AddOns\\BlackwellUI` folder. Settings are kept. Browser client: install the zip through the in-game AddOns dialog.\n\nIf BlackwellUI makes your runs better: [buy me a coffee](https://buymeacoffee.com/blackwellcode) · Bugs: [open an issue](https://github.com/Blackwellcode/BlackwellUI/issues/new/choose)",
-          "downloads": 188
-        },
-        {
-          "tag": "v2.7.1-azs",
-          "version": "2.7.1-azs",
-          "published": "2026-11-01T01:55:20Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.7.1-azs/BlackwellUI.zip",
-          "sha256": "28db910f1efcb9681b937eb6c95e50c48d0d0a55dcfc9fd4bf0ae4a7d0232440",
-          "size": 872269,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "e3e5f9b3a0a3227249bbdf761805ab04dd66d26c68fcd941dcad3bdfbff1919a"
-          },
-          "notes": "## BlackwellUI v2.7.1-azs\n\nMaintenance release on top of v2.7.0.\n\n### Changed\n- Removed leftover compatibility aliases and unused legacy code paths.\n- Legacy slash command aliases were removed. `/bw`, `/bui`, `/blackwell` and `/blackwellui` work as before.\n- The TOC now credits Pierre (Blackwellcode).\n\nNo settings change; existing profiles load as before. Tested in-game on the Windows client.\n\n### Install / update\nDownload **BlackwellUI.zip** below and replace the `AzerothSurvivors\\benilla-config\\AddOns\\BlackwellUI` folder. Browser client: install the zip through the in-game AddOns dialog.\n\nAll v2.7.0 changes (redesigned control center, safe game settings, stability fixes) are included: see [v2.7.0-azs](https://github.com/Blackwellcode/BlackwellUI/releases/tag/v2.7.0-azs).\n\nIf BlackwellUI makes your runs better: [buy me a coffee](https://buymeacoffee.com/blackwellcode) · Bugs: [open an issue](https://github.com/Blackwellcode/BlackwellUI/issues/new/choose)",
-          "downloads": 31
-        },
-        {
-          "tag": "v2.7.0-azs",
-          "version": "2.7.0-azs",
-          "published": "2026-11-01T01:45:01Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.7.0-azs/BlackwellUI.zip",
-          "sha256": "f31de4e33936d31d022ef1052bf7c9f1063f93467b5771186c805ab7105b5f9f",
-          "size": 872862,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "e4f411826faa91e25252bee9a108e3508759c62a0d2323e3af15e315a443d247"
-          },
-          "notes": "## BlackwellUI v2.7.0-azs\n\nThe biggest update so far: a stability pass over every module, a redesigned control center and a cleaner way to leave your game settings exactly as they were.\n\n![BlackwellUI in a horde fight](https://raw.githubusercontent.com/Blackwellcode/BlackwellUI/main/media/screenshots/hero-elwynn-horde.jpg)\n\n### New\n- **Redesigned control center (`/bw`)**: five pages (General, Appearance, HUD, Combat, Map & Run), a plain-language hint under every setting, and options that belong to a module are greyed out while that module is off.\n- **Multipliers can grow upwards** (HUD page): the bottom edge stays in place, so the panel fits above the chat.\n- **Your game settings are safe**: every stock setting BlackwellUI changes (floating damage numbers, stock run HUD) is remembered and given back exactly when you turn the feature off, instead of being forced to \"on\".\n- **Reset layout** now asks before moving every frame back.\n\n### Fixed\n- Loot log now shows item quality colours.\n- The \"4 Guardians before 8:00\" goal now counts guardian kills.\n- Class colour in the character window was always the Warrior colour; armor was always 0.\n- Nameplates of neutral and friendly units no longer turn red after a moment.\n- Damage meter: spells such as *Shadow Word: Pain* are no longer split as item procs; meter, buff and nameplate data reset at the start of every run.\n- Equipment panel shows all 17 slots, weapons included.\n- Multipliers panel no longer shows sample numbers during a real run.\n- The cast bar can be moved in edit mode.\n- The \"Action Bars\" toggle works; turning off Chat, Minimap, Unit Frames, Character or Action Bars keeps them working until `/reload` (with a prompt) instead of making them vanish.\n- \"Hide loot pop-ups\" no longer hides the BlackwellUI loot log.\n- The stock HUD flag no longer flips back and forth every 5 seconds.\n- One faulty module can no longer stop the whole HUD; errors are reported once instead of ten times a second.\n…",
-          "downloads": 20
-        },
-        {
-          "tag": "v2.6.7-azs",
-          "version": "2.6.7-azs",
-          "published": "2026-10-31T18:56:52Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.6.7-azs/BlackwellUI.zip",
-          "sha256": "e640a981d85a39acacdc7ef4862c69c261bdd59151135e23d933290ff7d2110d",
-          "size": 2661136,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "1741b1d3706dd36ffae141007286b8677dbdecff4d8b1d84cae68e1b03a0a6dc"
-          },
-          "notes": "### Release v2.6.7-azs\n- **Hotfix for Core.lua Tick Update Call**:\n  - Implemented `mod:Update(state)` in `Pins.lua` forwarding to `mod:UpdateRadar()`.\n  - Added defensive `type(mod.Update) == function` check in `Core.lua:Tick()` to prevent runtime nil-method Lua errors on any module.",
-          "downloads": 177
-        },
-        {
-          "tag": "v2.6.6-azs",
-          "version": "2.6.6-azs",
-          "published": "2026-10-31T15:38:32Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.6.6-azs/BlackwellUI.zip",
-          "sha256": "ad7aed0394c38e99f40a9e199662080bbbc36d590b086df8e94edaf60f35c557",
-          "size": 2661114,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "6b4fd695c2ee6217f069fddea548334291a383177addeafeec48da736968dcf2"
-          },
-          "notes": "### Release v2.6.6-azs\n- **Minimap Boss & Chest Radar Restored**:\n  - Fixed span transformation typo and decoupled phase detection from initial chest table presence.\n  - Added support for both AZS_LAIRS and AZS_GetLairs(), accurately mapping awake/asleep states and remaining respawn countdowns.\n  - Active bosses/guardians rendered prominently in high-visibility Neon Crimson with HIGH frame strata.\n  - Removed internal model purging in Minimap.lua, ensuring player blips and 3D scenes remain crisp and intact.\n- **Dynamic Combat Text & Floating Damage Restore**:\n  - Blizzard standard floating combat damage numbers (CombatDamage, CombatLogPeriodicSpells, SHOW_COMBAT_TEXT) are no longer permanently locked to zero.\n  - Disabling BlackwellUI Scrolling Combat Text (MSBT style) instantly restores default Blizzard floating combat damage and event hooks.\n  - Seamless sync across Options, slash commands (/bw combattext), and login events.\n- **Edit Mode Alignment Grid**:\n  - Integrated full-screen 32px alignment raster with cyan center axes and major guidelines.\n  - Automatically activates when moving frames via /bw unlock / /bw move and hides on /bw lock. Toggleable in Options or with /bw grid.\n- **Customizable Buffs & Cooldown Alerts**:\n  - New toggle for Build: Show Buff & Alert Bars: disable world buff/shout bars above your ability tiles while keeping cooldowns intact.\n  - Level-Up ready button dynamically re-anchors to fit with or without buff bars.\n  - Added toggle for SCT ability & cooldown ready alerts.\n- **Browser (WASM Benilla) Hardening**:\n  - Comprehensive safeguards for WebAssembly runtime globals (AZS_RUN.ph / AZS_RUN.phase), safe CVar pcall handling, and strict Lua 5.0 compatibility.",
-          "downloads": 141
-        },
-        {
-          "tag": "v2.6.5-azs",
-          "version": "2.6.5-azs",
-          "published": "2026-10-26T23:58:40Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.6.5-azs/BlackwellUI.zip",
-          "sha256": "cead4d38f1dab451f56ff967b0e93d88617ef52d69233947ded1a5e296f1dc04",
-          "size": 2662815,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "14c042959703c3db6226253f9583a10f36b704efed4b50ac648ebad9540a5b14"
-          },
-          "notes": "### Changes in v2.6.5-azs\n- **Fix Black Health Bar on WebGPU (Mac/WASM):** Patched TGA header descriptor on `melli.tga`, `blank.tga`, and `lightspark-border.TGA` to set alpha bits to 8 (`desc = 0x28`), resolving the engine panic: `depth less alpha bits must be 24`.\n- **Dual BLP2 + TGA Support:** Generated native DXT1 `melli.blp` alongside TGA.\n- **Cross-Platform Numeric Class Resolution:** Added `CLASS_ID_MAP` (1=Warrior, 2=Paladin, 3=Hunter, 4=Rogue, 5=Priest, 7=Shaman, 8=Mage, 9=Warlock, 11=Druid) in `ResolveClassColor` and `GetClassColor`.\n- **Lobby/Preview Full Bar Fallback:** Prevented empty 0-width black bar when out of combat / in lobby when `hp <= 0`.",
-          "downloads": 1017
-        },
-        {
-          "tag": "v2.6.3-azs",
-          "version": "2.6.3-azs",
-          "published": "2026-10-26T17:38:33Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.6.3-azs/BlackwellUI.zip",
-          "sha256": "622d101df0cf28ee9954f83fe76b64441ac6daee599a332241110f5631569e54",
-          "size": 2653889,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "49996e671d892ab6234b82c2fc868b4252461680e9dab5fc0485e50101ca3ba0"
-          },
-          "notes": "### Release v2.6.3-azs\n- **Damage Share % Column Fixed**: Resolved math floor rounding bug where abilities under 50% total damage share displayed as 0%. Accurately displays true damage share (e.g. 34%, 24%, 4.2%).\n- **Relative Bar Scaling**: Row statusbar fills now scale relative to the top #1 ability (d / maxVal), restoring intuitive visual ranking like Details/Skada.\n- **Legendary Neck & Proc Merging [M]**:\n  - Added new **[M]** header button and Options menu toggle to automatically merge compound item procs (e.g. \\Amulet of the Inferno: Consecration\\) into their parent spell.\n  - Hovering over merged spells displays a full breakdown with direct casts vs proc damage and item sources.\n  - Quick toggle between compact merged view and detailed separated view anytime.",
-          "downloads": 162
-        },
-        {
-          "tag": "v2.6.2-azs",
-          "version": "2.6.2-azs",
-          "published": "2026-10-26T17:03:12Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.6.2-azs/BlackwellUI.zip",
-          "sha256": "a0904fe613cd6a6733e79a8e161aa72db21507568c8e8f19b1736ef0c5313711",
-          "size": 2652671,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "a19ddbe0c6a293f396cf56045327603fe7bfa65fd444916671f20a8a82e9dbbd"
-          },
-          "notes": "### Release v2.6.2-azs\n- **Stock Level-Up Icon Suppressed**: Automatically hides the default engine level-up button (via \\hudLevels = 0\\ and \\AZS_SetHudShown('levels', false)\\) so only our custom, non-obtrusive Cyberpunk Level-Up button is shown.\n- **Clean Interface**: Prevents duplicate level-up icons from displaying simultaneously.",
-          "downloads": 38
-        },
-        {
-          "tag": "v2.6.1-azs",
-          "version": "2.6.1-azs",
-          "published": "2026-10-26T16:42:55Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.6.1-azs/BlackwellUI.zip",
-          "sha256": "131aba9adb27656c514a741f7a4131cd48b3d070601b1c4c85b988ab716b13f1",
-          "size": 2652634,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "b3fdc502f4775c8f8cb9c4de858e816cc01376615a31dd6183ef80e6d4743288"
-          },
-          "notes": "### Release v2.6.1-azs\n- **Perception Fix**: Resolved Spell 20600 (Human Perception) and related racials to proper localized canonical names, icons and theme colors.\n- **Buff Database Expansion**: Added full entries for all Vanilla racials, all class buff ranks (Power Word: Fortitude/Shield, Renew, Arcane Intellect, Ice/Mage Armor, Blessings, Mark/Gift of the Wild, Shaman Shields, Warlock Armors), consumables, potions and world buffs.\n- **8-Stage Resolution Engine**: Never defaults to 'Spell <ID>' with red question mark icon when canonical or active run ability data is available.\n- **Minimap Stability**: Preserved full terrain visibility and permanently deactivated MinimapToggleButton red cross.",
-          "downloads": 39
-        },
-        {
-          "tag": "v2.5.0-azs",
-          "version": "2.5.0-azs",
-          "published": "2026-10-23T14:37:42Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.5.0-azs/BlackwellUI.zip",
-          "sha256": "f16f8c9465e6d8e05c03060cf3bffbdb887c1abad9333d03b328fc56729b0d3c",
-          "size": 2412635,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "0950549f61e3e4fd84ddf5e8d140d2ca7e52a2e26fb077d99645b2635f53045f"
-          },
-          "downloads": 579
-        },
-        {
-          "tag": "v2.4.2-azs",
-          "version": "2.4.2-azs",
-          "published": "2026-10-22T16:17:11Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.4.2-azs/BlackwellUI.zip",
-          "sha256": "939af3c86439be4d95e8f33162f38361bc98752c6d4e5a3c18228c3b97f316e8",
-          "size": 2404709,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "eedbb25806dcc638d28a904689321ac5b5fca03339f88ddb1cb12028b051cb45"
-          },
-          "downloads": 89
-        },
-        {
-          "tag": "v2.3.1-azs",
-          "version": "2.3.1-azs",
-          "published": "2026-10-20T16:36:18Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.3.1-azs/BlackwellUI.zip",
-          "sha256": "d7b7914a7ccade4521151b9fa796f85ca9ba16b53977499eceee2272dd071ce1",
-          "size": 2400453,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "a23535e9f0db491fa5a1d02b1bb3f9ba5927c834328cce4df5a8fbd824cfeacf"
-          },
-          "downloads": 133
-        },
-        {
-          "tag": "v2.3.0-azs",
-          "version": "2.3.0-azs",
-          "published": "2026-10-20T16:24:11Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.3.0-azs/BlackwellUI.zip",
-          "sha256": "afdba4d1b938c94ef006c1256332816c6259a9710e3f08acc8578714af55bbf3",
-          "size": 2399780,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "7d3aff0409f2f4d69a8f45ae8eb503f92d73dbb16b3f21b3e5f555ee83a92e03"
-          },
-          "downloads": 18
-        },
-        {
-          "tag": "v2.2.0-azs",
-          "version": "2.2.0-azs",
-          "published": "2026-10-20T03:17:25Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.2.0-azs/BlackwellUI.zip",
-          "sha256": "3aa39c47be913a7176630bb642a271b682657474e7d7a09a2bf9efbfbae90b44",
-          "size": 2389292,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "ee8f36764181b276c37d206f8232199066f73e09c3713a88a430dca61fdd935d"
-          },
-          "downloads": 33
-        },
-        {
-          "tag": "v2.1.0-azs",
-          "version": "2.1.0-azs",
-          "published": "2026-10-20T01:10:29Z",
-          "prerelease": false,
-          "file": "BlackwellUI.zip",
-          "url": "https://github.com/Blackwellcode/BlackwellUI/releases/download/v2.1.0-azs/BlackwellUI.zip",
-          "sha256": "78b717a4e36eca85f167bae046061a3c186a0e87987d46dd0265c39ff1b26017",
-          "size": 2269311,
-          "interface": 11200,
-          "folders": {
-            "BlackwellUI": "f74ff6b73d427701820c13b7ccc59e2d940277247e9ab98a4041190f85b1f0ea"
-          },
-          "downloads": 49
-        }
-      ],
+      "earlier": [],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 4208
+      "downloads": 12
     },
     {
       "id": "keijin-ui",
@@ -385,7 +134,7 @@
           "KeijinUI": "03ba5bc202d35b17f7b5878e38af261bde408169ae1ad69feba4664522631f6f"
         },
         "notes": "# KeijinUI 5.0.5\n\n## English\n\n* Fixed-position and fallback combat text animations sleep when idle and reuse animation scratch records. Native hit processing reads shared settings once per frame with new hits. Statistics reuse sorting records and skip unchanged text; periodic redraws remain limited to once per 0.25 seconds.\n* Player and target frames skip unchanged text, colours and debuff icons while retaining fallback polling for native run data.\n* Shared update work: unchanged HUD text and colours are skipped, layout traversal and row records are reused, viewport reads are shared within each clamp pass, and panel renderers refresh once per settings change. The profiler separates HUD, statistics and the final layout check.\n* Cache and guardian markers reuse navigation records and skip unchanged positions, textures and text. Minimap movement smoothing is included in `/kui perf`.\n* Fixed a nameplate error on the Lua 5.0 client when plates appear, disappear or are reenabled.\n* Optional performance diagnostics: `/kui perf 10` samples calls and approximate memory growth per module for 10 seconds. `/kui perf log on` saves the last five runs with a snapshot after 30 seconds and minute averages for FPS, memory and combat density. Long runs are compacted while preserving their beginning; `/kui perf log show` displays a summary in three minute groups. Both tools are off by default.\n\n## Deutsch\n\n* Animationen fester und klassischer Schadenszahlen pausieren im Leerlauf und verwenden Hilfsdaten erneut. Die native Trefferverarbeitung liest gemeinsame Einstellungen einmal je Frame mit neuen Treffern. Statistiken verwenden Sortierdatensätze erneut und überspringen unveränderte Texte; regelmäßige Aktualisierungen bleiben auf einmal je 0,25 Sekunden begrenzt.\n* Spieler und Zielanzeigen überspringen unveränderte Texte, Farben und Debuffsymbole. Die regelmäßige Prüfung der nativen Rundendaten bleibt erhalten.\n…",
-        "downloads": 1056
+        "downloads": 1067
       },
       "earlier": [
         {
@@ -801,7 +550,7 @@
           "folders": {
             "KeijinUI": "9dd0e6c300debed635d14629910850bf399d88965acbf843cc1668be7c9bdce9"
           },
-          "downloads": 109
+          "downloads": 110
         },
         {
           "tag": "v3.5.5",
@@ -1157,7 +906,7 @@
         "KeijinAchievements"
       ],
       "notes": [],
-      "downloads": 11612
+      "downloads": 11624
     },
     {
       "id": "survivor-ui",
@@ -1189,7 +938,7 @@
           "SurvivorUI": "e759c62200d36a70b3c2ba2f0c6f30509550c81abb5389e1e2eb2d9919d086cf"
         },
         "notes": "**A hotfix for the Jewelry Collection.**\n\n#### Hotfixes\n\n- **Jewelry Collection:** a class amulet with no spell in its name, such as Winter's Embrace or The Legionlord's Medallion, now sits with its own class's amulets and no longer shows among the common amulets or to other classes. The ones already found move on their own; one the collection cannot place comes back the next time you wear it.\n\nUnzip `SurvivorUI-v3.0.68.zip` into the game's AddOns folder, or let the launcher do it: `SurvivorUI-Installer.zip`, below (launcher 1.12.1; a launcher from 1.6.1 takes it by itself).",
-        "downloads": 4965
+        "downloads": 4987
       },
       "earlier": [
         {
@@ -1258,7 +1007,7 @@
             "SurvivorUI": "3740886f726764aaad855aa54284f155a22f79b56e5f999ffd019c1381b9da9b"
           },
           "notes": "**The Guide's Luck page made over as a ladder of bars, and a hoard comes only from a guardian.**\n\n#### New\n\n**Guide**\n- **Luck page, a ladder of bars:** \"Luck: better cards\" is now a ladder of bars, 100 cards for each step of Luck (+0% to +300%, at level 30 and up), with your own row in gold. Move it with the slider, or with My hero for the Luck you have now. Past a line, a column gives your chances of at least 1 Legendary in a level-up's 3 choices. The \"?\" by the title tells how Luck works, in words. The page is new, so its tab shows as unread again.\n\n#### Hotfixes\n\n- **Hoards:** the Guide and the jewelry card of the XP bar no longer say bosses give a hoard: only guardians do.\n\nUnzip `SurvivorUI-v3.0.64.zip` into the game's AddOns folder, or let the launcher do it: `SurvivorUI-Installer.zip`, below (launcher 1.12.1; a launcher from 1.6.1 takes it by itself).",
-          "downloads": 886
+          "downloads": 887
         },
         {
           "tag": "v3.0.63",
@@ -1648,7 +1397,7 @@
             "SurvivorPlates": "b0b78f85aa789847cf1e4a9a68853f976e5d01f3bd9ac52c9a299d9e9f988851",
             "SurvivorUI": "fe13ecfb8d680cded7d9df55f02d472ed937db4f40c2f149ff87eace48461895"
           },
-          "downloads": 897
+          "downloads": 900
         },
         {
           "tag": "v3.0.39",
@@ -1728,7 +1477,7 @@
             "SurvivorPlates": "81c62324375a3cafdbe4f02561860d3cbad3b269eb6a198785198f4420e54b8f",
             "SurvivorUI": "fd1ee334744c1e877d156562dc994de5ff3a0031305c380596db74e53562d5a4"
           },
-          "downloads": 1286
+          "downloads": 1287
         },
         {
           "tag": "v3.0.34",
@@ -1760,7 +1509,7 @@
             "SurvivorPlates": "43eeb077eb65dc9d1bef94bdaa1e5ceaf7ee2b8c5decd099f4846614bd22eb4a",
             "SurvivorUI": "1080be82b3296e45169f3d001a5573ec8b283c8fcb8fb98e53066dd0dd3cdb65"
           },
-          "downloads": 77
+          "downloads": 78
         },
         {
           "tag": "v3.0.32",
@@ -2005,7 +1754,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 44580
+      "downloads": 44608
     },
     {
       "id": "survivor-ui-classic",
@@ -2035,7 +1784,7 @@
           "SurvivorUIClassic": "322dfc5629fa87c0daa3d60d78719ca168dfcd37d427812eb83a68ba5a9a25d8"
         },
         "notes": "**A hotfix for an error on heals while Survivor UI is the one in use.**\n\n#### Hotfixes\n\n- **Healing numbers:** with both addons installed and Survivor UI chosen, a heal no longer brings up a `CombatColumns.lua` error. SurvivorUI Classic now leaves the heals alone while it stands aside.\n\nSurvivorUI Classic is a branch of [Survivor UI](https://github.com/morderous/survivor-ui) in the game's own look. It works on its own: neither addon needs the other.\n\n## Install\n\n**With the launcher:** download `SurvivorUI-Installer.zip` below (launcher 1.12.1), unzip it and open `SurvivorInstaller.exe`. On a PC with no launcher before it, it installs SurvivorUI Classic and Survivor UI by itself once the game is there. If you already have a launcher, in the **Addons** tab pick **SurvivorUI Classic** and click **Install**. A new version then comes by itself once the game is closed, unless you untick **Auto update**.\n\n**By hand:** unzip `SurvivorUIClassic-0.2.24.zip` into `benilla-config\\AddOns\\`, so you have `AddOns\\SurvivorUIClassic`, then restart the game.",
-        "downloads": 889
+        "downloads": 896
       },
       "earlier": [
         {
@@ -2148,7 +1897,7 @@
             "SurvivorUIClassic": "c619bc31e39d5effe8767499d662bb1c5cbfb19da49dc087bc02986bbc77147a"
           },
           "notes": "**The Guide's Jewels page shows the average pick past the first.**\n\n#### New\n\n**Guide**\n- **Jewels page, picks in groups:** Rings and Trinkets show the first pick, then what one pick adds on average for picks 2 to 4, 5 to 8 and 9 to 14, then the most. A jewel the game stops offering says how many times it comes instead, and one with a soft cap says where it slows down. Hover a row for every pick, one by one.\n\nSurvivorUI Classic is a branch of [Survivor UI](https://github.com/morderous/survivor-ui) in the game's own look. It works on its own: neither addon needs the other.\n\n## Install\n\n**With the launcher:** download `SurvivorUI-Installer.zip` below (launcher 1.12.0), unzip it and open `SurvivorInstaller.exe`. On a PC with no launcher before it, it installs SurvivorUI Classic and Survivor UI by itself once the game is there. If you already have a launcher, in the **Addons** tab pick **SurvivorUI Classic** and click **Install**. A new version then comes by itself once the game is closed, unless you untick **Auto update**.\n\n**By hand:** unzip `SurvivorUIClassic-0.2.17.zip` into `benilla-config\\AddOns\\`, so you have `AddOns\\SurvivorUIClassic`, then restart the game.",
-          "downloads": 217
+          "downloads": 218
         },
         {
           "tag": "v0.2.16",
@@ -2196,7 +1945,7 @@
             "SurvivorUIClassic": "18b66fb30eab392dca944f7d33d63c6559c49a3c8b82a5984bc514439e58a777"
           },
           "notes": "**The Guide's new Jewels page: every ring, trinket and amulet, and why nothing in them is rolled.**\n\n#### New\n\n**Guide**\n- **Jewels page:** every ring, trinket and amulet, read from the game itself. Nothing in a jewel is rolled: its rarity sets its numbers. Pick Rings or Trinkets and a rarity to see the total after 1 to 5 picks of the same jewel, and its most: the last pick before the game stops offering it, or \"no cap\". Hover a row for every pick. Amulets show what each gives and how its numbers grow with each rank, toward 3 times the first. Names and lines in the game's own language.\n\nSurvivorUI Classic is a branch of [Survivor UI](https://github.com/morderous/survivor-ui) in the game's own look. It works on its own: neither addon needs the other.\n\n## Install\n\n**With the launcher:** download `SurvivorUI-Installer.zip` below (launcher 1.12.0), unzip it and open `SurvivorInstaller.exe`. On a PC with no launcher before it, it installs SurvivorUI Classic and Survivor UI by itself once the game is there. If you already have a launcher, in the **Addons** tab pick **SurvivorUI Classic** and click **Install**. A new version then comes by itself once the game is closed, unless you untick **Auto update**.\n\n**By hand:** unzip `SurvivorUIClassic-0.2.14.zip` into `benilla-config\\AddOns\\`, so you have `AddOns\\SurvivorUIClassic`, then restart the game.",
-          "downloads": 114
+          "downloads": 115
         },
         {
           "tag": "v0.2.13",
@@ -2241,7 +1990,7 @@
           "folders": {
             "SurvivorUIClassic": "7d5e0c780fe20f5369095f410c6fba5dde4246df2193124cf0b4165812a8b4ce"
           },
-          "downloads": 798
+          "downloads": 800
         },
         {
           "tag": "v0.2.10",
@@ -2301,7 +2050,7 @@
           "folders": {
             "SurvivorUIClassic": "3290d0caa1bacdcc890f888a7dbdb677b482e57f84df136318d016f9cb4c3d32"
           },
-          "downloads": 708
+          "downloads": 709
         },
         {
           "tag": "v0.2.6",
@@ -2316,7 +2065,7 @@
           "folders": {
             "SurvivorUIClassic": "8bca245387d6dbaa303a0588f5d0eeb1edede875196a9f4d907ed10d2c24bd64"
           },
-          "downloads": 1072
+          "downloads": 1073
         },
         {
           "tag": "v0.2.5",
@@ -2411,7 +2160,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 9785
+      "downloads": 9798
     },
     {
       "id": "survivors-dragon-ui",
@@ -2441,7 +2190,7 @@
           "SurvivorsDragonUi": "72aa22a59bffb824feff4c92e90e2c876115d8592b1e5630e54e6fd2502b311e"
         },
         "notes": "Addon package for **SurvivorsDragonUi 3.2.102**.\r\n\r\n## Install\r\n\r\n1. Download [SurvivorsDragonUi.zip](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/SurvivorsDragonUi.zip) from the latest release.\r\n2. In the game, open **Options → AddOns → Open AddOns Folder**.\r\n3. Extract the ZIP and put the `SurvivorsDragonUi` folder there.\r\n4. Enable the addon and enter a run. Type `/sdui` to set it up.\r\n\r\nFor a manual Windows install, open the folder containing `AzerothSurvivors.exe` and place the addon in `benilla-config/AddOns/`. The finished path should be:\r\n\r\n```text\r\nbenilla-config/AddOns/SurvivorsDragonUi/SurvivorsDragonUi.toc\r\n```\r\n\r\n**Optional Windows auto-update:** Download [avrt.dll](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/avrt.dll) and place it beside `AzerothSurvivors.exe`. It updates the addon before the game starts. If checking or downloading fails or takes more than 10 seconds, the game starts with your installed copy. Enable the addon in **Options → AddOns**.\r\n\r\nRemove `avrt.dll` to stop automatic updates. It cannot be used alongside another mod that needs the same filename. See [details and troubleshooting](updater/README.md).\r\n\r\n**Playing in a browser?** Open **Options → AddOns → install a .zip** and choose the downloaded ZIP.\r\n\r\n<details>\r\n<summary>Windows settings and older installations</summary>\r\n\r\nThe game keeps addons, addon data, options, key bindings, chat windows and camera settings in `benilla-config` beside `AzerothSurvivors.exe`. On the first launch after this folder change, it copies addons and settings from older folders, keeping newer changes and filling in missing settings. Characters are unaffected.\r\n\r\n</details>",
-        "downloads": 3211
+        "downloads": 3266
       },
       "earlier": [
         {
@@ -2458,7 +2207,7 @@
             "SurvivorsDragonUi": "f441fb9b85bca75d9555f60efc8f7f1a6ed9ab724f4385cb5beb3c1db14780fa"
           },
           "notes": "Addon package for **SurvivorsDragonUi 3.2.101**.\r\n\r\n## Install\r\n\r\n1. Download [SurvivorsDragonUi.zip](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/SurvivorsDragonUi.zip) from the latest release.\r\n2. In the game, open **Options → AddOns → Open AddOns Folder**.\r\n3. Extract the ZIP and put the `SurvivorsDragonUi` folder there.\r\n4. Enable the addon and enter a run. Type `/sdui` to set it up.\r\n\r\nFor a manual Windows install, open the folder containing `AzerothSurvivors.exe` and place the addon in `benilla-config/AddOns/`. The finished path should be:\r\n\r\n```text\r\nbenilla-config/AddOns/SurvivorsDragonUi/SurvivorsDragonUi.toc\r\n```\r\n\r\n**Optional Windows auto-update:** Download [avrt.dll](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/avrt.dll) and place it beside `AzerothSurvivors.exe`. It updates the addon before the game starts. If checking or downloading fails or takes more than 10 seconds, the game starts with your installed copy. Enable the addon in **Options → AddOns**.\r\n\r\nRemove `avrt.dll` to stop automatic updates. It cannot be used alongside another mod that needs the same filename. See [details and troubleshooting](updater/README.md).\r\n\r\n**Playing in a browser?** Open **Options → AddOns → install a .zip** and choose the downloaded ZIP.\r\n\r\n<details>\r\n<summary>Windows settings and older installations</summary>\r\n\r\nThe game keeps addons, addon data, options, key bindings, chat windows and camera settings in `benilla-config` beside `AzerothSurvivors.exe`. On the first launch after this folder change, it copies addons and settings from older folders, keeping newer changes and filling in missing settings. Characters are unaffected.\r\n\r\n</details>",
-          "downloads": 2754
+          "downloads": 2755
         },
         {
           "tag": "build-d1ceacbe144dc7818504ff0b1e46d1b0d6441f98",
@@ -3207,7 +2956,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 105170
+      "downloads": 105226
     },
     {
       "id": "bordo-ui",
@@ -3237,7 +2986,7 @@
           "BordoUI": "3495ce53962753a238d4298882bc65119b6e1b98b588e600a2c5380fd76c5e4c"
         },
         "notes": "**Full Changelog**: https://github.com/threenox/BordoUI/compare/v2.8.17...v2.8.18",
-        "downloads": 916
+        "downloads": 927
       },
       "earlier": [
         {
@@ -3433,7 +3182,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1994
+      "downloads": 2005
     },
     {
       "id": "creed-ui",
@@ -3621,7 +3370,7 @@
           "AzerothFieldKit": "cd7564698dc8c4851cb6ec0f456b2798484fc2a3663e928bba2ac62f77a97827"
         },
         "notes": "# Azeroth FieldKit 0.6.0\n\n## Highlights\n- New Elwynn-themed HUD layouts, interactive cards, native data integrations, placement and scaling controls.\n- Improvements to chat styling, HUD profiles, minimap and launcher presentation.\n- Performance optimizations: avoid unnecessary HUD teardown when changing scale; reduce redundant chat/theme refreshes; scan Loadout on changes rather than every frame; additional diagnostic controls.\n- Existing SavedVariables remain in place; back up your settings before upgrading.\n\n## Not included\n- **Naxxramas is not released in 0.6.0.** Its unfinished theme is hidden from the player menu and blocked for ordinary selection. Development assets and internal regression fixtures remain in the source tree for a future update.\n\n## Validation scope\n- Maintainer reported no microfreezes during approximately five minutes of gameplay at x10 speed with the theme active, and accepted the other tested functionality.\n- This does not establish long-session performance or a full native-client regression certification.\n- Release must not be published until the CI verification suite and distribution manifest pass for the exact release commit.\n\n## Install\n1. Close Azeroth Survivors.\n2. Back up the current `AzerothFieldKit` addon folder and `FieldKitDB` SavedVariables.\n3. Replace only the `AzerothFieldKit` folder in your game's `AddOns` directory with the folder from the release ZIP.\n4. Restart the game and open `/fieldkit`.\n\nSource: https://github.com/Maidenquinn/azeroth-fieldkit",
-        "downloads": 238
+        "downloads": 241
       },
       "earlier": [
         {
@@ -3782,7 +3531,7 @@
             "AzerothFieldKit": "cce63a213cf482fe72c0e3ac48c1c06150e8fce5b266d21f01c92e01a175104f"
           },
           "notes": "## Official API alignment — public review candidate\n\nBased on the official `addon_docs.md` supplied by the maintainer. See\n[the contract notes and document fingerprint](https://github.com/Maidenquinn/azeroth-fieldkit/blob/v0.1.0-review.3/docs/OFFICIAL_API.md).\n\n- Run snapshots refresh at the documented **5 Hz**, instead of 20 Hz.\n- Debuff/layout timing stays at 20 Hz; critical/low-health animations stay per-frame.\n- Unchanged independent portraits use native stamps/table identity and per-frame identity caching.\n- Native preparsed stats and exact cache count take priority over older fallbacks.\n- Run-owned displays and shield hide outside a run, including with compact docking.\n- Lair countdowns use native remaining seconds, without advancing wall time during pauses/choices.\n- Native total DPS remains fresh even without a new damage-list stamp.\n\nNew actual-module fixtures pass under native Lua 5.0.3 and Lua 5.1, alongside the\nexisting feature/privacy tests. Mock counters observe **5 snapshot jobs and 20\ndebuff refreshes in twenty 50 ms ticks**. This is not an in-game FPS measurement.\nThe maximum nested upvalue count is 23, below the old limit of 32.\n\nZIP, per-file manifest, checksums and validation evidence are attached. Two\nconsecutive builds produced the same ZIP hash. No new API writes, external\nhelpers, outbound messages or gameplay automation were added.\n\nMaintained by Kevin Radlowski / Maidenhead; derived from MASH by Malk.\n**Awaiting developer review; not an approved/stable release.** Original-code and\ngame-derived asset permissions remain unresolved as documented in NOTICE/LICENSE.\nNo validation of this candidate inside the running game is claimed.",
-          "downloads": 20
+          "downloads": 21
         },
         {
           "tag": "v0.1.0-review.2",
@@ -3802,7 +3551,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 2484
+      "downloads": 2488
     },
     {
       "id": "azs-spell-meter",
@@ -3832,7 +3581,7 @@
           "AZSSpellMeter": "a0751a7c90ddbc9789e6c835f71e1cc3a6623a2a584b8d51a9c96c93ed10fd17"
         },
         "notes": "- Settings has a Refresh rate under Window, from 0.25 to 2 seconds in 0.25 s steps. It sets how often the meter windows redraw and starts at 1 second. The DPS graph keeps sampling at its own pace, so its line stays as fine. Clicks, tab changes, and settings still redraw at once.\n- A kill no longer redraws the whole meter. It shows on the next redraw, so a big pull with many deaths costs far less.\n- Combat text is read 20 times a second instead of every frame. A death reads it first, so the kill still goes to the spell that landed the last hit.\n- Hits, the boss fight check, window placement, and open tips do less work per frame. Long runs no longer keep every hit's id.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-        "downloads": 2489
+        "downloads": 2507
       },
       "earlier": [
         {
@@ -3849,7 +3598,7 @@
             "AZSSpellMeter": "6f58c02562c5eaa491c86b1905801ba2a15d512b26c32ba1cd1c3c6c10b30aa7"
           },
           "notes": "- Totems each stay on their own row. They are no longer grouped together as pets.\n- Searing Totem shows the kills from its shots. Magma Totem's kills stay on one number.\n- The row numbers stay visible beside the spell name.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-          "downloads": 2620
+          "downloads": 2621
         },
         {
           "tag": "v1.39.2",
@@ -3865,7 +3614,7 @@
             "AZSSpellMeter": "22b1c2c1e12f3189cc316a56cee41c84c65a8201436dd06755f0cae47ff52f35"
           },
           "notes": "- Lightning Overload's kills are shared by Lightning Bolt and Chain Lightning, the same way its damage is.\n- Righteous Hammer is grouped under Hammer of Wrath.\n- Hover a spell to see its biggest crit, including a talent opened under that spell.\n- Opening a spell's talents keeps those rows and leaves their layout in place, so the list does less work on each refresh.\n- The columns sit closer together. The Damage column is labeled Dmg.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-          "downloads": 1980
+          "downloads": 1981
         },
         {
           "tag": "v1.39.1",
@@ -3881,7 +3630,7 @@
             "AZSSpellMeter": "a7ac2fd1b62cf3855b72dae28a03170c278907b5bf989e3f6aba822f75b979c3"
           },
           "notes": "- A grouped spell shows its kills on the main skill, and each of a minion's attacks keeps the kills from that attack. Felseeker keeps the kills the log records as Searing Pain. Shadow Bolt on a Doomguard stays separate from yours.\n- A minion's spell keeps a DPS number from its damage, instead of sitting at 0. Each spell alone lists a proc, such as Arcane Concentration, on its own row with its kills.\n- Kills stay for the run. A clock dip or leaving the death screen no longer clears them while damage is still on the meter. Reloading keeps the kills from this run.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-          "downloads": 1825
+          "downloads": 1826
         },
         {
           "tag": "v1.39",
@@ -3897,7 +3646,7 @@
             "AZSSpellMeter": "21cfac8b61779f51a0a2e257087dcece94efc1a390e92856344ef64b3a349c69"
           },
           "notes": "For game 0.139.0. Older builds keep the combat log.\n\n- Hits, crits, and biggest hits follow the meter line the game puts on each combat-text number. A pet or summon hit stays on that pet. A strike that floats as another spell, such as Shadow Weaving on Shadow Word: Pain, stays on the spell the meter names.\n- A kill still comes from the death message. It is credited to the last meter line that hit that enemy.\n- Boss hits, crits, and kills stay limited to the current boss fight.\n- A minion's spells keep a steady hit, crit, and kill count while the minion is expanded.\n- Damage, percent, and kills widen with their numbers, and each shrinks only after the number has stayed narrower for 10 seconds.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-          "downloads": 513
+          "downloads": 514
         },
         {
           "tag": "v1.38.1",
@@ -3913,7 +3662,7 @@
             "AZSSpellMeter": "d885353283ef212ff30aa1127bd254993f17bc5b37d1c84c256e986362d1990f"
           },
           "notes": "﻿Tested with game 0.135.1.\n\n- The loadout lookup uses a name addon scanners no longer treat as loading code.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-          "downloads": 2831
+          "downloads": 2832
         },
         {
           "tag": "v1.38",
@@ -3929,7 +3678,7 @@
             "AZSSpellMeter": "8cdeb4b639892721db5daf72dad561ebdc91774d61af44b245df8a002cb1ab13"
           },
           "notes": "﻿Tested with game 0.135.1.\n\n- The minimized meter stays where you left it. A new run no longer sends it back to the center of the screen. Opening it puts the window on the bubble.\n- Right-click the minimized meter to switch it between total damage, DPS, and kills. The tip names the one it is showing.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-          "downloads": 76
+          "downloads": 77
         },
         {
           "tag": "v1.37",
@@ -3945,7 +3694,7 @@
             "AZSSpellMeter": "d846209a9611f9462636b47436a1a116e29660318bebeb2a5be34ea0fe7933c1"
           },
           "notes": "﻿Tested with game 0.135.1.\n\n- A party member opens into that hero's spells, healing, and boss damage. Back returns to the party list.\n- A pet's spell stays on the pet, and each minion keeps its own icon. Two or more demons still share the Minions row, and other pets share Pets.\n- A proc stays on the spell that cast it, as an icon beside that spell.\n- When the combat log names a minion, those hits, crits, and kills stay on that minion. Your own casts of the same spell stay on your spell.\n- Healing can show what you cast as well as what you received. The switch sits under the title and is remembered.\n- Spell icons, ranks, and which spell a proc belongs to come from the game.\n- Right-click a row to hide it. The total and DPS still include it. The row comes back when you change tabs, switch Received and Done, close and reopen an extra window, or the run resets.\n- Death Coil stays on the Succubus unless you have that skill selected.\n- A minion row is labeled x2, x3, and so on when more than one of that minion is out, including when it is opened under Minions. The same count is in its tip. One of that minion has no number, and the Minions row stays Minions.\n- Each spell alone lists a proc on its own row. A minion's attacks stay on that minion, and Under the spell can still open them. A spell is not also shown as an icon of itself.\n- A party member's spells follow Each spell alone. Received and Done stay inside the party window.\n- The party list no longer rebuilds every hero's spell history several times a second.\n- One window stays as light as the old meter. The bars read the totals the game already stored, instead of building a full breakdown report every tick.\n- The party list includes the other heroes again. Their totals are requested instead of reading only your own.\n…",
-          "downloads": 60
+          "downloads": 61
         },
         {
           "tag": "v1.36",
@@ -3961,7 +3710,7 @@
             "AZSSpellMeter": "0f2388552c20db84c5434e3e72ab1e8acfa945c01921368a1b1be37f01e2ab0a"
           },
           "notes": "Tested with game 0.131.0.\n\n- Armor set bonuses that hit with a spell are counted on that spell. The set shows as an icon beside it, and the kills stay there. Judgement's bonus is already Judgement.\n- Spell names keep their full text when there is room before the numbers.\n- Each damage bar has a light top edge, a dark foot, and a gap under it. Each spell down the list is clearly darker than the one above it.\n- Settings can keep every bar the same brightness.\n- Hovering a spell raises that bar to the same brightness as the top spell.\n- A spell, item, or proc that can be upgraded shows its rank under the name, beside the icon.\n- When the window is too narrow for the class name, the total and DPS sit where that name was.\n- The graph opened from the main window follows the selected tab. A graph opened from a separate view stays on that view.\n- A sharp jump on the graph is a solid line.\n- Minions stay off a view when they added nothing to it. Healing, Boss, and Taken no longer keep a Minions row at zero.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-          "downloads": 2195
+          "downloads": 2196
         },
         {
           "tag": "v1.35",
@@ -3977,7 +3726,7 @@
             "AZSSpellMeter": "63b643d911b27f6253b249ee821721418565d4b5ff542d4e249bd2627a041411"
           },
           "notes": "﻿Tested with game 0.130.1.\n\n- UI scale in settings makes the meter, its extra windows, graphs, and tips smaller or bigger, from 50% to 200%. Settings itself uses the new size the next time you open it.\n- A graph can be dragged from the number on its title bar.\n- Numbers turn into 1.1k once they pass 999.\n- Sweeping Strikes, Flurry, Mutilate, Conflagrate, Shockwave, and Splitting Ice keep their own rows instead of vanishing into other spells.\n- Bars fill against the top spell by default. Settings can switch them back to the run total.\n- Hovering a spell row highlights the whole row.\n- Boss tips and hit stats are for that boss fight, not the whole run.\n- Settings can show or hide the Damage, Healing, Boss, and Taken buttons.\n- Settings no longer has a DPS graph checkbox. Open a graph from the chart button on a meter.\n- A compact graph shows the zoom in the top-left corner. The small R beside it returns to the DPS window from settings and follows the live end.\n- Warlock demons group under Minions. Inferno, Dread Lord, and Doomguard join that group. Dread Lord and Doomguard use their talent icons.\n- The Minions row shows up to six icons, in a fixed order, immediately after the name. When the row is too narrow, extras stack with a faint +N, and the tip shows each one in full. The kills column keeps a fixed width so those icons do not jump.\n- The Minions or Pets tip names who landed the biggest crit, and each pet tip shows its own.\n- Imp, Voidwalker, Succubus, and Infernal show hits, crits, and biggest crit. Imp Fireball and Infernal Hellfire are counted on the minion.\n- Hovering Dread Lord or Doomguard says their hits, crits, and kills are counted on Searing Pain or Shadow Bolt when you are also casting that spell. If that spell has no damage of yours, those stats are counted on the minion instead.\n- Some small bugs fixed.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-          "downloads": 369
+          "downloads": 370
         },
         {
           "tag": "v1.34",
@@ -3993,7 +3742,7 @@
             "AZSSpellMeter": "28a7134f59e4dc01a2fff464174bb89f22128c06c240d85e138ce59b092943dc"
           },
           "notes": "﻿Tested with game 0.127.0.\n\n- Graphs hitch less during big AoE while they stay open. The line still updates live.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-          "downloads": 3066
+          "downloads": 3067
         },
         {
           "tag": "v1.33",
@@ -4008,7 +3757,7 @@
           "folders": {
             "AZSSpellMeter": "e1f83d1716bd8a66b5f8430ab425122edad842ddd3532e0c0ff7e3cbe6d4afe2"
           },
-          "downloads": 202
+          "downloads": 203
         },
         {
           "tag": "v1.32",
@@ -4023,7 +3772,7 @@
           "folders": {
             "AZSSpellMeter": "870a7155c55a5392e561aed8061093866d8793a1db2f692c1bab2d0b279729b4"
           },
-          "downloads": 2399
+          "downloads": 2400
         },
         {
           "tag": "v1.31",
@@ -4038,7 +3787,7 @@
           "folders": {
             "AZSSpellMeter": "b00693cc5230d90f639346a2bc86bbafe345b65e48d9d346821f6f9bda34bae4"
           },
-          "downloads": 3904
+          "downloads": 3905
         },
         {
           "tag": "v1.30",
@@ -4053,7 +3802,7 @@
           "folders": {
             "AZSSpellMeter": "63a258ded130a3910b6c70403b2978420c4599a46cd1927cb239cb8fbfaa48fe"
           },
-          "downloads": 337
+          "downloads": 338
         },
         {
           "tag": "v1.29",
@@ -4068,7 +3817,7 @@
           "folders": {
             "AZSSpellMeter": "8a22b2f33927312786ef28301c455efb64d8c547e66ff1288fc1fb607345cd2f"
           },
-          "downloads": 39
+          "downloads": 40
         },
         {
           "tag": "v1.28",
@@ -4083,7 +3832,7 @@
           "folders": {
             "AZSSpellMeter": "f9db10c77e9c6b578efaecb7f3040025770c47df0fe666fbbc7abfbfe315c340"
           },
-          "downloads": 29
+          "downloads": 30
         },
         {
           "tag": "v1.27",
@@ -4098,7 +3847,7 @@
           "folders": {
             "AZSSpellMeter": "43db23a3a8556234f2e69d378d5522218660bda5f2d25f08b40be795bd6ecddb"
           },
-          "downloads": 116
+          "downloads": 117
         },
         {
           "tag": "v1.26",
@@ -4113,7 +3862,7 @@
           "folders": {
             "AZSSpellMeter": "336d2120b2401ff98f1619b5a2986bc2f378a546cbbdf5aca9daff4b51da2f25"
           },
-          "downloads": 627
+          "downloads": 628
         },
         {
           "tag": "v1.25",
@@ -4128,7 +3877,7 @@
           "folders": {
             "AZSSpellMeter": "7d2758bcf31556f078fef2ba8d4e2431b8314f10b0e41849a294d617fa984ffc"
           },
-          "downloads": 49
+          "downloads": 50
         },
         {
           "tag": "v1.24",
@@ -4143,7 +3892,7 @@
           "folders": {
             "AZSSpellMeter": "09e56faef63ef11d99ce5ca5d2756cd24dccd0c045f6249216a4029996729b1f"
           },
-          "downloads": 191
+          "downloads": 192
         },
         {
           "tag": "v1.23",
@@ -4158,7 +3907,7 @@
           "folders": {
             "AZSSpellMeter": "fc4bf924f6d544fdb2422366e9352be6b6860854b55c6bcfefc374285f873e25"
           },
-          "downloads": 137
+          "downloads": 138
         },
         {
           "tag": "v1.22",
@@ -4173,7 +3922,7 @@
           "folders": {
             "AZSSpellMeter": "99f2f2f8bfc67f46cf0faec7ec1e79ce27e0f850039deb617072821d43d60113"
           },
-          "downloads": 433
+          "downloads": 434
         },
         {
           "tag": "v1.21",
@@ -4188,7 +3937,7 @@
           "folders": {
             "AZSSpellMeter": "e5590f9f370d42694aff4e539d8d5dc55135c09e871f438051a9631c296d38a5"
           },
-          "downloads": 448
+          "downloads": 449
         },
         {
           "tag": "v1.20",
@@ -4203,7 +3952,7 @@
           "folders": {
             "AZSSpellMeter": "0946b51d85ea654ab90c97ca697cad1c88e384e76fe5dcce44c968ede46ce3d9"
           },
-          "downloads": 82
+          "downloads": 83
         },
         {
           "tag": "v1.19",
@@ -4218,7 +3967,7 @@
           "folders": {
             "AZSSpellMeter": "eb2918087c872a696758afc3ce82b983586d4bf05faf5ed6cebf9521deee139d"
           },
-          "downloads": 348
+          "downloads": 349
         },
         {
           "tag": "v1.18",
@@ -4233,7 +3982,7 @@
           "folders": {
             "AZSSpellMeter": "7b4d07c38cd9b17109bdfae4d2572eb589f6ba319f5386b06c889126ef4a04df"
           },
-          "downloads": 62
+          "downloads": 63
         },
         {
           "tag": "v1.17",
@@ -4248,12 +3997,12 @@
           "folders": {
             "AZSSpellMeter": "9986f3560984ab78a81728fb68ffbdd825d3945638b2e6a151c65836abb7e3be"
           },
-          "downloads": 26
+          "downloads": 27
         }
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 27453
+      "downloads": 27498
     },
     {
       "id": "local-clock",
@@ -4283,12 +4032,12 @@
           "LocalClock": "1cf9109b6eef4ee565e3cf72686e4863de5b7503c694083d3d6f2276cc9b8a32"
         },
         "notes": "Detect when Move UI is initialized and has registered the LocalClock frame.\r\n\r\nLet Move UI control clock positioning when ownership is enabled.\r\n\r\nPreserve standalone dragging and resizing when Move UI is unavailable.\r\n\r\nAdd periodic ownership checks to handle addon initialization order.\r\n\r\nTrack clock ownership state to prevent conflicting drag handlers.",
-        "downloads": 35
+        "downloads": 37
       },
       "earlier": [],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 35
+      "downloads": 37
     },
     {
       "id": "lucky-odds",
@@ -4318,7 +4067,7 @@
           "LuckyOdds": "6a66c097663554554e18d026f269a8b7f1b13cc3c28a88440e451a894192b021"
         },
         "notes": "Needs game 0.126.0 or newer.\n\n- The old panel design is back. Lots of you liked the table with a row per card type, so it's now an option next to the new one.\n- Open the cog and hit \"Design\" to flip between New and Old. It remembers your pick.\n- The old design has the same cog, language list, \"Show on selection\" and the new chest and guardian buttons as the new one.\n- Both designs share the same spot on your screen, drag one and the other follows.\n\nInstall: drop the `LuckyOdds` folder into your `AddOns` folder and `/reload`.",
-        "downloads": 5923
+        "downloads": 5937
       },
       "earlier": [
         {
@@ -4335,7 +4084,7 @@
             "LuckyOdds": "fde6c47577480e926afd5e39d4ab15933e6e1d476e87b9967334382a3c2b0c30"
           },
           "notes": "Needs game 0.126.0 or newer.\n\n- New panel layout. Luck is big at the top, Spells/Rings/Trinkets and Amulets sit side by side with Rare, Epic and Legendary in the middle.\n- A new button flips the panel between portrait and landscape. The landscape one is a wide, short strip.\n- New settings button (the cog) opens a small window with the language and \"Show on selection\" (same as `/lucky top`).\n- The panel now speaks the same languages as ASBuilder: English, Chinese, Spanish, French, Portuguese, Russian, German, Japanese, Turkish and Korean.\n- New icons for the chest and guardian lair buttons and for the layout button.\n\nInstall: drop the `LuckyOdds` folder into your `AddOns` folder. The new icons need a full game restart, `/reload` is not enough.",
-          "downloads": 5999
+          "downloads": 6000
         },
         {
           "tag": "v0.7.0",
@@ -4351,7 +4100,7 @@
             "LuckyOdds": "b022ab1b4bff0c0ed61a97b96fa53692c25e8b5aaf14e3c45cf8c3b879217eb4"
           },
           "notes": "Needs game 0.126.0 or newer.\n\n- The odds panel now stays above the level-up and new-item cards, so you can see your odds while you pick.\n- `/lucky top` turns that off if you'd rather keep the panel under the cards.\n- The panel icons are drawn in frames of their own so they stay bright over the cards.\n\nInstall: drop the `LuckyOdds` folder into your `AddOns` folder.",
-          "downloads": 2899
+          "downloads": 2900
         },
         {
           "tag": "v0.6.0",
@@ -4367,7 +4116,7 @@
             "LuckyOdds": "86063bc1d20aec5452fc8c3945ff5e41e86a4753fab6ac07d01702c491734cc0"
           },
           "notes": "- Two small buttons in the top right corner of the odds panel: one turns the Battleground Cache markers on the minimap on or off, the other does the same for the guardian lairs.\n- The icon goes dark when a marker type is off, and the choice is remembered.\n- `/lucky chests` and `/lucky lairs` still work and stay in sync with the buttons.\n\nInstall: drop the `LuckyOdds` folder into your `AddOns` folder.",
-          "downloads": 2901
+          "downloads": 2902
         },
         {
           "tag": "v0.5.0",
@@ -4383,7 +4132,7 @@
             "LuckyOdds": "8af71df5f9f56ee172cb2638a4be0c5cfbed1b0a06fb42d89edb408a3b5e76c0"
           },
           "notes": "- Minimap button: click it to show or hide the odds panel, drag it to move it around the minimap. It starts at the bottom edge so it doesn't sit on other addons' buttons.\n\nInstall: drop the `LuckyOdds` folder into your `AddOns` folder.",
-          "downloads": 783
+          "downloads": 784
         },
         {
           "tag": "v0.4.0",
@@ -4399,12 +4148,12 @@
             "LuckyOdds": "93b69e6f34fa0a1603ef090f1902f544311f18b5c315ad51a757e9fd43021089"
           },
           "notes": "First public release of LuckyOdds (beta).\n\n- Odds panel: your Rare / Epic / Legendary chances for spells, rings, trinkets and amulets at your current luck and level\n- Minimap: Battleground Cache icons, with an edge arrow to the nearest one (hover for distance)\n- Minimap: guardian lairs (asleep, fighting, countdown when empty, \"due\" when it's about to spawn)\n- Commands: `/lucky`, `/lucky chests`, `/lucky lairs`\n\nThe odds are a rough guide, not the game's exact roll. If you use Chestlight, turn it off or you'll see the chests twice.\n\nInstall: drop the `LuckyOdds` folder into your `AddOns` folder.",
-          "downloads": 252
+          "downloads": 253
         }
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 18757
+      "downloads": 18776
     },
     {
       "id": "move-ui",
@@ -4434,7 +4183,7 @@
           "MoveUI": "45958b3a6ecd23d208b99fd29cb0357bf59d0faf55a88a6432238dfc3ce74dbc"
         },
         "notes": "## What's Changed\n* Move UI 1.3.0: modular architecture refactor by @JamieeLee in https://github.com/JamieeLee/MoveUI/pull/2\n\n\n**Full Changelog**: https://github.com/JamieeLee/MoveUI/compare/v1.2.9...v1.3.0",
-        "downloads": 1169
+        "downloads": 1173
       },
       "earlier": [
         {
@@ -4451,7 +4200,7 @@
             "MoveUI": "65601f81b008290c6e7157e19ebf647c3f2dcdb05494bf0d27ed77b0f2f7a319"
           },
           "notes": "# Move UI 1.2.9 — Unified Minimap Launcher & Add-on Tools\r\n\r\nThis release introduces a unified minimap launcher and a centralized Add-on Tools panel, bringing Move UI, BigCursor, and LocalClock controls together in one place.\r\n\r\n## What's New\r\n\r\n- **Unified Minimap Launcher:** Added a draggable Move UI minimap bubble with saved positioning and support for both round and square minimaps.\r\n- **Launcher Controls:** Left-click opens the main Move UI window; right-click opens Add-on Tools.\r\n- **Add-on Tools Panel:** Added BigCursor status, enable/disable controls, and settings access.\r\n- **LocalClock Integration:** Added shortcuts to LocalClock Options and Clock Tools.\r\n- **Minimap Cleanup:** When Move UI is loaded, its launcher replaces the standalone BigCursor and LocalClock minimap buttons.\r\n- **New Command:** Added `/movetools` as a shortcut to open Add-on Tools.\r\n\r\n## Compatibility & Preservation\r\n\r\n- Existing Move UI frame management, saved positions, alignment grid, and run timer functionality are preserved.\r\n- Existing LocalClock frame positioning and alarm integration remain intact.\r\n- BigCursor remains a utility and is not added to the movable-frame list.\r\n- BigCursor and LocalClock standalone addon files have not been modified. Both addons retain their normal standalone functionality when Move UI is not loaded.\r\n\r\n## Installation\r\n\r\nReplace your existing `MoveUI` addon folder with the folder included in this release.\r\n\r\nBack up your addon settings before updating.\r\n\r\n---\r\n\r\nSee [[CHANGELOG.md](https://github.com/JamieeLee/MoveUI/blob/main/CHANGELOG.md)](https://github.com/JamieeLee/MoveUI/blob/main/CHANGELOG.md) for the complete version history.\r\n\r\n**Enjoy Move UI 1.2.9!**\r\n\r\n## What's Changed\r\n* Move UI 1.2.9: unified minimap launcher and add-on tools by @JamieeLee in https://github.com/JamieeLee/MoveUI/pull/1\r\n\r\n## New Contributors\r\n* @JamieeLee made their first contribution in https://github.com/JamieeLee/MoveUI/pull/1\n…",
-          "downloads": 19
+          "downloads": 20
         },
         {
           "tag": "v1.2.8",
@@ -4467,7 +4216,7 @@
             "MoveUI": "b735262b249b24fdebab4de07fe2a0c28e98c48b9e41b8b4a79006eaed20a364"
           },
           "notes": "# Move UI 1.2.8 — Expanded HUD & Alert Management\r\n\r\nMove UI continues to expand its frame-management capabilities, giving players more control over their Azeroth Survivors interface.\r\n\r\nThis release introduces dedicated management for the game's run timer and boss countdown, expanded LocalClock integration, and control over center-screen notifications and alarm warnings.\r\n\r\nThe goal remains the same: give players the freedom to arrange, resize, hide, and customize their interface without modifying Azeroth Survivors itself.\r\n\r\n## What's New\r\n\r\n### Run Timer / Boss Countdown\r\n\r\nMove UI now includes a managed **Run Timer / Boss Countdown** frame.\r\n\r\nThis replacement HUD element displays:\r\n- The elapsed time of the current run.\r\n- The next scheduled boss.\r\n- The countdown until the next boss appears.\r\n\r\nThe frame uses Azeroth Survivors' documented addon API to retrieve run and boss information.\r\n\r\nIt also supports the standard Move UI functionality:\r\n- Move and reposition.\r\n- Resize and scale.\r\n- Hide and show.\r\n- Save positioning preferences.\r\n- Reset to the default position.\r\n\r\nThe replacement integrates with the game's native HUD visibility settings. When the replacement is active, the corresponding native run-clock and next-boss display is hidden. The original HUD preference is restored when the replacement is disabled or the player logs out.\r\n\r\n### LocalClock Integration\r\n\r\nMove UI now provides improved integration with the LocalClock addon.\r\n\r\nThe secondary LocalClock display can be managed independently while retaining its relationship to the minimap.\r\n\r\nFeatures include:\r\n- Independent positioning through Move UI.\r\n- Saved positioning preferences.\r\n- Minimap-relative positioning.\r\n- Scaling synchronization with the minimap.\r\n- Independent visibility controls.\r\n- Proper handling of minimap visibility.\n…",
-          "downloads": 129
+          "downloads": 130
         },
         {
           "tag": "Version1.2.2",
@@ -4483,7 +4232,7 @@
             "MoveUI": "1adafb6e0637fbc41fe5e915c6bc36caf3ce9eb1121677bf83cf401a1a6d0cca"
           },
           "notes": "- Remove unused legacy debugging functions and helpers.\r\n- Remove the unused MALocator debugging frame.\r\n- Remove unused variables and scale helper code.\r\n- Preserve existing mover, positioning, saved settings, Reset, and grid behavior.\r\n- Bump version to 1.2.2.",
-          "downloads": 92
+          "downloads": 93
         },
         {
           "tag": "FirstUpdate",
@@ -4499,7 +4248,7 @@
             "MoveUI": "8bdde1cbc4891b3068c88d63d7287cfc59530ab9f48e509c6adb541a8aab37c4"
           },
           "notes": "Updated unit frame to remove micro ui panel movements, as they are part of the stock unit base frame.",
-          "downloads": 17
+          "downloads": 18
         },
         {
           "tag": "Release",
@@ -4515,12 +4264,12 @@
             "MoveUI": "411114c65709a7f499cbe86b3bdf62826705ee054a0858ad76358252614b3586"
           },
           "notes": "Move UI Initial Release.",
-          "downloads": 23
+          "downloads": 24
         }
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1449
+      "downloads": 1458
     },
     {
       "id": "move-anything",
@@ -4550,7 +4299,7 @@
           "MoveAnything": "9ea17cffce77b5f44f9da9d3900914ba63de5f7b2a74ae993fb34980fb202636"
         },
         "notes": "Hot fix to text being truncated when scaling windows due to rounding errors.",
-        "downloads": 965
+        "downloads": 966
       },
       "earlier": [
         {
@@ -4587,7 +4336,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1002
+      "downloads": 1003
     },
     {
       "id": "as-tiny-plates",
@@ -4617,7 +4366,7 @@
           "ASTinyPlates": "73962e602ec928f1e8cac3e317ffbdbb8fd4cdd9209ba6934cef5b8e54a6ac5f"
         },
         "notes": "Lets players color the health bars themselves, separately for regular (shrunken) plates and boss/guardian plates, with colorblind-friendly presets.\r\n\r\n## What's Changed\r\n* Add custom bar colors with colorblind presets by @Valorless in https://github.com/Valorless/ASTinyPlates/pull/6\r\n\r\n## \r\n- **Settings window** (`ASTinyPlatesSettings.lua`): each plate type gets a **Custom bar color** checkbox, a color-picker swatch (`ColorPickerFrame`, live preview, Cancel reverts), six colorblind-friendly presets (Okabe-Ito: blue, orange, sky blue, vermillion, yellow, pink, at full brightness to offset the bar texture dimming colors) and a **Reset** button.\r\n- **Off by default**: with the option off, bars keep the game's colors, so nothing changes for existing users.\r\n- **Saved variables**: `bossBarColor`/`bossBarColorOn` and `regularBarColor`/`regularBarColorOn` in `ASTinyPlatesDB`.\r\n- **Applies on every path** (`ASTinyPlates.lua`): the default UI (native bar, which our overlay copies) and SDUI (StatusBars inside its styled visual), for both boss/guardian and regular plates. Re-applied every update, so changes are live.\r\n- **Plate recycling**: each bar's original color is remembered and restored when the override is turned off or a recycled plate switches between boss and regular.\r\n- README documents the feature and the new settings.\r\n\r\n**Full Changelog**: https://github.com/Valorless/ASTinyPlates/compare/v1.4.5...v1.5.6",
-        "downloads": 890
+        "downloads": 893
       },
       "earlier": [
         {
@@ -4687,7 +4436,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 2009
+      "downloads": 2012
     },
     {
       "id": "as-drops",
@@ -4717,7 +4466,7 @@
           "ASDrops": "893430930f48dfa673b07d2a04a9697ddf9d1ce4f71dce9af87db141a1a1a803"
         },
         "notes": "Adds an **Always on-top** checkbox to the settings window, so players can choose whether ASDrops sits over the level-up and jewelry cards. It is on by default, saved as `ASDropsDB.onTopOff`, and applies live without a /reload.\r\n\r\n## What's Changed\r\n* Add \"Always on-top\" setting by @Valorless in https://github.com/Valorless/ASDrops/pull/9\r\n\r\n##\r\n- `ASDropsKeepOnTop` now remembers every frame it is given, including GameTooltip. It only calls `AZS_SetOnTopOfScreens(frame, true)` while the option is on.\r\n- New `ASDropsApplyOnTop()` re-applies the setting to all registered frames. It also runs on `VARIABLES_LOADED` and `PLAYER_ENTERING_WORLD`, so the saved value is read after saved variables load. Frames created later follow the current setting.\r\n- On clients without `AZS_SetOnTopOfScreens` the checkbox is disabled, with an explanatory tooltip.\r\n- The settings window now has the section headers **General** (the new option), **Rows** and **Missing-items row**.\r\n- The option is labelled \"Always on-top\".\r\n- README: Features, Saved Variables and a developer note about `ASDropsKeepOnTop` / `ASDropsApplyOnTop`.\r\n\r\n**Full Changelog**: https://github.com/Valorless/ASDrops/compare/v1.6.8...v1.7.9",
-        "downloads": 633
+        "downloads": 636
       },
       "earlier": [
         {
@@ -4819,7 +4568,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1463
+      "downloads": 1466
     },
     {
       "id": "azs-max-hit",
@@ -4849,7 +4598,7 @@
           "AZSMaxHit": "4271e0e304d788dfc49bab17beda93d6c64777aabd3eeed81713d65b3d337768"
         },
         "notes": "Tested with game 0.140.0.\r\n\r\n- Numbers no longer reset when you switch away from the browser and come back during a run. The addon now goes by the game's id for the run, on games that have one.\r\n- The window now sorts by Total by default. If you already clicked a column header, your choice is kept.\r\n- Hunter: Kill Command has its own row with its own Hit, Crit and Burst, so its big hits no longer count as the pet's.\r\n- Shaman: the game now reports all of Windfury Weapon together, so its Total under each spell is shared out by how much it hit there. The two Totals are an estimate and still add up to the game's\r\nmeter.\r\n- Updated for game 0.140's new names in every language, including Kill Command and the Tier 0.5 sets' damage lines.",
-        "downloads": 534
+        "downloads": 536
       },
       "earlier": [
         {
@@ -5060,7 +4809,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1577
+      "downloads": 1579
     },
     {
       "id": "vulchans-combat-text",
@@ -5090,7 +4839,7 @@
           "VulchansCombatText": "2834c8c9482c890007a820d19b3454f4a6b1bcc0664adeb49faf9be36e777b79"
         },
         "notes": "**Full Changelog**: https://github.com/Vulchan/Vulchan-s-Combat-Text/compare/v0.3.4...v0.4.14",
-        "downloads": 1313
+        "downloads": 1317
       },
       "earlier": [
         {
@@ -5112,7 +4861,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1479
+      "downloads": 1483
     },
     {
       "id": "azeroth-cursor",
@@ -5210,12 +4959,12 @@
           "BigCursor": "dfecc5a7cfe54566009a9b290f98ab0370e905d99697ead5ec219cb9bb360fd4"
         },
         "notes": "Tired of losing track of your mouse cursor in the middle of the action? Big Cursor makes it easier to spot your cursor in-game with a larger, more visible pointer. A simple, lightweight quality-of-life addon designed to help you keep your cursor in sight when you need it most.",
-        "downloads": 515
+        "downloads": 516
       },
       "earlier": [],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 515
+      "downloads": 516
     },
     {
       "id": "cursor-reticle",
@@ -5245,7 +4994,7 @@
           "CursorReticle": "2d23a30d757d92ab729b0c0848c065d07530b450724961edd9daf0223cd2ef10"
         },
         "notes": "**Fixed**\n- The Cooldown sweep tab finds your spells again. A game update had stopped it from finding them.\n\n**New**\n- Save tab: save your cursor setups under a name, each with a small preview, then rename them or switch between them.\n- Share cursors: export a saved cursor as a code, or import someone else's.\n- Reset all: resets every tab at once (your saved cursors are kept).\n- Window size slider at the top of the options window.\n- The options window is now the same size on every tab.\n- The dot and crosshair can now be up to 50 px.\n\n**Project page:** https://github.com/Muffla/CursorReticle\n\nDownload **CursorReticle.zip** below and replace your old `CursorReticle` folder in `AddOns`.",
-        "downloads": 966
+        "downloads": 968
       },
       "earlier": [
         {
@@ -5283,7 +5032,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1078
+      "downloads": 1080
     },
     {
       "id": "as-builder",
@@ -5313,7 +5062,7 @@
           "ASBuilder": "2a76edc8c20f84e809518065da6060068ab1c291cda99f8268abe94c467b7907"
         },
         "notes": "Small fix.\n\n- The \"Find more build\" link at the bottom of the planner now points to asbuilds.app (it had the wrong address before).",
-        "downloads": 4269
+        "downloads": 4287
       },
       "earlier": [
         {
@@ -5659,7 +5408,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 33690
+      "downloads": 33708
     },
     {
       "id": "azerloot",
@@ -5689,7 +5438,7 @@
           "Azerloot": "a98e83443617629d7d974cd746786833a8c6cfdf6bd4951efdd5f315913f4b70"
         },
         "notes": "Builds can now plan which cards to banish, and the Chronicle shows your co-op party at the press of a button. Co-op runs are counted correctly again, the best run goes by level, and the wishlist window keeps its size wherever you put it. Most of this came from player feedback, thank you!\r\n\r\n⛔ Banish\r\n\r\n* Every build has three banish places under its jewelry, in a small triangle. Click the + to choose: two lists, Spells and Jewelry.\r\n* Any card can be banished, the build's own spells and the starting spell too: you keep the spell, but no more upgrades for it are offered, so the ones you want come more often (for example, a Magma Totem build banishing three of its other spells).\r\n* In a run, the wishlist window shows the banished cards in a row under the build's card. The game does not tell addons which cards it offers or which you banished, so click an icon once you have banished it: it turns grey with a green tick. The marks start fresh every run.\r\n* The Chronicle keeps each run's banish list with your marks (\"Banish 2/3\" on the build line, the cards on hovering it).\r\n* Build codes carry the banish list. Older codes and older versions of Azerloot still work, without it.\r\n\r\n🛠️ Builds\r\n\r\n* The spell places are numbered 1 to 6, for the order to take them in.\r\n* Battle traits in two columns, the page's rows evenly spaced, Strengths and weaknesses keep their five lines.\r\n* Paladins, Shamans and Druids have a Relic place instead of Ranged.\r\n\r\n📖 Chronicle\r\n\r\n* Best run: survived first, then the higher level, then the longer time. Damage no longer decides, and your best runs are measured anew once.\r\n* Co-op: going down no longer ends a run in the book. Before, a run was cut at your first fall and carried on as if in endless mode; such runs are repaired, and those that reached endless mode count as survived.\r\n* Co-op runs are marked in the list, e.g. \"Alterac Valley (Co-op)\".\n…",
-        "downloads": 1366
+        "downloads": 1380
       },
       "earlier": [
         {
@@ -5885,7 +5634,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 7952
+      "downloads": 7966
     },
     {
       "id": "azeroth-stats",
@@ -5915,7 +5664,7 @@
           "AzerothStats": "9a2a317a8da542a58fc461f1770b99f9cdde4d8179d82d88810d0a9dcfee37d8"
         },
         "notes": "# Azeroth Stats 2.0.4\n\nCommunity feedback, safer backups and UI polish (12 November 2026)\n\n- **Analyze Run:** Highlights display up to four recent build-journal events per page with navigation.\n- **Settings:** clearer descriptions for Effects, Summons, Combat Intelligence and record sounds, with reviewed French and English text.\n- **Minimap:** refinements for circular/square icons, centered native ring and glyph, theme switching, and removal of square-grain artifacts in round mode.\n- **Abandoned runs:** conservative read-only preview (`/azstats abandon preview 2`), temporary History-only hide (`/azstats abandon hide 2`) and show (`/azstats abandon show`). Favorites and cumulative totals stay untouched; no automatic run deletion.\n- **Backups:** skip unnecessary full-database cloning for identical automatic backups with validated, bounded comparison; improve handling of invalid live data and legacy backup roots. Existing manual/automatic backups remain compatible.\n- **Diagnostics:** `/azstats storage` reports retained runs and backup snapshot counts; synthetic size/timing benchmarks and a metadata-only file size tool are provided for troubleshooting.\n- **WoW Logs AS:** retained SavedVariables structure and separate manual AZST1 export preserved; no network upload, no new remote co-op talent/equipment inference.\n- **Compatibility:** no SavedVariables schema migration, loss-inducing compaction, or compression; storage bytes may remain large with multiple snapshots.",
-        "downloads": 538
+        "downloads": 548
       },
       "earlier": [
         {
@@ -5996,7 +5745,7 @@
             "AzerothStats": "28ec60ca08ed278a0705083eda92370e52d50a6900dc776d13564f9221f6f6c6"
           },
           "notes": "## Azeroth Stats V2 preview — 2.0.0-dev.11\r\n\r\nFirst public V2 candidate. Schema 1 history and settings are preserved; V2 observations live in a bounded extension with V1 roundtrip compatibility.\r\n\r\n### Highlights\r\n- Six main routes: Overview, My runs, Analyze, Progression, Favorites, Nemesis\r\n- Measured progression charts, illustrated run chooser, custom goals and local notes\r\n- Advanced attributes with equipment contributions; 201 Nemesis portraits\r\n- Co-op support observations and encounter samples without inventing kills/revives\r\n- Five visual themes; session `/azstats overlay` controls; optional AZS_SetOnTopOfScreens\r\n- Per-page edit/hide and Manage local data retained from 1.7.x\r\n\r\n### Install\r\nClose the game. Extract **AzerothStats-2.0.0-dev.11.zip** into your active AddOns folder so it contains `AddOns/AzerothStats/AzerothStats.toc`. Keep `AzerothStatsDB` and fully restart. Use the player ZIP below, not GitHub's Source code ZIP.\r\n\r\n### Validation\r\n7,418 Lua offline assertions (including V2 suites), TOC/manifest/package policy checks. Native acceptance for every live edge case is not claimed; this remains a development preview.\r\n\r\n### Limits\r\nUnavailable native fields stay unavailable. Summary-only current-run HUD values may still say At run end until the official summary. The native move-to-begin overlay is outside this addon.",
-          "downloads": 254
+          "downloads": 255
         },
         {
           "tag": "v1.7.1-beta.1",
@@ -6044,7 +5793,7 @@
             "AzerothStats": "4faa11ded4b314ca318b5e6c33f753ddfe998cea8e5a3beb22414b37f12b8512"
           },
           "notes": "# Azeroth Stats 1.6.2-beta.1 — HUD Editor Hotfix\n\nAddresses **My bar** disappearing behind the main window when changing a statistic or scope, and the gear seeming unable to reopen it.\n\n## Changes\n\n- Dropdowns now belong to the window that owns their control. Editor dropdowns no longer promote the main window above My bar.\n- Editor/menu frame levels are recalculated when opening/refreshing. Automatic main-window promotion is disabled only while editing and restored on close.\n- Clicking the gear or `/azstats hud` to refocus an already open editor preserves its unsaved draft.\n- Independent editor position/scale, Apply/Cancel and existing history/settings are preserved.\n\nThe maintainer confirmed the dev.1 fix in game. This beta is published for broader testing, including the original reporter; no claim is made that unrelated client/UI errors are resolved.\n\n## Download and update\n\nDownload **AzerothStats-1.6.2-beta.1.zip**. The separate source-review archive is for reviewers.\n\nClose the game completely, replace the addon files in your active AddOns directory, preserve your existing `AzerothStatsDB`, then restart. Verify `/azstats` displays **1.6.2-beta.1**. No settings/history reset is required.\n\n## Please retest\n\n1. Open the HUD gear or `/azstats hud`.\n2. Change several metrics and scopes, including a paginated menu.\n3. Click/move the main window, then use the gear again. My bar should remain accessible and keep uncommitted changes while already open.\n4. Check Cancel/Apply and ordinary class/history menus afterwards.\n\nIf it still disappears, share the version, exact sequence, screenshot/video and any Lua error. Please hide private information.\n\n[Full changelog](https://github.com/Maidenquinn/AzerothStats/blob/v1.6.2-beta.1/AzerothStats/CHANGELOG.md) · [Validation](https://github.com/Maidenquinn/AzerothStats/blob/v1.6.2-beta.1/docs/RELEASE-VALIDATION-1.6.2-beta.1.md) · [Report an issue](https://github.com/Maidenquinn/AzerothStats/issues)\n…",
-          "downloads": 119
+          "downloads": 120
         },
         {
           "tag": "v1.6.1-beta.1",
@@ -6091,7 +5840,7 @@
           "folders": {
             "AzerothStats": "9e30cfc8592d15c8faf7ed3a505f610f727b6097d8b0d329f4f2b4a49a90bae0"
           },
-          "downloads": 21
+          "downloads": 22
         },
         {
           "tag": "v1.5.1-review.1",
@@ -6141,7 +5890,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 4239
+      "downloads": 4252
     },
     {
       "id": "azeroth-hub",
@@ -6171,7 +5920,7 @@
           "AzerothHub": "04bcdce299e5312395d421e8268e79b589710c979350870c0658a011bbe890ce"
         },
         "notes": "Fix: language switch now refreshes search bars, profiles, appearance and default profile labels. Install AzerothHub-0.7.5.zip then /reload.",
-        "downloads": 232
+        "downloads": 233
       },
       "earlier": [
         {
@@ -6188,7 +5937,7 @@
             "AzerothHub": "842c437816f007c4ceac059229a969bf8ae82d87cd9b57c885ed08fb58af5310"
           },
           "notes": "Fix language dropdown labels (UTF-8 truncation). Install AzerothHub-0.7.4.zip then /reload.",
-          "downloads": 11
+          "downloads": 12
         },
         {
           "tag": "v0.7.3",
@@ -6204,7 +5953,7 @@
             "AzerothHub": "ab7522f676a2a11a8e98545d5981d0139342780a29a8236d914e36d61bcf45c4"
           },
           "notes": "## Azeroth Hub 0.7.3\n\nLanguage dropdown in the top bar next to **Appearance** (Automatic + all 14 game languages).\n\n### Install\n`AzerothHub-0.7.3.zip` → `AddOns` → `/reload`",
-          "downloads": 12
+          "downloads": 13
         },
         {
           "tag": "v0.7.2",
@@ -6220,7 +5969,7 @@
             "AzerothHub": "f448418a64f4366f69161afa7dfe13052e469bd7cc0d045ed0d320a4d7f1fb58"
           },
           "notes": "## Azeroth Hub 0.7.2\n\n- Language in **Appearance** (plus Hub → Language)\n- **Back to Hub** closes the native options window\n- Collapsible left sections (With settings / catalog)\n- French accents; Hub first in the settings list\n\n### Install\n`AzerothHub-0.7.2.zip` → `AddOns` → `/reload`",
-          "downloads": 14
+          "downloads": 15
         },
         {
           "tag": "v0.7.1",
@@ -6236,7 +5985,7 @@
             "AzerothHub": "e67f77465c9fd9bab40df6585c17da71ec31323b1aa69867f8a98f3ff4c22c3e"
           },
           "notes": "## Azeroth Hub 0.7.1\n\n- UI and Hub-authored settings in all **14** Survivors languages\n- Follows game language (`azsLanguage`); override under Hub → Language\n- Profiles, unified settings UI, SurvivorsForge catalog\n\n### Install\n\nDownload **AzerothHub-0.7.1.zip** (not Source code), extract `AzerothHub` into `AddOns`, relaunch. `/azhub`",
-          "downloads": 10
+          "downloads": 11
         },
         {
           "tag": "v0.7.0",
@@ -6252,7 +6001,7 @@
             "AzerothHub": "c39aea3339eeff5849a5d4351e4de20a93c4116cf4d9e446d083daaa8c4425e6"
           },
           "notes": "## Azeroth Hub 0.7.0\n\nPremière release publique du Hub élargi.\n\n- Plusieurs profils, interface unique pour les réglages intégrés, chargement dynamique\n- Catalogue aligné sur les addons référencés sur https://forge.rezondes.net/\n- Schémas Hub (Cursor 1.2, FieldKit, Azerloot, Stats, Survivor UI/Plates, etc.) + ouverture native pour le reste\n- Guide auteurs : `docs/INTEGRATION.md` (`AzerothHubCatalog`)\n\n### Installation\n\nTélécharger **AzerothHub-0.7.0.zip** (pas Source code), extraire le dossier `AzerothHub` dans `AddOns`, relancer. `/azhub`",
-          "downloads": 8
+          "downloads": 9
         },
         {
           "tag": "v0.6.1-test",
@@ -6268,7 +6017,7 @@
             "AzerothHub": "b0793b75f71b59a16dd22ffdc37926785330947904be1100bf2655619477e8ea"
           },
           "notes": "Correctif de chargement. La 0.6.0-test s'arretait a l'ouverture : Manager.lua lisait un champ points qui n'existe que dans les tests.\n\nTelecharger AzerothHub-0.6.1-test.zip, extraire AzerothHub dans AddOns, puis /reload ou relancer le jeu.",
-          "downloads": 13
+          "downloads": 14
         },
         {
           "tag": "v0.6.0-test",
@@ -6284,12 +6033,12 @@
             "AzerothHub": "59b74d1fd31c658aad97154dccbf8039a9810f975dd442ae6f21e6a996541b43"
           },
           "notes": "## Azeroth Hub 0.6.0-test\n\nVersion de test, pas une version stable. Les suites Lua 5.0 passent, y compris les schémas installés d'Azerloot et le rendu Cursor. Le rendu de cette interface n'a pas été validé dans le client : une partie était en cours au moment de l'installation, et l'interface n'a pas été rechargée.\n\n### Installation\n1. Fermer le jeu, ou recharger l'interface après avoir fermé les fenêtres sensibles.\n2. Télécharger **AzerothHub-0.6.0-test.zip** (pas l'archive Source code).\n3. Extraire le dossier `AzerothHub` dans `benilla-config/AddOns`.\n4. Relancer le jeu.\n\n### Cette version\nLe gestionnaire se lit dans l'ordre profil, addon, onglet, section, réglage. Les trois apparences restent au choix. Les profils ne copient pas les collections ni l'activation des addons.\n\n### Limites\nTous les réglages ne sont pas importés. Le suivi des sorts d'Azerloot est exclu des profils. Un rechargement nécessaire est signalé, jamais lancé automatiquement.",
-          "downloads": 9
+          "downloads": 10
         }
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 309
+      "downloads": 317
     }
   ]
 }
