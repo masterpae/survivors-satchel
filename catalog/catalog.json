@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-30T11:56:42.476159263Z",
+  "generated": "2026-12-31T12:23:52.194030625Z",
   "discord_checked": "2026-11-04",
   "addons": [
     {
@@ -31,7 +31,7 @@
           "AetherHUD": "76669716061d7adbc522392b792d5c9c0b03da2abd9e25e0c7c0a907e650af9d"
         },
         "notes": "Boss warnings, run records with personal bests, and pointers to downed party members.\n\n## New\n\n- **Boss warnings:** the last 10 seconds before each boss show as a big countdown over your hero, with the boss's name (red, or gold for the final boss) and the raid-warning sound as it starts. A boss that turns enraged flashes ENRAGED for a moment.\n- **Run records:** when a run ends, a record opens with the result and 12 numbers: time, level, kills, damage per second, damage, gold, bosses, elites, guardians, caches, damage taken and magnets. Under each is your best for that zone and class, or a gold **NEW BEST** where you beat it. Time counts the fastest win, or in a run you lost, the longest you lasted. Your last 30 runs are listed on the right. `/aether runs` opens it any time.\n- **Downed allies (co-op):** when a party member goes down, a plate names them with how far they are (in reach, close, in sight, far) or how far along your revive is. A pulsing red gem on the minimap's ring and a small compass on their party frame point to where they lie (north-up, like the minimap).\n- `/aether` has two more switches: the boss-warning sound, and whether the run record opens by itself when a run ends. There's also a **Run records** button.\n\n## Notes\n\n- Bests are kept per zone and class (endless runs separately), shared by every hero on your account, and saved when you leave the world.\n- Every new part can be switched off in `/aether`, and moved with `/aether unlock`.\n\n## Install\n\n1. Download `AetherHUD.zip` below.\n2. Delete the old `AetherHUD` folder from `benilla-config/AddOns/`, then unzip the new one there, so you end up with `benilla-config/AddOns/AetherHUD/AetherHUD.toc`.\n   **Browser:** Options → AddOns → install the zip.\n\nYour settings and frame positions carry over.\n\nSHA-256 of `AetherHUD.zip`: `11f2955a1706b84bb427f148de792d27d305b78a52a9190b089cf00a3481265e`",
-        "downloads": 1538
+        "downloads": 1540
       },
       "earlier": [
         {
@@ -69,7 +69,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1595
+      "downloads": 1597
     },
     {
       "id": "blackwell-ui",
@@ -99,12 +99,12 @@
           "BlackwellUI": "addcd8736ddcea0669b02dd4ac9af72424c06a21b990bca89127293ff91bce15"
         },
         "notes": "A big rebuild under the hood, plus fixes for combat text, timers and stats.\n\n## Rebuilt\n\n- Radar pins, nameplates, the build row, the chat filter and the icon lookup are newly written.\n- Radar pins, bar textures and gradients are redrawn. Unused images are gone, so the download is smaller.\n\n## Fixed\n\n- Multipliers below 1 show as `-10%` instead of `+-10%`.\n- Radar pins keep working when a minimap zoom setting is missing.\n- If a module fails to build, the game's own HUD part stays visible.\n- Russian and Ukrainian text keeps a font that can display it.\n- Item quality in the equipment panel has a fallback.\n- German critical hits are recognised in combat text, and rare timers freeze while the game is paused. These two have automated tests only; please report anything odd.\n\n## Install\n\nDownload `BlackwellUI.zip` below and extract it to `AzerothSurvivors\\benilla-config\\AddOns\\` (replace the old `BlackwellUI` folder). Your settings are kept.",
-        "downloads": 47
+        "downloads": 49
       },
       "earlier": [],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 47
+      "downloads": 49
     },
     {
       "id": "keijin-ui",
@@ -134,7 +134,7 @@
           "KeijinUI": "03ba5bc202d35b17f7b5878e38af261bde408169ae1ad69feba4664522631f6f"
         },
         "notes": "# KeijinUI 5.0.5\n\n## English\n\n* Fixed-position and fallback combat text animations sleep when idle and reuse animation scratch records. Native hit processing reads shared settings once per frame with new hits. Statistics reuse sorting records and skip unchanged text; periodic redraws remain limited to once per 0.25 seconds.\n* Player and target frames skip unchanged text, colours and debuff icons while retaining fallback polling for native run data.\n* Shared update work: unchanged HUD text and colours are skipped, layout traversal and row records are reused, viewport reads are shared within each clamp pass, and panel renderers refresh once per settings change. The profiler separates HUD, statistics and the final layout check.\n* Cache and guardian markers reuse navigation records and skip unchanged positions, textures and text. Minimap movement smoothing is included in `/kui perf`.\n* Fixed a nameplate error on the Lua 5.0 client when plates appear, disappear or are reenabled.\n* Optional performance diagnostics: `/kui perf 10` samples calls and approximate memory growth per module for 10 seconds. `/kui perf log on` saves the last five runs with a snapshot after 30 seconds and minute averages for FPS, memory and combat density. Long runs are compacted while preserving their beginning; `/kui perf log show` displays a summary in three minute groups. Both tools are off by default.\n\n## Deutsch\n\n* Animationen fester und klassischer Schadenszahlen pausieren im Leerlauf und verwenden Hilfsdaten erneut. Die native Trefferverarbeitung liest gemeinsame Einstellungen einmal je Frame mit neuen Treffern. Statistiken verwenden Sortierdatensätze erneut und überspringen unveränderte Texte; regelmäßige Aktualisierungen bleiben auf einmal je 0,25 Sekunden begrenzt.\n* Spieler und Zielanzeigen überspringen unveränderte Texte, Farben und Debuffsymbole. Die regelmäßige Prüfung der nativen Rundendaten bleibt erhalten.\n…",
-        "downloads": 1103
+        "downloads": 1117
       },
       "earlier": [
         {
@@ -295,7 +295,7 @@
             "KeijinUI": "155f18c3a043ce66b51006127da0ff665d2365f9dfe6f4c0bfdcaf4058ee2924"
           },
           "notes": "# KeijinUI 4.6.0\n\n## English\n\n* **Performance:** much less work per frame while nothing changes (run overview, bars, layout). Unchanged sizes, positions, colours and visibility are no longer written again every 0.1 seconds, and the layout is no longer recalculated by position queries in between. Fixes the FPS drop and stutter since 4.5.0.\n* **Panel headers:** the headers of the run, damage, critical hits and run overview panels no longer reach into the first row, also with thin headers and custom panel sizes (bug since 4.5.0). Thin headers keep 4 units of space to the content, and the damage tabs match the thin strip.\n* **Settings during a run:** the selected main tab, subpage and scroll position are remembered until a new run or entering the world. Navigation stays in session memory only.\n* **Settings and layout mode:** opening layout mode temporarily hides settings and restores the same location when leaving with Done, Escape or the toggle key, only if settings were open before.\n* **Global layout controls:** Grid and snapping, the Shift hint and Overall UI scale (64 to 150 percent) now live in the Layout mode active window. The scale still applies on release. Removed the Size & Position settings page and its search entries.\n* **Windows appear when their module is switched on:** windows whose module is switched on in the running game (FPS, party, summons, buffs, statistics, run overview, combat text list) now show at once at their saved or standard position; before, some stayed invisible or had no layout grip. A reset or resolution change made while a module was off also applies when it is switched on again.\n…",
-          "downloads": 587
+          "downloads": 588
         },
         {
           "tag": "v4.5.0",
@@ -475,7 +475,7 @@
           "folders": {
             "KeijinUI": "ca5d0c86974fcf1fffcfa97632b8c93a4a4667f41cd3ade96fe4cff6a8f9d7c6"
           },
-          "downloads": 31
+          "downloads": 32
         },
         {
           "tag": "v3.7.1",
@@ -520,7 +520,7 @@
           "folders": {
             "KeijinUI": "bb73b1da8dfa7dc668c5aec9b8e20565d75ac7b3dab45e395dd50e339ab2e9ba"
           },
-          "downloads": 94
+          "downloads": 96
         },
         {
           "tag": "v3.6.0",
@@ -625,7 +625,7 @@
           "folders": {
             "KeijinUI": "b1cfd0660ccc9e0d04ea4c99cb6ce5db3490bab689eecb6320818fe3ac65b584"
           },
-          "downloads": 54
+          "downloads": 55
         },
         {
           "tag": "v3.5.0",
@@ -906,7 +906,7 @@
         "KeijinAchievements"
       ],
       "notes": [],
-      "downloads": 11728
+      "downloads": 11747
     },
     {
       "id": "survivor-ui",
@@ -2190,7 +2190,7 @@
           "SurvivorsDragonUi": "72aa22a59bffb824feff4c92e90e2c876115d8592b1e5630e54e6fd2502b311e"
         },
         "notes": "Addon package for **SurvivorsDragonUi 3.2.102**.\r\n\r\n## Install\r\n\r\n1. Download [SurvivorsDragonUi.zip](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/SurvivorsDragonUi.zip) from the latest release.\r\n2. In the game, open **Options → AddOns → Open AddOns Folder**.\r\n3. Extract the ZIP and put the `SurvivorsDragonUi` folder there.\r\n4. Enable the addon and enter a run. Type `/sdui` to set it up.\r\n\r\nFor a manual Windows install, open the folder containing `AzerothSurvivors.exe` and place the addon in `benilla-config/AddOns/`. The finished path should be:\r\n\r\n```text\r\nbenilla-config/AddOns/SurvivorsDragonUi/SurvivorsDragonUi.toc\r\n```\r\n\r\n**Optional Windows auto-update:** Download [avrt.dll](https://github.com/migwynkriid13/SurvivorsDragonUi/releases/latest/download/avrt.dll) and place it beside `AzerothSurvivors.exe`. It updates the addon before the game starts. If checking or downloading fails or takes more than 10 seconds, the game starts with your installed copy. Enable the addon in **Options → AddOns**.\r\n\r\nRemove `avrt.dll` to stop automatic updates. It cannot be used alongside another mod that needs the same filename. See [details and troubleshooting](updater/README.md).\r\n\r\n**Playing in a browser?** Open **Options → AddOns → install a .zip** and choose the downloaded ZIP.\r\n\r\n<details>\r\n<summary>Windows settings and older installations</summary>\r\n\r\nThe game keeps addons, addon data, options, key bindings, chat windows and camera settings in `benilla-config` beside `AzerothSurvivors.exe`. On the first launch after this folder change, it copies addons and settings from older folders, keeping newer changes and filling in missing settings. Characters are unaffected.\r\n\r\n</details>",
-        "downloads": 3582
+        "downloads": 3652
       },
       "earlier": [
         {
@@ -2516,7 +2516,7 @@
           "folders": {
             "SurvivorsDragonUi": "5afb1c73105cdc24e4116b0a0befb7970ae3ba5e887557ba277cf440e8cbb46a"
           },
-          "downloads": 1234
+          "downloads": 1235
         },
         {
           "tag": "build-1dd6848c82c0c55abed361bd4480c5474083ce3a",
@@ -2876,7 +2876,7 @@
           "folders": {
             "SurvivorsDragonUi": "f2458f13b48d3de10e280f8e6381375a3e11805574858cd5b22f110c1a3c8332"
           },
-          "downloads": 2790
+          "downloads": 2791
         },
         {
           "tag": "build-c89c8f320686b57c45e93fa52ddee36fd329cd87",
@@ -2936,7 +2936,7 @@
           "folders": {
             "SurvivorsDragonUi": "c341e2b8c89002cf40044541ee1f0210dc5ad57f7b4b30ed42ded19c2f187ea8"
           },
-          "downloads": 897
+          "downloads": 898
         },
         {
           "tag": "build-f053c944a0339e211fb6c8090e9ab7c843a90682",
@@ -2956,7 +2956,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 105623
+      "downloads": 105696
     },
     {
       "id": "bordo-ui",
@@ -2986,7 +2986,7 @@
           "BordoUI": "3495ce53962753a238d4298882bc65119b6e1b98b588e600a2c5380fd76c5e4c"
         },
         "notes": "**Full Changelog**: https://github.com/threenox/BordoUI/compare/v2.8.17...v2.8.18",
-        "downloads": 944
+        "downloads": 946
       },
       "earlier": [
         {
@@ -3083,7 +3083,7 @@
             "BordoUI": "13244fdc3a41f2d5b61d4901b141be38cdd70fc364c8377e9b6c95f96d8704a9"
           },
           "notes": "**Full Changelog**: https://github.com/threenox/BordoUI/compare/v2.8.11...v2.8.12",
-          "downloads": 22
+          "downloads": 23
         },
         {
           "tag": "v2.8.11",
@@ -3182,7 +3182,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 2043
+      "downloads": 2046
     },
     {
       "id": "creed-ui",
@@ -3370,7 +3370,7 @@
           "AzerothFieldKit": "cd7564698dc8c4851cb6ec0f456b2798484fc2a3663e928bba2ac62f77a97827"
         },
         "notes": "# Azeroth FieldKit 0.6.0\n\n## Highlights\n- New Elwynn-themed HUD layouts, interactive cards, native data integrations, placement and scaling controls.\n- Improvements to chat styling, HUD profiles, minimap and launcher presentation.\n- Performance optimizations: avoid unnecessary HUD teardown when changing scale; reduce redundant chat/theme refreshes; scan Loadout on changes rather than every frame; additional diagnostic controls.\n- Existing SavedVariables remain in place; back up your settings before upgrading.\n\n## Not included\n- **Naxxramas is not released in 0.6.0.** Its unfinished theme is hidden from the player menu and blocked for ordinary selection. Development assets and internal regression fixtures remain in the source tree for a future update.\n\n## Validation scope\n- Maintainer reported no microfreezes during approximately five minutes of gameplay at x10 speed with the theme active, and accepted the other tested functionality.\n- This does not establish long-session performance or a full native-client regression certification.\n- Release must not be published until the CI verification suite and distribution manifest pass for the exact release commit.\n\n## Install\n1. Close Azeroth Survivors.\n2. Back up the current `AzerothFieldKit` addon folder and `FieldKitDB` SavedVariables.\n3. Replace only the `AzerothFieldKit` folder in your game's `AddOns` directory with the folder from the release ZIP.\n4. Restart the game and open `/fieldkit`.\n\nSource: https://github.com/Maidenquinn/azeroth-fieldkit",
-        "downloads": 258
+        "downloads": 261
       },
       "earlier": [
         {
@@ -3551,7 +3551,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 2527
+      "downloads": 2530
     },
     {
       "id": "azs-spell-meter",
@@ -3581,7 +3581,7 @@
           "AZSSpellMeter": "a0751a7c90ddbc9789e6c835f71e1cc3a6623a2a584b8d51a9c96c93ed10fd17"
         },
         "notes": "- Settings has a Refresh rate under Window, from 0.25 to 2 seconds in 0.25 s steps. It sets how often the meter windows redraw and starts at 1 second. The DPS graph keeps sampling at its own pace, so its line stays as fine. Clicks, tab changes, and settings still redraw at once.\n- A kill no longer redraws the whole meter. It shows on the next redraw, so a big pull with many deaths costs far less.\n- Combat text is read 20 times a second instead of every frame. A death reads it first, so the kill still goes to the spell that landed the last hit.\n- Hits, the boss fight check, window placement, and open tips do less work per frame. Long runs no longer keep every hit's id.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-        "downloads": 2584
+        "downloads": 2597
       },
       "earlier": [
         {
@@ -3662,7 +3662,7 @@
             "AZSSpellMeter": "d885353283ef212ff30aa1127bd254993f17bc5b37d1c84c256e986362d1990f"
           },
           "notes": "﻿Tested with game 0.135.1.\n\n- The loadout lookup uses a name addon scanners no longer treat as loading code.\n\nUnzip into your AddOns folder, so the path ends in `AddOns/AZSSpellMeter/AZSSpellMeter.toc`. Relog.",
-          "downloads": 2838
+          "downloads": 2839
         },
         {
           "tag": "v1.38",
@@ -4002,7 +4002,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 27712
+      "downloads": 27726
     },
     {
       "id": "local-clock",
@@ -4067,7 +4067,7 @@
           "LuckyOdds": "6a66c097663554554e18d026f269a8b7f1b13cc3c28a88440e451a894192b021"
         },
         "notes": "Needs game 0.126.0 or newer.\n\n- The old panel design is back. Lots of you liked the table with a row per card type, so it's now an option next to the new one.\n- Open the cog and hit \"Design\" to flip between New and Old. It remembers your pick.\n- The old design has the same cog, language list, \"Show on selection\" and the new chest and guardian buttons as the new one.\n- Both designs share the same spot on your screen, drag one and the other follows.\n\nInstall: drop the `LuckyOdds` folder into your `AddOns` folder and `/reload`.",
-        "downloads": 6002
+        "downloads": 6021
       },
       "earlier": [
         {
@@ -4153,7 +4153,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 18870
+      "downloads": 18889
     },
     {
       "id": "move-ui",
@@ -4183,7 +4183,7 @@
           "MoveUI": "45958b3a6ecd23d208b99fd29cb0357bf59d0faf55a88a6432238dfc3ce74dbc"
         },
         "notes": "## What's Changed\n* Move UI 1.3.0: modular architecture refactor by @JamieeLee in https://github.com/JamieeLee/MoveUI/pull/2\n\n\n**Full Changelog**: https://github.com/JamieeLee/MoveUI/compare/v1.2.9...v1.3.0",
-        "downloads": 1203
+        "downloads": 1204
       },
       "earlier": [
         {
@@ -4269,7 +4269,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1489
+      "downloads": 1490
     },
     {
       "id": "move-anything",
@@ -4366,7 +4366,7 @@
           "ASTinyPlates": "73962e602ec928f1e8cac3e317ffbdbb8fd4cdd9209ba6934cef5b8e54a6ac5f"
         },
         "notes": "Lets players color the health bars themselves, separately for regular (shrunken) plates and boss/guardian plates, with colorblind-friendly presets.\r\n\r\n## What's Changed\r\n* Add custom bar colors with colorblind presets by @Valorless in https://github.com/Valorless/ASTinyPlates/pull/6\r\n\r\n## \r\n- **Settings window** (`ASTinyPlatesSettings.lua`): each plate type gets a **Custom bar color** checkbox, a color-picker swatch (`ColorPickerFrame`, live preview, Cancel reverts), six colorblind-friendly presets (Okabe-Ito: blue, orange, sky blue, vermillion, yellow, pink, at full brightness to offset the bar texture dimming colors) and a **Reset** button.\r\n- **Off by default**: with the option off, bars keep the game's colors, so nothing changes for existing users.\r\n- **Saved variables**: `bossBarColor`/`bossBarColorOn` and `regularBarColor`/`regularBarColorOn` in `ASTinyPlatesDB`.\r\n- **Applies on every path** (`ASTinyPlates.lua`): the default UI (native bar, which our overlay copies) and SDUI (StatusBars inside its styled visual), for both boss/guardian and regular plates. Re-applied every update, so changes are live.\r\n- **Plate recycling**: each bar's original color is remembered and restored when the override is turned off or a recycled plate switches between boss and regular.\r\n- README documents the feature and the new settings.\r\n\r\n**Full Changelog**: https://github.com/Valorless/ASTinyPlates/compare/v1.4.5...v1.5.6",
-        "downloads": 920
+        "downloads": 923
       },
       "earlier": [
         {
@@ -4436,7 +4436,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 2048
+      "downloads": 2051
     },
     {
       "id": "as-drops",
@@ -4466,7 +4466,7 @@
           "ASDrops": "893430930f48dfa673b07d2a04a9697ddf9d1ce4f71dce9af87db141a1a1a803"
         },
         "notes": "Adds an **Always on-top** checkbox to the settings window, so players can choose whether ASDrops sits over the level-up and jewelry cards. It is on by default, saved as `ASDropsDB.onTopOff`, and applies live without a /reload.\r\n\r\n## What's Changed\r\n* Add \"Always on-top\" setting by @Valorless in https://github.com/Valorless/ASDrops/pull/9\r\n\r\n##\r\n- `ASDropsKeepOnTop` now remembers every frame it is given, including GameTooltip. It only calls `AZS_SetOnTopOfScreens(frame, true)` while the option is on.\r\n- New `ASDropsApplyOnTop()` re-applies the setting to all registered frames. It also runs on `VARIABLES_LOADED` and `PLAYER_ENTERING_WORLD`, so the saved value is read after saved variables load. Frames created later follow the current setting.\r\n- On clients without `AZS_SetOnTopOfScreens` the checkbox is disabled, with an explanatory tooltip.\r\n- The settings window now has the section headers **General** (the new option), **Rows** and **Missing-items row**.\r\n- The option is labelled \"Always on-top\".\r\n- README: Features, Saved Variables and a developer note about `ASDropsKeepOnTop` / `ASDropsApplyOnTop`.\r\n\r\n**Full Changelog**: https://github.com/Valorless/ASDrops/compare/v1.6.8...v1.7.9",
-        "downloads": 652
+        "downloads": 653
       },
       "earlier": [
         {
@@ -4568,7 +4568,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1497
+      "downloads": 1498
     },
     {
       "id": "azs-max-hit",
@@ -4598,7 +4598,7 @@
           "AZSMaxHit": "4271e0e304d788dfc49bab17beda93d6c64777aabd3eeed81713d65b3d337768"
         },
         "notes": "Tested with game 0.140.0.\r\n\r\n- Numbers no longer reset when you switch away from the browser and come back during a run. The addon now goes by the game's id for the run, on games that have one.\r\n- The window now sorts by Total by default. If you already clicked a column header, your choice is kept.\r\n- Hunter: Kill Command has its own row with its own Hit, Crit and Burst, so its big hits no longer count as the pet's.\r\n- Shaman: the game now reports all of Windfury Weapon together, so its Total under each spell is shared out by how much it hit there. The two Totals are an estimate and still add up to the game's\r\nmeter.\r\n- Updated for game 0.140's new names in every language, including Kill Command and the Tier 0.5 sets' damage lines.",
-        "downloads": 547
+        "downloads": 550
       },
       "earlier": [
         {
@@ -4809,7 +4809,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1611
+      "downloads": 1614
     },
     {
       "id": "vulchans-combat-text",
@@ -4839,7 +4839,7 @@
           "VulchansCombatText": "2834c8c9482c890007a820d19b3454f4a6b1bcc0664adeb49faf9be36e777b79"
         },
         "notes": "**Full Changelog**: https://github.com/Vulchan/Vulchan-s-Combat-Text/compare/v0.3.4...v0.4.14",
-        "downloads": 1332
+        "downloads": 1333
       },
       "earlier": [
         {
@@ -4861,7 +4861,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1498
+      "downloads": 1499
     },
     {
       "id": "azeroth-cursor",
@@ -4959,12 +4959,12 @@
           "BigCursor": "dfecc5a7cfe54566009a9b290f98ab0370e905d99697ead5ec219cb9bb360fd4"
         },
         "notes": "Tired of losing track of your mouse cursor in the middle of the action? Big Cursor makes it easier to spot your cursor in-game with a larger, more visible pointer. A simple, lightweight quality-of-life addon designed to help you keep your cursor in sight when you need it most.",
-        "downloads": 520
+        "downloads": 522
       },
       "earlier": [],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 520
+      "downloads": 522
     },
     {
       "id": "cursor-reticle",
@@ -4994,7 +4994,7 @@
           "CursorReticle": "2d23a30d757d92ab729b0c0848c065d07530b450724961edd9daf0223cd2ef10"
         },
         "notes": "**Fixed**\n- The Cooldown sweep tab finds your spells again. A game update had stopped it from finding them.\n\n**New**\n- Save tab: save your cursor setups under a name, each with a small preview, then rename them or switch between them.\n- Share cursors: export a saved cursor as a code, or import someone else's.\n- Reset all: resets every tab at once (your saved cursors are kept).\n- Window size slider at the top of the options window.\n- The options window is now the same size on every tab.\n- The dot and crosshair can now be up to 50 px.\n\n**Project page:** https://github.com/Muffla/CursorReticle\n\nDownload **CursorReticle.zip** below and replace your old `CursorReticle` folder in `AddOns`.",
-        "downloads": 973
+        "downloads": 974
       },
       "earlier": [
         {
@@ -5032,7 +5032,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 1085
+      "downloads": 1086
     },
     {
       "id": "as-builder",
@@ -5062,7 +5062,7 @@
           "ASBuilder": "2a76edc8c20f84e809518065da6060068ab1c291cda99f8268abe94c467b7907"
         },
         "notes": "Small fix.\n\n- The \"Find more build\" link at the bottom of the planner now points to asbuilds.app (it had the wrong address before).",
-        "downloads": 4377
+        "downloads": 4397
       },
       "earlier": [
         {
@@ -5408,7 +5408,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 33877
+      "downloads": 33897
     },
     {
       "id": "azerloot",
@@ -5438,7 +5438,7 @@
           "Azerloot": "a98e83443617629d7d974cd746786833a8c6cfdf6bd4951efdd5f315913f4b70"
         },
         "notes": "Builds can now plan which cards to banish, and the Chronicle shows your co-op party at the press of a button. Co-op runs are counted correctly again, the best run goes by level, and the wishlist window keeps its size wherever you put it. Most of this came from player feedback, thank you!\r\n\r\n⛔ Banish\r\n\r\n* Every build has three banish places under its jewelry, in a small triangle. Click the + to choose: two lists, Spells and Jewelry.\r\n* Any card can be banished, the build's own spells and the starting spell too: you keep the spell, but no more upgrades for it are offered, so the ones you want come more often (for example, a Magma Totem build banishing three of its other spells).\r\n* In a run, the wishlist window shows the banished cards in a row under the build's card. The game does not tell addons which cards it offers or which you banished, so click an icon once you have banished it: it turns grey with a green tick. The marks start fresh every run.\r\n* The Chronicle keeps each run's banish list with your marks (\"Banish 2/3\" on the build line, the cards on hovering it).\r\n* Build codes carry the banish list. Older codes and older versions of Azerloot still work, without it.\r\n\r\n🛠️ Builds\r\n\r\n* The spell places are numbered 1 to 6, for the order to take them in.\r\n* Battle traits in two columns, the page's rows evenly spaced, Strengths and weaknesses keep their five lines.\r\n* Paladins, Shamans and Druids have a Relic place instead of Ranged.\r\n\r\n📖 Chronicle\r\n\r\n* Best run: survived first, then the higher level, then the longer time. Damage no longer decides, and your best runs are measured anew once.\r\n* Co-op: going down no longer ends a run in the book. Before, a run was cut at your first fall and carried on as if in endless mode; such runs are repaired, and those that reached endless mode count as survived.\r\n* Co-op runs are marked in the list, e.g. \"Alterac Valley (Co-op)\".\n…",
-        "downloads": 1416
+        "downloads": 1421
       },
       "earlier": [
         {
@@ -5519,7 +5519,7 @@
             "Azerloot": "469815af72ab45f7dedf10e543ea179a737243050e38fd900887cb92ea9bb63c"
           },
           "notes": "A quick fix for the game's engine update of 25 October.\r\n\r\n🩹 Fixes\r\n\r\n* The book is whole again: its cover, its pages, the top bar and the settings window's leather were missing since the game's engine update. The game no longer loads addon pictures larger than 512 pixels on a side, so Azerloot now draws them from smaller pieces, as sharp as before.\r\n* The Azeroth Survivors Discord link in the readme points to the game's new invite.\r\n\r\n⬆️ Updating\r\n\r\n* lazyaddons: press `u`, then `Enter`. New here? Press `a`, paste `https://github.com/Kindagrey/azerloot` and pick release tracking.\r\n* By hand: download `Azerloot-2.5.3.zip` below (not \"Source code\") and unpack it into `benilla-config\\AddOns`, beside `AzerothSurvivors.exe`. It holds one folder, `Azerloot`, which replaces your old one. Your builds, wishlist, collection, chronicle and settings are kept.\r\n* Unpack it with WinRAR, 7-Zip or a similar tool, never with Windows' own \"Extract All\": that puts it into an extra folder named after the zip (`Azerloot-2.5.3\\Azerloot`), and the game can't load it from there. The folder in `AddOns` must be named exactly `Azerloot`.\r\n* Restart the game fully (not just `/reload`): there are new pictures.",
-          "downloads": 526
+          "downloads": 527
         },
         {
           "tag": "v2.5.2",
@@ -5634,7 +5634,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 8025
+      "downloads": 8031
     },
     {
       "id": "azeroth-stats",
@@ -5664,7 +5664,7 @@
           "AzerothStats": "9a2a317a8da542a58fc461f1770b99f9cdde4d8179d82d88810d0a9dcfee37d8"
         },
         "notes": "# Azeroth Stats 2.0.4\n\nCommunity feedback, safer backups and UI polish (12 November 2026)\n\n- **Analyze Run:** Highlights display up to four recent build-journal events per page with navigation.\n- **Settings:** clearer descriptions for Effects, Summons, Combat Intelligence and record sounds, with reviewed French and English text.\n- **Minimap:** refinements for circular/square icons, centered native ring and glyph, theme switching, and removal of square-grain artifacts in round mode.\n- **Abandoned runs:** conservative read-only preview (`/azstats abandon preview 2`), temporary History-only hide (`/azstats abandon hide 2`) and show (`/azstats abandon show`). Favorites and cumulative totals stay untouched; no automatic run deletion.\n- **Backups:** skip unnecessary full-database cloning for identical automatic backups with validated, bounded comparison; improve handling of invalid live data and legacy backup roots. Existing manual/automatic backups remain compatible.\n- **Diagnostics:** `/azstats storage` reports retained runs and backup snapshot counts; synthetic size/timing benchmarks and a metadata-only file size tool are provided for troubleshooting.\n- **WoW Logs AS:** retained SavedVariables structure and separate manual AZST1 export preserved; no network upload, no new remote co-op talent/equipment inference.\n- **Compatibility:** no SavedVariables schema migration, loss-inducing compaction, or compression; storage bytes may remain large with multiple snapshots.",
-        "downloads": 580
+        "downloads": 583
       },
       "earlier": [
         {
@@ -5745,7 +5745,7 @@
             "AzerothStats": "28ec60ca08ed278a0705083eda92370e52d50a6900dc776d13564f9221f6f6c6"
           },
           "notes": "## Azeroth Stats V2 preview — 2.0.0-dev.11\r\n\r\nFirst public V2 candidate. Schema 1 history and settings are preserved; V2 observations live in a bounded extension with V1 roundtrip compatibility.\r\n\r\n### Highlights\r\n- Six main routes: Overview, My runs, Analyze, Progression, Favorites, Nemesis\r\n- Measured progression charts, illustrated run chooser, custom goals and local notes\r\n- Advanced attributes with equipment contributions; 201 Nemesis portraits\r\n- Co-op support observations and encounter samples without inventing kills/revives\r\n- Five visual themes; session `/azstats overlay` controls; optional AZS_SetOnTopOfScreens\r\n- Per-page edit/hide and Manage local data retained from 1.7.x\r\n\r\n### Install\r\nClose the game. Extract **AzerothStats-2.0.0-dev.11.zip** into your active AddOns folder so it contains `AddOns/AzerothStats/AzerothStats.toc`. Keep `AzerothStatsDB` and fully restart. Use the player ZIP below, not GitHub's Source code ZIP.\r\n\r\n### Validation\r\n7,418 Lua offline assertions (including V2 suites), TOC/manifest/package policy checks. Native acceptance for every live edge case is not claimed; this remains a development preview.\r\n\r\n### Limits\r\nUnavailable native fields stay unavailable. Summary-only current-run HUD values may still say At run end until the official summary. The native move-to-begin overlay is outside this addon.",
-          "downloads": 257
+          "downloads": 259
         },
         {
           "tag": "v1.7.1-beta.1",
@@ -5890,7 +5890,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 4307
+      "downloads": 4312
     },
     {
       "id": "azeroth-hub",
@@ -5920,7 +5920,7 @@
           "AzerothHub": "04bcdce299e5312395d421e8268e79b589710c979350870c0658a011bbe890ce"
         },
         "notes": "Fix: language switch now refreshes search bars, profiles, appearance and default profile labels. Install AzerothHub-0.7.5.zip then /reload.",
-        "downloads": 237
+        "downloads": 238
       },
       "earlier": [
         {
@@ -6038,7 +6038,7 @@
       ],
       "doesnt_mix_with": [],
       "notes": [],
-      "downloads": 335
+      "downloads": 336
     }
   ]
 }
